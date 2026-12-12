@@ -55,8 +55,8 @@ def ler_env():
                 k, v = linha.split("=", 1)
                 env[k.strip()] = v.strip()
     for k in ("IG_MODO", "IG_USER_ID", "IG_TOKEN"):  # na nuvem vêm dos segredos do GitHub
-        if os.environ.get(k) and not env.get(k):
-            env[k] = os.environ[k]
+        if os.environ.get(k, "").strip() and not env.get(k):
+            env[k] = os.environ[k].strip()  # segredo colado com espaço/quebra de linha nas pontas
     return env
 
 
@@ -356,6 +356,8 @@ def simular():
         return
     chave, mp4, js = pend[0]
     v = json.loads(js.read_text(encoding="utf-8"))
+    if NUVEM:
+        mp4, _ = preparar_envio(mp4, js)  # baixa do Release (confere que o vídeo está lá)
     print(f"Postaria agora: {chave}  ({mp4.stat().st_size / 1e6:.1f} MB)\n--- legenda ---\n{v.get('legenda', '(SEM LEGENDA)')}")
 
 
