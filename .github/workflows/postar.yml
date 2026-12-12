@@ -9,7 +9,13 @@ on:
     - cron: "0 17 * * *"   # 14:00
     - cron: "0 21 * * *"   # 18:00
     - cron: "0 0 * * *"    # 21:00
-  workflow_dispatch: {}    # botão "Run workflow" para postar na hora
+  workflow_dispatch:       # botão "Run workflow": postar na hora ou só testar
+    inputs:
+      acao:
+        description: "O que fazer"
+        type: choice
+        options: [postar, verificar, simular, status]
+        default: postar
 
 concurrency:
   group: postar
@@ -31,7 +37,7 @@ jobs:
           python-version: "3.12"
       - run: pip install requests
       - name: Postar o próximo Reel
-        run: python scripts/postar.py postar
+        run: python scripts/postar.py ${{ github.event.inputs.acao || 'postar' }}
         env:
           IG_NUVEM: "1"
           IG_MODO: facebook
