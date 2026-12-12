@@ -1,0 +1,26 @@
+{
+  "modelo": "antesdepois",
+  "gancho": "ASINHA CROCANTE SEM UMA GOTA DE ÓLEO!",
+  "emoji": "🍗",
+  "antes": "Tempere com sal, alho, limão e páprica",
+  "depois": "Douradinha e crocante!",
+  "temperatura": 200,
+  "minutos": 25,
+  "dica": "Vire as asinhas na metade do tempo!",
+  "musica": "musica/trilha-03.mp3",
+  "narracao": [
+    "Asinha crocante sem uma gota de óleo? Olha só a diferença!",
+    "Antes: tempera a asinha crua com sal, alho, limão e páprica.",
+    "Vai pra airfryer a duzentos graus por vinte e cinco minutos, virando na metade do tempo.",
+    "Depois: olha isso! Douradinha por fora e suculenta por dentro.",
+    "Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "audio": "audio/asinha-frango.mp3",
+  "duracoes": [
+    143,
+    218,
+    200,
+    177,
+    163
+  ]
+}

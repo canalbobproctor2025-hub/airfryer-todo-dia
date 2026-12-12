@@ -1,0 +1,58 @@
+{
+  "modelo": "receita",
+  "gancho": "PASTEL DE FEIRA SEM FRITAR!",
+  "titulo": "Pastel de Queijo",
+  "emoji": "🥟",
+  "ingredientes": [
+    {
+      "emoji": "🥟",
+      "nome": "Massa de pastel",
+      "qtd": "6 discos"
+    },
+    {
+      "emoji": "🧀",
+      "nome": "Mussarela",
+      "qtd": "150 g"
+    },
+    {
+      "emoji": "🌿",
+      "nome": "Orégano",
+      "qtd": "a gosto"
+    },
+    {
+      "emoji": "🫒",
+      "nome": "Óleo",
+      "qtd": "1 colher"
+    }
+  ],
+  "passos": [
+    "Recheie os discos com queijo e orégano",
+    "Feche apertando as bordas com um garfo",
+    "Pincele óleo dos dois lados"
+  ],
+  "temperatura": 200,
+  "minutos": 8,
+  "dica": "Vire na metade pra dourar por igual!",
+  "narracao": [
+    "Pastel de feira sem fritar? Fica bolhudo sim!",
+    "Você vai precisar de seis discos de massa de pastel, mussarela, orégano e um pouco de óleo.",
+    "Recheie os discos com o queijo e o orégano.",
+    "Feche apertando as bordas com um garfo.",
+    "Pincele um pouquinho de óleo dos dois lados.",
+    "Duzentos graus por oito minutos, virando na metade.",
+    "Crocante igual de feira! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/33-pastel-de-queijo.mp3",
+  "duracoes": [
+    121,
+    227,
+    95,
+    82,
+    84,
+    128,
+    243
+  ],
+  "legenda": "🥟 Pastel de feira sem fritar! Receita completa 👇\n\n🛒 Ingredientes:\n• Massa de pastel: 6 discos\n• Mussarela: 150 g\n• Orégano: a gosto\n• Óleo: 1 colher\n\n👩‍🍳 Modo de preparo:\n1. Recheie os discos com queijo e orégano\n2. Feche apertando as bordas com um garfo\n3. Pincele óleo dos dois lados\n4. Airfryer a 200°C por 8 minutos\n\n💡 Vire na metade pra dourar por igual!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura"
+}

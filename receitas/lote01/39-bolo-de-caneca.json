@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "BOLO DE CHOCOLATE EM 12 MINUTOS!",
+  "titulo": "Bolo de Caneca",
+  "emoji": "🍫",
+  "ingredientes": [
+    {
+      "emoji": "🥚",
+      "nome": "Ovo",
+      "qtd": "1 unidade"
+    },
+    {
+      "emoji": "🥛",
+      "nome": "Leite e óleo",
+      "qtd": "4 e 2 colheres"
+    },
+    {
+      "emoji": "🌾",
+      "nome": "Farinha de trigo",
+      "qtd": "4 colheres"
+    },
+    {
+      "emoji": "🍬",
+      "nome": "Açúcar",
+      "qtd": "3 colheres"
+    },
+    {
+      "emoji": "🍫",
+      "nome": "Chocolate em pó",
+      "qtd": "2 colheres"
+    }
+  ],
+  "passos": [
+    "Misture o ovo, o leite e o óleo",
+    "Junte a farinha, o açúcar e o chocolate",
+    "Coloque numa caneca que vai ao forno"
+  ],
+  "temperatura": 160,
+  "minutos": 12,
+  "dica": "Encha só até a metade da caneca!",
+  "narracao": [
+    "Bolo de chocolate em doze minutos, na airfryer!",
+    "Você vai precisar de um ovo, quatro colheres de leite, duas de óleo, quatro de farinha, três de açúcar e duas de chocolate em pó.",
+    "Misture o ovo, o leite e o óleo.",
+    "Junte a farinha, o açúcar e o chocolate em pó.",
+    "Coloque numa caneca que vai ao forno, só até a metade.",
+    "Cento e sessenta graus por doze minutos.",
+    "Fofinho e quentinho! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/39-bolo-de-caneca.mp3",
+  "duracoes": [
+    133,
+    321,
+    98,
+    110,
+    134,
+    94,
+    234
+  ],
+  "legenda": "🍫 Bolo de chocolate em 12 minutos! Receita completa 👇\n\n🛒 Ingredientes:\n• Ovo: 1 unidade\n• Leite e óleo: 4 e 2 colheres\n• Farinha de trigo: 4 colheres\n• Açúcar: 3 colheres\n• Chocolate em pó: 2 colheres\n\n👩‍🍳 Modo de preparo:\n1. Misture o ovo, o leite e o óleo\n2. Junte a farinha, o açúcar e o chocolate\n3. Coloque numa caneca que vai ao forno\n4. Airfryer a 160°C por 12 minutos\n\n💡 Encha só até a metade da caneca!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura"
+}

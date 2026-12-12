@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "COXA E SOBRECOXA COM PELE CROCANTE!",
+  "titulo": "Coxa e Sobrecoxa",
+  "emoji": "🍗",
+  "ingredientes": [
+    {
+      "emoji": "🍗",
+      "nome": "Coxa e sobrecoxa",
+      "qtd": "4 peças"
+    },
+    {
+      "emoji": "🧄",
+      "nome": "Alho",
+      "qtd": "3 dentes"
+    },
+    {
+      "emoji": "🍋",
+      "nome": "Limão",
+      "qtd": "1 unidade"
+    },
+    {
+      "emoji": "🧂",
+      "nome": "Sal",
+      "qtd": "a gosto"
+    },
+    {
+      "emoji": "🌶️",
+      "nome": "Páprica",
+      "qtd": "1 colher"
+    }
+  ],
+  "passos": [
+    "Tempere com alho, limão, sal e páprica",
+    "Deixe marinar por 30 minutos",
+    "Coloque no cesto com a pele pra baixo"
+  ],
+  "temperatura": 190,
+  "minutos": 30,
+  "dica": "Na metade, vire com a pele pra cima!",
+  "narracao": [
+    "Coxa e sobrecoxa com a pele crocante!",
+    "Você vai precisar de quatro peças de coxa e sobrecoxa, três dentes de alho, um limão, sal e páprica.",
+    "Tempere o frango com o alho, o limão, o sal e a páprica.",
+    "Deixe marinar por trinta minutos.",
+    "Coloque no cesto com a pele virada pra baixo.",
+    "Cento e noventa graus por trinta minutos, virando com a pele pra cima na metade.",
+    "Pele sequinha e carne suculenta! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/19-coxa-e-sobrecoxa.mp3",
+  "duracoes": [
+    87,
+    252,
+    129,
+    81,
+    91,
+    175,
+    269
+  ],
+  "legenda": "🍗 Coxa e sobrecoxa com pele crocante! Receita completa 👇\n\n🛒 Ingredientes:\n• Coxa e sobrecoxa: 4 peças\n• Alho: 3 dentes\n• Limão: 1 unidade\n• Sal: a gosto\n• Páprica: 1 colher\n\n👩‍🍳 Modo de preparo:\n1. Tempere com alho, limão, sal e páprica\n2. Deixe marinar por 30 minutos\n3. Coloque no cesto com a pele pra baixo\n4. Airfryer a 190°C por 30 minutos\n\n💡 Na metade, vire com a pele pra cima!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura"
+}

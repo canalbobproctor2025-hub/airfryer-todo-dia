@@ -1,0 +1,47 @@
+{
+  "modelo": "top3",
+  "gancho": "3 LANCHES EM 10 MINUTOS NA AIRFRYER",
+  "emoji": "🥪",
+  "pergunta": "QUAL É O SEU FAVORITO?",
+  "itens": [
+    {
+      "emoji": "🥖",
+      "nome": "Pão de alho",
+      "detalhe": "Manteiga, alho e parmesão",
+      "temperatura": 180,
+      "minutos": 6
+    },
+    {
+      "emoji": "🥪",
+      "nome": "Misto quente",
+      "detalhe": "Nem precisa virar!",
+      "temperatura": 180,
+      "minutos": 5
+    },
+    {
+      "emoji": "🍕",
+      "nome": "Pizza de pão sírio",
+      "detalhe": "Molho, queijo e orégano",
+      "temperatura": 180,
+      "minutos": 6
+    }
+  ],
+  "narracao": [
+    "Três lanches pra fazer em dez minutos na airfryer!",
+    "Número três: pão de alho. Cento e oitenta graus por seis minutos.",
+    "Número dois: misto quente. Cento e oitenta graus por cinco minutos, e nem precisa virar!",
+    "E o número um: pizza de pão sírio! Cento e oitenta graus por seis minutos, com o queijo derretendo.",
+    "Qual é o seu favorito? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/02-top3-lanches-rapidos.mp3",
+  "duracoes": [
+    122,
+    173,
+    227,
+    257,
+    223
+  ],
+  "legenda": "🥪 3 lanches em 10 minutos na airfryer!\n\n#3 🥖 Pão de alho: 180°C por 6 min (Manteiga, alho e parmesão)\n#2 🥪 Misto quente: 180°C por 5 min (Nem precisa virar!)\n👑 #1 🍕 Pizza de pão sírio: 180°C por 6 min (Molho, queijo e orégano)\n\n💬 Qual é o seu favorito? Conta aqui nos comentários!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasdecozinha #receitasrapidas #cozinhafacil #ideiasdereceitas #airfryerbrasil"
+}

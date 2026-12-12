@@ -1,0 +1,40 @@
+{
+  "modelo": "dica",
+  "gancho": "3 ERROS COM PÃO DE QUEIJO CONGELADO",
+  "emoji": "🧀",
+  "erros": [
+    {
+      "emoji": "❄️",
+      "errado": "Descongelar antes",
+      "certo": "Direto do congelador"
+    },
+    {
+      "emoji": "🧺",
+      "errado": "Amontoar no cesto",
+      "certo": "Espaço entre eles pra crescer"
+    },
+    {
+      "emoji": "👀",
+      "errado": "Abrir o cesto toda hora",
+      "certo": "Espere 10 minutos pra olhar"
+    }
+  ],
+  "narracao": [
+    "Três erros com pão de queijo congelado na airfryer!",
+    "Erro número um: descongelar antes. O certo é colocar direto do congelador.",
+    "Erro número dois: amontoar no cesto. O certo é deixar espaço entre eles pra crescer.",
+    "Erro número três: abrir o cesto toda hora. O certo é esperar uns dez minutos pra olhar.",
+    "Salva esse vídeo e manda pra quem tem airfryer! E segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/29-erros-pao-de-queijo.mp3",
+  "duracoes": [
+    127,
+    212,
+    213,
+    217,
+    234
+  ],
+  "legenda": "🧀 3 erros com pão de queijo congelado!\n\n❌ Erro 1: Descongelar antes\n✅ Certo: Direto do congelador\n\n❌ Erro 2: Amontoar no cesto\n✅ Certo: Espaço entre eles pra crescer\n\n❌ Erro 3: Abrir o cesto toda hora\n✅ Certo: Espere 10 minutos pra olhar\n\n📲 Manda pra alguém que tem airfryer!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasairfryer #dicasdecozinha #cozinhainteligente #truquesdecozinha #airfryerbrasil"
+}

@@ -1,0 +1,28 @@
+{
+  "modelo": "antesdepois",
+  "gancho": "PÃO DE ONTEM VIRA PÃO DE HOJE!",
+  "emoji": "🥖",
+  "antes": "Pão francês de ontem, duro",
+  "depois": "Crocante como se fosse de hoje!",
+  "temperatura": 180,
+  "minutos": 3,
+  "dica": "Borrife um pouco de água antes!",
+  "narracao": [
+    "Pão de ontem vira pão de hoje na airfryer!",
+    "Antes: pão francês amanhecido, duro. Borrifa um pouquinho de água.",
+    "Cento e oitenta graus por três minutinhos.",
+    "Depois: crocante por fora e macio por dentro, como se fosse de hoje!",
+    "Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/46-antes-depois-pao-amanhecido.mp3",
+  "duracoes": [
+    85,
+    168,
+    98,
+    191,
+    163
+  ],
+  "legenda": "🥖 Pão de ontem vira pão de hoje!\n\n⬅️ Antes: Pão francês de ontem, duro\n🔥 Airfryer a 180°C por 3 minutos\n➡️ Depois: Crocante como se fosse de hoje!\n\n💡 Borrife um pouco de água antes!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #antesedepois #crocante #semoleo #receitasaudavel #airfryerbrasil"
+}

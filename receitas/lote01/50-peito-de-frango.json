@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "PEITO DE FRANGO QUE NÃO FICA SECO!",
+  "titulo": "Peito de Frango",
+  "emoji": "🐔",
+  "ingredientes": [
+    {
+      "emoji": "🐔",
+      "nome": "Filé de peito",
+      "qtd": "2 unidades"
+    },
+    {
+      "emoji": "🫒",
+      "nome": "Azeite",
+      "qtd": "1 colher"
+    },
+    {
+      "emoji": "🧄",
+      "nome": "Alho",
+      "qtd": "2 dentes"
+    },
+    {
+      "emoji": "🌶️",
+      "nome": "Páprica",
+      "qtd": "1 colher chá"
+    },
+    {
+      "emoji": "🧂",
+      "nome": "Sal",
+      "qtd": "a gosto"
+    }
+  ],
+  "passos": [
+    "Abra os filés na mesma espessura",
+    "Tempere com azeite, alho, páprica e sal",
+    "Coloque no cesto sem sobrepor"
+  ],
+  "temperatura": 180,
+  "minutos": 18,
+  "dica": "Descanse 5 minutos antes de cortar!",
+  "narracao": [
+    "Peito de frango que não fica seco? Tem segredo!",
+    "Você vai precisar de dois filés de peito, azeite, alho, páprica e sal.",
+    "Abra os filés pra ficarem da mesma espessura.",
+    "Tempere com o azeite, o alho, a páprica e o sal.",
+    "Coloque no cesto sem sobrepor.",
+    "Cento e oitenta graus por dezoito minutos, virando na metade. Depois, descansa cinco minutos antes de cortar.",
+    "Suculento de verdade! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/50-peito-de-frango.mp3",
+  "duracoes": [
+    114,
+    209,
+    105,
+    136,
+    74,
+    271,
+    245
+  ],
+  "legenda": "🐔 Peito de frango que não fica seco! Receita completa 👇\n\n🛒 Ingredientes:\n• Filé de peito: 2 unidades\n• Azeite: 1 colher\n• Alho: 2 dentes\n• Páprica: 1 colher chá\n• Sal: a gosto\n\n👩‍🍳 Modo de preparo:\n1. Abra os filés na mesma espessura\n2. Tempere com azeite, alho, páprica e sal\n3. Coloque no cesto sem sobrepor\n4. Airfryer a 180°C por 18 minutos\n\n💡 Descanse 5 minutos antes de cortar!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura"
+}

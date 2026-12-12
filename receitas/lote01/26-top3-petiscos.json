@@ -1,0 +1,47 @@
+{
+  "modelo": "top3",
+  "gancho": "3 PETISCOS PRO FIM DE SEMANA NA AIRFRYER",
+  "emoji": "🎉",
+  "pergunta": "QUAL VOCÊ PEDE PRIMEIRO?",
+  "itens": [
+    {
+      "emoji": "🧅",
+      "nome": "Anéis de cebola",
+      "detalhe": "Empanados e crocantes",
+      "temperatura": 200,
+      "minutos": 10
+    },
+    {
+      "emoji": "🍠",
+      "nome": "Mandioca frita",
+      "detalhe": "Cozinhe antes!",
+      "temperatura": 200,
+      "minutos": 20
+    },
+    {
+      "emoji": "🌭",
+      "nome": "Calabresa acebolada",
+      "detalhe": "Clássico de boteco",
+      "temperatura": 200,
+      "minutos": 12
+    }
+  ],
+  "narracao": [
+    "Três petiscos pro fim de semana, todos na airfryer!",
+    "Número três: anéis de cebola empanados. Duzentos graus por dez minutos.",
+    "Número dois: mandioca frita, já cozida. Duzentos graus por vinte minutos.",
+    "E o número um: calabresa acebolada! Duzentos graus por doze minutos.",
+    "Qual você pede primeiro? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/26-top3-petiscos.mp3",
+  "duracoes": [
+    135,
+    214,
+    209,
+    189,
+    228
+  ],
+  "legenda": "🎉 3 petiscos pro fim de semana na airfryer!\n\n#3 🧅 Anéis de cebola: 200°C por 10 min (Empanados e crocantes)\n#2 🍠 Mandioca frita: 200°C por 20 min (Cozinhe antes!)\n👑 #1 🌭 Calabresa acebolada: 200°C por 12 min (Clássico de boteco)\n\n💬 Qual você pede primeiro? Conta aqui nos comentários!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasdecozinha #receitasrapidas #cozinhafacil #ideiasdereceitas #airfryerbrasil"
+}

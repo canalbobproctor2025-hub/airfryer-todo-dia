@@ -1,0 +1,28 @@
+{
+  "modelo": "antesdepois",
+  "gancho": "PÃO DE QUEIJO DIRETO DO CONGELADOR!",
+  "emoji": "🧀",
+  "antes": "Direto do congelador, sem descongelar",
+  "depois": "Estufado e dourado!",
+  "temperatura": 180,
+  "minutos": 15,
+  "dica": "Deixe espaço entre eles!",
+  "narracao": [
+    "Pão de queijo direto do congelador? Olha a diferença!",
+    "Antes: tira do congelador e coloca no cesto, sem descongelar.",
+    "Cento e oitenta graus por quinze minutos, com espaço entre eles.",
+    "Depois: estufado, dourado e quentinho por dentro!",
+    "Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/04-antes-depois-pao-de-queijo.mp3",
+  "duracoes": [
+    131,
+    146,
+    145,
+    123,
+    163
+  ],
+  "legenda": "🧀 Pão de queijo direto do congelador!\n\n⬅️ Antes: Direto do congelador, sem descongelar\n🔥 Airfryer a 180°C por 15 minutos\n➡️ Depois: Estufado e dourado!\n\n💡 Deixe espaço entre eles!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #antesedepois #crocante #semoleo #receitasaudavel #airfryerbrasil"
+}

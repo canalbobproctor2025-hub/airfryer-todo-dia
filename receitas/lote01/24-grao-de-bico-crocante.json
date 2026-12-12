@@ -1,0 +1,58 @@
+{
+  "modelo": "receita",
+  "gancho": "PETISCO SAUDÁVEL QUE ESTALA IGUAL AMENDOIM!",
+  "titulo": "Grão-de-bico Crocante",
+  "emoji": "🫘",
+  "ingredientes": [
+    {
+      "emoji": "🫘",
+      "nome": "Grão-de-bico cozido",
+      "qtd": "2 xícaras"
+    },
+    {
+      "emoji": "🫒",
+      "nome": "Azeite",
+      "qtd": "1 colher"
+    },
+    {
+      "emoji": "🌶️",
+      "nome": "Páprica",
+      "qtd": "1 colher chá"
+    },
+    {
+      "emoji": "🧂",
+      "nome": "Sal",
+      "qtd": "a gosto"
+    }
+  ],
+  "passos": [
+    "Escorra bem o grão-de-bico cozido",
+    "Seque muito bem com pano limpo",
+    "Misture com azeite, páprica e sal"
+  ],
+  "temperatura": 200,
+  "minutos": 15,
+  "dica": "Agite o cesto duas vezes!",
+  "narracao": [
+    "Petisco saudável que estala igual amendoim!",
+    "Você vai precisar de duas xícaras de grão-de-bico cozido, azeite, páprica e sal.",
+    "Escorra bem o grão-de-bico.",
+    "Seque muito bem com um pano limpo.",
+    "Misture com o azeite, a páprica e o sal.",
+    "Duzentos graus por quinze minutos, agitando o cesto duas vezes.",
+    "Crocante e viciante! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/24-grao-de-bico-crocante.mp3",
+  "duracoes": [
+    100,
+    196,
+    75,
+    80,
+    107,
+    152,
+    258
+  ],
+  "legenda": "🫘 Petisco saudável que estala igual amendoim! Receita completa 👇\n\n🛒 Ingredientes:\n• Grão-de-bico cozido: 2 xícaras\n• Azeite: 1 colher\n• Páprica: 1 colher chá\n• Sal: a gosto\n\n👩‍🍳 Modo de preparo:\n1. Escorra bem o grão-de-bico cozido\n2. Seque muito bem com pano limpo\n3. Misture com azeite, páprica e sal\n4. Airfryer a 200°C por 15 minutos\n\n💡 Agite o cesto duas vezes!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura"
+}

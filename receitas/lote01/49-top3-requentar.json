@@ -1,0 +1,47 @@
+{
+  "modelo": "top3",
+  "gancho": "3 COISAS QUE FICAM MELHORES REQUENTADAS NA AIRFRYER",
+  "emoji": "🔥",
+  "pergunta": "AINDA USA MICRO-ONDAS?",
+  "itens": [
+    {
+      "emoji": "🍟",
+      "nome": "Batata frita",
+      "detalhe": "Volta sequinha",
+      "temperatura": 200,
+      "minutos": 4
+    },
+    {
+      "emoji": "🍗",
+      "nome": "Frango frito",
+      "detalhe": "A pele fica crocante de novo",
+      "temperatura": 180,
+      "minutos": 6
+    },
+    {
+      "emoji": "🍕",
+      "nome": "Pizza",
+      "detalhe": "Nada de pizza borrachuda",
+      "temperatura": 180,
+      "minutos": 4
+    }
+  ],
+  "narracao": [
+    "Três coisas que ficam muito melhores requentadas na airfryer!",
+    "Número três: batata frita do delivery. Duzentos graus por quatro minutos, e ela volta sequinha.",
+    "Número dois: frango frito de ontem. Cento e oitenta graus por seis minutos.",
+    "E o número um: pizza! Cento e oitenta graus por quatro minutos, nada de pizza borrachuda.",
+    "Você ainda usa o micro-ondas? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/49-top3-requentar.mp3",
+  "duracoes": [
+    137,
+    262,
+    180,
+    233,
+    240
+  ],
+  "legenda": "🔥 3 coisas que ficam melhores requentadas na airfryer!\n\n#3 🍟 Batata frita: 200°C por 4 min (Volta sequinha)\n#2 🍗 Frango frito: 180°C por 6 min (A pele fica crocante de novo)\n👑 #1 🍕 Pizza: 180°C por 4 min (Nada de pizza borrachuda)\n\n💬 Ainda usa micro-ondas? Conta aqui nos comentários!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasdecozinha #receitasrapidas #cozinhafacil #ideiasdereceitas #airfryerbrasil"
+}

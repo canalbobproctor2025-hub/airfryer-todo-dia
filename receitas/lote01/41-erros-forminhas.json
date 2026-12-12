@@ -1,0 +1,40 @@
+{
+  "modelo": "dica",
+  "gancho": "3 ERROS COM FORMINHAS NA AIRFRYER",
+  "emoji": "🥧",
+  "erros": [
+    {
+      "emoji": "🍶",
+      "errado": "Vidro que não vai ao forno",
+      "certo": "Só formas próprias pra forno"
+    },
+    {
+      "emoji": "📏",
+      "errado": "Forma que tampa o cesto todo",
+      "certo": "Deixe espaço nas laterais"
+    },
+    {
+      "emoji": "🧈",
+      "errado": "Não untar a forma",
+      "certo": "Unte com óleo ou manteiga"
+    }
+  ],
+  "narracao": [
+    "Três erros com forminhas na airfryer!",
+    "Erro número um: usar vidro que não vai ao forno. O certo é usar só formas próprias pra forno.",
+    "Erro número dois: usar uma forma que tampa o cesto todo. O certo é deixar espaço nas laterais pro ar circular.",
+    "Erro número três: não untar a forma. O certo é untar com óleo ou manteiga.",
+    "Salva esse vídeo e manda pra quem tem airfryer! E segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/41-erros-forminhas.mp3",
+  "duracoes": [
+    90,
+    266,
+    267,
+    214,
+    235
+  ],
+  "legenda": "🥧 3 erros com forminhas na airfryer!\n\n❌ Erro 1: Vidro que não vai ao forno\n✅ Certo: Só formas próprias pra forno\n\n❌ Erro 2: Forma que tampa o cesto todo\n✅ Certo: Deixe espaço nas laterais\n\n❌ Erro 3: Não untar a forma\n✅ Certo: Unte com óleo ou manteiga\n\n📲 Manda pra alguém que tem airfryer!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasairfryer #dicasdecozinha #cozinhainteligente #truquesdecozinha #airfryerbrasil"
+}

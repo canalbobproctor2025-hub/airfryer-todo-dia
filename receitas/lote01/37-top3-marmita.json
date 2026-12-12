@@ -1,0 +1,47 @@
+{
+  "modelo": "top3",
+  "gancho": "3 PROTEÍNAS PRA MARMITA DA SEMANA",
+  "emoji": "🍱",
+  "pergunta": "O QUE VAI NA SUA MARMITA?",
+  "itens": [
+    {
+      "emoji": "🐟",
+      "nome": "Tilápia",
+      "detalhe": "Com limão e sal",
+      "temperatura": 200,
+      "minutos": 12
+    },
+    {
+      "emoji": "🍔",
+      "nome": "Hambúrguer caseiro",
+      "detalhe": "Bem passado e suculento",
+      "temperatura": 180,
+      "minutos": 14
+    },
+    {
+      "emoji": "🐔",
+      "nome": "Peito de frango",
+      "detalhe": "Descanse antes de cortar",
+      "temperatura": 180,
+      "minutos": 18
+    }
+  ],
+  "narracao": [
+    "Três proteínas pra marmita da semana, todas na airfryer!",
+    "Número três: filé de tilápia com limão. Duzentos graus por doze minutos.",
+    "Número dois: hambúrguer caseiro. Cento e oitenta graus por quatorze minutos.",
+    "E o número um: peito de frango suculento! Cento e oitenta graus por dezoito minutos, virando na metade.",
+    "O que vai na sua marmita? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/37-top3-marmita.mp3",
+  "duracoes": [
+    150,
+    192,
+    172,
+    258,
+    247
+  ],
+  "legenda": "🍱 3 proteínas pra marmita da semana!\n\n#3 🐟 Tilápia: 200°C por 12 min (Com limão e sal)\n#2 🍔 Hambúrguer caseiro: 180°C por 14 min (Bem passado e suculento)\n👑 #1 🐔 Peito de frango: 180°C por 18 min (Descanse antes de cortar)\n\n💬 O que vai na sua marmita? Conta aqui nos comentários!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasdecozinha #receitasrapidas #cozinhafacil #ideiasdereceitas #airfryerbrasil"
+}

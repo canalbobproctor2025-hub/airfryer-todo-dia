@@ -1,0 +1,517 @@
+{
+  "modelo": "receita",
+  "videos": [
+    {
+      "nome": "frango-a-passarinho", "gancho": "FRANGO A PASSARINHO SEM FRITAR!", "titulo": "Frango a Passarinho", "emoji": "🍗",
+      "ingredientes": [
+        { "emoji": "🍗", "nome": "Frango a passarinho", "qtd": "1 kg" },
+        { "emoji": "🧄", "nome": "Alho", "qtd": "4 dentes" },
+        { "emoji": "🍋", "nome": "Limão", "qtd": "1 unidade" },
+        { "emoji": "🧂", "nome": "Sal", "qtd": "a gosto" },
+        { "emoji": "🌶️", "nome": "Páprica", "qtd": "1 colher" }
+      ],
+      "passos": ["Tempere o frango com alho, limão e sal", "Deixe pegar gosto por 30 minutos", "Polvilhe a páprica e arrume no cesto"],
+      "temperatura": 200, "minutos": 25, "dica": "Vire os pedaços na metade do tempo!",
+      "narracao": [
+        "Frango a passarinho sem fritar? Dá sim, e fica sequinho!",
+        "Você vai precisar de um quilo de frango a passarinho, quatro dentes de alho, um limão, sal e páprica.",
+        "Tempere o frango com o alho, o limão e o sal.",
+        "Deixe pegar gosto por uns trinta minutos.",
+        "Polvilhe a páprica e arrume os pedaços no cesto, sem amontoar.",
+        "Duzentos graus por vinte e cinco minutos, virando os pedaços na metade do tempo.",
+        "Fica crocante por fora e suculento por dentro! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "batata-palito", "gancho": "BATATA FRITA SEM ÓLEO QUENTE!", "titulo": "Batata Palito", "emoji": "🍟",
+      "ingredientes": [
+        { "emoji": "🥔", "nome": "Batatas", "qtd": "3 grandes" },
+        { "emoji": "🫒", "nome": "Azeite", "qtd": "1 colher" },
+        { "emoji": "🧂", "nome": "Sal", "qtd": "a gosto" }
+      ],
+      "passos": ["Corte em palitos do mesmo tamanho", "Deixe 20 min na água e seque muito bem", "Misture com o azeite e coloque no cesto"],
+      "temperatura": 200, "minutos": 20, "dica": "Sal só depois de pronta!",
+      "narracao": [
+        "Batata frita sem óleo quente? Vem que eu te mostro!",
+        "Você só precisa de três batatas grandes, uma colher de azeite e sal.",
+        "Corte as batatas em palitos do mesmo tamanho.",
+        "Deixe vinte minutos na água e seque muito bem.",
+        "Misture com o azeite e coloque no cesto.",
+        "Duzentos graus por vinte minutos, agitando o cesto na metade. E o sal, só depois de pronta!",
+        "Sequinha e crocante! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "linguica-toscana", "gancho": "LINGUIÇA DOURADINHA SEM SUJAR O FOGÃO!", "titulo": "Linguiça Toscana", "emoji": "🌭",
+      "ingredientes": [
+        { "emoji": "🌭", "nome": "Linguiça toscana", "qtd": "500 g" },
+        { "emoji": "🧅", "nome": "Cebola", "qtd": "1 unidade" },
+        { "emoji": "🌿", "nome": "Cheiro-verde", "qtd": "a gosto" }
+      ],
+      "passos": ["Coloque as linguiças inteiras no cesto", "Asse por 12 minutos e vire", "Junte a cebola em rodelas e termine"],
+      "temperatura": 200, "minutos": 18, "dica": "Não precisa furar a linguiça!",
+      "narracao": [
+        "Linguiça douradinha sem sujar o fogão? Olha isso!",
+        "Você vai precisar de meio quilo de linguiça toscana, uma cebola e cheiro-verde.",
+        "Coloque as linguiças inteiras no cesto.",
+        "Asse por doze minutos e vire as linguiças.",
+        "Junte a cebola em rodelas e deixe terminar.",
+        "No total são duzentos graus por dezoito minutos. E não precisa furar a linguiça!",
+        "Finaliza com cheiro-verde e pronto! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "omelete", "gancho": "OMELETE FOFINHO SEM VIRAR NA FRIGIDEIRA!", "titulo": "Omelete", "emoji": "🍳",
+      "ingredientes": [
+        { "emoji": "🥚", "nome": "Ovos", "qtd": "3 unidades" },
+        { "emoji": "🍅", "nome": "Tomate", "qtd": "meio" },
+        { "emoji": "🧀", "nome": "Queijo ralado", "qtd": "2 colheres" },
+        { "emoji": "🌿", "nome": "Cebolinha", "qtd": "a gosto" },
+        { "emoji": "🧂", "nome": "Sal", "qtd": "1 pitada" }
+      ],
+      "passos": ["Bata os ovos com uma pitada de sal", "Misture o tomate, o queijo e a cebolinha", "Despeje numa forminha untada"],
+      "temperatura": 160, "minutos": 10, "dica": "Use forma que vai ao forno!",
+      "narracao": [
+        "Omelete fofinho, sem precisar virar na frigideira!",
+        "Você vai precisar de três ovos, meio tomate, duas colheres de queijo ralado, cebolinha e sal.",
+        "Bata os ovos com uma pitada de sal.",
+        "Misture o tomate, o queijo e a cebolinha.",
+        "Despeje numa forminha untada que vai ao forno.",
+        "Cento e sessenta graus por dez minutos, até ficar firme no meio.",
+        "Fica alto e fofinho! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "pao-de-alho", "gancho": "PÃO DE ALHO DE CHURRASCARIA EM CASA!", "titulo": "Pão de Alho", "emoji": "🥖",
+      "ingredientes": [
+        { "emoji": "🥖", "nome": "Pão francês", "qtd": "4 unidades" },
+        { "emoji": "🧈", "nome": "Manteiga", "qtd": "3 colheres" },
+        { "emoji": "🧄", "nome": "Alho", "qtd": "3 dentes" },
+        { "emoji": "🌿", "nome": "Salsinha", "qtd": "a gosto" },
+        { "emoji": "🧀", "nome": "Parmesão", "qtd": "2 colheres" }
+      ],
+      "passos": ["Misture manteiga, alho amassado e salsinha", "Corte os pães sem separar as fatias", "Recheie, polvilhe parmesão e leve ao cesto"],
+      "temperatura": 180, "minutos": 6, "dica": "Fica pronto em 6 minutinhos!",
+      "narracao": [
+        "Pão de alho de churrascaria, feito em casa!",
+        "Você vai precisar de quatro pães franceses, três colheres de manteiga, três dentes de alho, salsinha e parmesão.",
+        "Misture a manteiga com o alho amassado e a salsinha.",
+        "Corte os pães em fatias, sem separar até o fim.",
+        "Recheie com a pastinha, polvilhe o parmesão e leve ao cesto.",
+        "Cento e oitenta graus por seis minutinhos.",
+        "Crocante e cheiroso! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "brocolis-crocante", "gancho": "BRÓCOLIS QUE ATÉ CRIANÇA COME!", "titulo": "Brócolis Crocante", "emoji": "🥦",
+      "ingredientes": [
+        { "emoji": "🥦", "nome": "Brócolis", "qtd": "1 maço" },
+        { "emoji": "🫒", "nome": "Azeite", "qtd": "1 colher" },
+        { "emoji": "🧄", "nome": "Alho", "qtd": "2 dentes" },
+        { "emoji": "🧂", "nome": "Sal", "qtd": "a gosto" },
+        { "emoji": "🧀", "nome": "Parmesão", "qtd": "2 colheres" }
+      ],
+      "passos": ["Separe o brócolis em floretes", "Misture com azeite, alho e sal", "Espalhe no cesto e cubra com parmesão"],
+      "temperatura": 190, "minutos": 10, "dica": "Floretes secos ficam mais crocantes!",
+      "narracao": [
+        "Brócolis que até criança come? Confia!",
+        "Você vai precisar de um maço de brócolis, uma colher de azeite, dois dentes de alho, sal e parmesão.",
+        "Separe o brócolis em floretes.",
+        "Misture com o azeite, o alho e o sal.",
+        "Espalhe no cesto e cubra com o parmesão.",
+        "Cento e noventa graus por dez minutos.",
+        "Fica douradinho e crocante! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "mandioca-frita", "gancho": "MANDIOCA FRITA SEM FRITURA!", "titulo": "Mandioca Frita", "emoji": "🍠",
+      "ingredientes": [
+        { "emoji": "🍠", "nome": "Mandioca", "qtd": "500 g" },
+        { "emoji": "🫒", "nome": "Azeite", "qtd": "1 colher" },
+        { "emoji": "🧂", "nome": "Sal", "qtd": "a gosto" }
+      ],
+      "passos": ["Cozinhe a mandioca até ficar macia", "Escorra, corte em palitos e deixe esfriar", "Pincele azeite e arrume no cesto"],
+      "temperatura": 200, "minutos": 20, "dica": "Mandioca fria fica mais crocante!",
+      "narracao": [
+        "Mandioca frita, sem fritura nenhuma!",
+        "Você vai precisar de meio quilo de mandioca, uma colher de azeite e sal.",
+        "Cozinhe a mandioca até ficar macia.",
+        "Escorra, corte em palitos e deixe esfriar.",
+        "Pincele o azeite e arrume no cesto.",
+        "Duzentos graus por vinte minutos, agitando na metade.",
+        "Crocante por fora e macia por dentro! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "salmao", "gancho": "SALMÃO DE RESTAURANTE EM 12 MINUTOS!", "titulo": "Salmão", "emoji": "🐟",
+      "ingredientes": [
+        { "emoji": "🐟", "nome": "Salmão", "qtd": "2 postas" },
+        { "emoji": "🍋", "nome": "Limão", "qtd": "meio" },
+        { "emoji": "🫒", "nome": "Azeite", "qtd": "1 colher" },
+        { "emoji": "🧂", "nome": "Sal", "qtd": "a gosto" },
+        { "emoji": "🌿", "nome": "Ervas finas", "qtd": "1 pitada" }
+      ],
+      "passos": ["Seque bem as postas com papel toalha", "Tempere com limão, sal, azeite e ervas", "Coloque no cesto com a pele pra baixo"],
+      "temperatura": 180, "minutos": 12, "dica": "Não precisa virar!",
+      "narracao": [
+        "Salmão de restaurante em doze minutos!",
+        "Você vai precisar de duas postas de salmão, meio limão, azeite, sal e ervas finas.",
+        "Seque bem as postas com papel toalha.",
+        "Tempere com o limão, o sal, o azeite e as ervas.",
+        "Coloque no cesto com a pele virada pra baixo.",
+        "Cento e oitenta graus por doze minutos, e não precisa virar.",
+        "Douradinho e suculento! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "tilapia-empanada", "gancho": "PEIXE EMPANADO CROCANTE SEM ÓLEO!", "titulo": "Tilápia Empanada", "emoji": "🐠",
+      "ingredientes": [
+        { "emoji": "🐟", "nome": "Filé de tilápia", "qtd": "4 unidades" },
+        { "emoji": "🥚", "nome": "Ovo", "qtd": "1 unidade" },
+        { "emoji": "🍞", "nome": "Farinha panko", "qtd": "1 xícara" },
+        { "emoji": "🍋", "nome": "Limão", "qtd": "meio" },
+        { "emoji": "🧂", "nome": "Sal", "qtd": "a gosto" }
+      ],
+      "passos": ["Tempere os filés com limão e sal", "Passe no ovo batido e depois na panko", "Arrume no cesto sem sobrepor"],
+      "temperatura": 200, "minutos": 12, "dica": "Borrife azeite pra dourar mais!",
+      "narracao": [
+        "Peixe empanado crocante, sem uma gota de óleo quente!",
+        "Você vai precisar de quatro filés de tilápia, um ovo, uma xícara de farinha panko, limão e sal.",
+        "Tempere os filés com o limão e o sal.",
+        "Passe no ovo batido e depois na farinha panko.",
+        "Arrume no cesto, sem sobrepor os filés.",
+        "Duzentos graus por doze minutos, virando na metade.",
+        "Crocante de verdade! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "coxa-e-sobrecoxa", "gancho": "COXA E SOBRECOXA COM PELE CROCANTE!", "titulo": "Coxa e Sobrecoxa", "emoji": "🍗",
+      "ingredientes": [
+        { "emoji": "🍗", "nome": "Coxa e sobrecoxa", "qtd": "4 peças" },
+        { "emoji": "🧄", "nome": "Alho", "qtd": "3 dentes" },
+        { "emoji": "🍋", "nome": "Limão", "qtd": "1 unidade" },
+        { "emoji": "🧂", "nome": "Sal", "qtd": "a gosto" },
+        { "emoji": "🌶️", "nome": "Páprica", "qtd": "1 colher" }
+      ],
+      "passos": ["Tempere com alho, limão, sal e páprica", "Deixe marinar por 30 minutos", "Coloque no cesto com a pele pra baixo"],
+      "temperatura": 190, "minutos": 30, "dica": "Na metade, vire com a pele pra cima!",
+      "narracao": [
+        "Coxa e sobrecoxa com a pele crocante!",
+        "Você vai precisar de quatro peças de coxa e sobrecoxa, três dentes de alho, um limão, sal e páprica.",
+        "Tempere o frango com o alho, o limão, o sal e a páprica.",
+        "Deixe marinar por trinta minutos.",
+        "Coloque no cesto com a pele virada pra baixo.",
+        "Cento e noventa graus por trinta minutos, virando com a pele pra cima na metade.",
+        "Pele sequinha e carne suculenta! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "pizza-pao-sirio", "gancho": "PIZZA EM 6 MINUTOS COM PÃO SÍRIO!", "titulo": "Pizza de Pão Sírio", "emoji": "🍕",
+      "ingredientes": [
+        { "emoji": "🫓", "nome": "Pão sírio", "qtd": "1 unidade" },
+        { "emoji": "🥫", "nome": "Molho de tomate", "qtd": "3 colheres" },
+        { "emoji": "🧀", "nome": "Mussarela", "qtd": "100 g" },
+        { "emoji": "🍅", "nome": "Tomate", "qtd": "em rodelas" },
+        { "emoji": "🌿", "nome": "Orégano", "qtd": "a gosto" }
+      ],
+      "passos": ["Espalhe o molho sobre o pão sírio", "Cubra com mussarela e rodelas de tomate", "Finalize com orégano e leve ao cesto"],
+      "temperatura": 180, "minutos": 6, "dica": "Queijo derretido e borda crocante!",
+      "narracao": [
+        "Pizza em seis minutos, com pão sírio!",
+        "Você vai precisar de um pão sírio, molho de tomate, mussarela, tomate e orégano.",
+        "Espalhe o molho sobre o pão sírio.",
+        "Cubra com a mussarela e as rodelas de tomate.",
+        "Finalize com orégano e leve ao cesto.",
+        "Cento e oitenta graus por seis minutos.",
+        "Queijo derretendo e borda crocante! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "grao-de-bico-crocante", "gancho": "PETISCO SAUDÁVEL QUE ESTALA IGUAL AMENDOIM!", "titulo": "Grão-de-bico Crocante", "emoji": "🫘",
+      "ingredientes": [
+        { "emoji": "🫘", "nome": "Grão-de-bico cozido", "qtd": "2 xícaras" },
+        { "emoji": "🫒", "nome": "Azeite", "qtd": "1 colher" },
+        { "emoji": "🌶️", "nome": "Páprica", "qtd": "1 colher chá" },
+        { "emoji": "🧂", "nome": "Sal", "qtd": "a gosto" }
+      ],
+      "passos": ["Escorra bem o grão-de-bico cozido", "Seque muito bem com pano limpo", "Misture com azeite, páprica e sal"],
+      "temperatura": 200, "minutos": 15, "dica": "Agite o cesto duas vezes!",
+      "narracao": [
+        "Petisco saudável que estala igual amendoim!",
+        "Você vai precisar de duas xícaras de grão-de-bico cozido, azeite, páprica e sal.",
+        "Escorra bem o grão-de-bico.",
+        "Seque muito bem com um pano limpo.",
+        "Misture com o azeite, a páprica e o sal.",
+        "Duzentos graus por quinze minutos, agitando o cesto duas vezes.",
+        "Crocante e viciante! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "abobrinha-parmesao", "gancho": "ABOBRINHA CROCANTE COM PARMESÃO!", "titulo": "Abobrinha com Parmesão", "emoji": "🥒",
+      "ingredientes": [
+        { "emoji": "🥒", "nome": "Abobrinha", "qtd": "1 unidade" },
+        { "emoji": "🫒", "nome": "Azeite", "qtd": "1 colher" },
+        { "emoji": "🧂", "nome": "Sal", "qtd": "a gosto" },
+        { "emoji": "🌿", "nome": "Orégano", "qtd": "a gosto" },
+        { "emoji": "🧀", "nome": "Parmesão", "qtd": "3 colheres" }
+      ],
+      "passos": ["Corte a abobrinha em rodelas iguais", "Tempere com azeite, sal e orégano", "Arrume no cesto e cubra com parmesão"],
+      "temperatura": 180, "minutos": 12, "dica": "Rodelas da mesma espessura!",
+      "narracao": [
+        "Abobrinha crocante com parmesão, fica viciante!",
+        "Você vai precisar de uma abobrinha, azeite, sal, orégano e parmesão.",
+        "Corte a abobrinha em rodelas da mesma espessura.",
+        "Tempere com o azeite, o sal e o orégano.",
+        "Arrume no cesto e cubra com o parmesão.",
+        "Cento e oitenta graus por doze minutos.",
+        "Douradinha e cheia de sabor! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "iscas-de-frango", "gancho": "ISCAS DE FRANGO MELHORES QUE NUGGETS!", "titulo": "Iscas de Frango", "emoji": "🐔",
+      "ingredientes": [
+        { "emoji": "🐔", "nome": "Peito de frango", "qtd": "500 g" },
+        { "emoji": "🥚", "nome": "Ovo", "qtd": "1 unidade" },
+        { "emoji": "🍞", "nome": "Farinha de rosca", "qtd": "1 xícara" },
+        { "emoji": "🧄", "nome": "Alho", "qtd": "2 dentes" },
+        { "emoji": "🧂", "nome": "Sal", "qtd": "a gosto" }
+      ],
+      "passos": ["Corte o frango em tiras e tempere", "Passe no ovo e na farinha de rosca", "Arrume as tiras no cesto"],
+      "temperatura": 200, "minutos": 15, "dica": "Vire na metade do tempo!",
+      "narracao": [
+        "Iscas de frango melhores que nuggets!",
+        "Você vai precisar de meio quilo de peito de frango, um ovo, farinha de rosca, alho e sal.",
+        "Corte o frango em tiras e tempere com alho e sal.",
+        "Passe no ovo batido e depois na farinha de rosca.",
+        "Arrume as tiras no cesto, sem amontoar.",
+        "Duzentos graus por quinze minutos, virando na metade.",
+        "Crocante por fora e macia por dentro! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "hamburguer-caseiro", "gancho": "HAMBÚRGUER CASEIRO SEM FUMAÇA NA COZINHA!", "titulo": "Hambúrguer Caseiro", "emoji": "🍔",
+      "ingredientes": [
+        { "emoji": "🥩", "nome": "Carne moída", "qtd": "500 g" },
+        { "emoji": "🧅", "nome": "Cebola", "qtd": "meia" },
+        { "emoji": "🧂", "nome": "Sal", "qtd": "a gosto" },
+        { "emoji": "🌶️", "nome": "Pimenta-do-reino", "qtd": "1 pitada" }
+      ],
+      "passos": ["Misture a carne com cebola ralada, sal e pimenta", "Modele discos e aperte o centro", "Coloque no cesto com espaço entre eles"],
+      "temperatura": 180, "minutos": 14, "dica": "Vire na metade do tempo!",
+      "narracao": [
+        "Hambúrguer caseiro sem fumaça na cozinha!",
+        "Você vai precisar de meio quilo de carne moída, meia cebola, sal e pimenta-do-reino.",
+        "Misture a carne com a cebola ralada, o sal e a pimenta.",
+        "Modele os discos e aperte o centro com o dedo.",
+        "Coloque no cesto com espaço entre eles.",
+        "Cento e oitenta graus por quatorze minutos, virando na metade.",
+        "Suculento e bem passado! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "batata-doce", "gancho": "BATATA-DOCE CROCANTE PRA DIETA!", "titulo": "Batata-doce", "emoji": "🍠",
+      "ingredientes": [
+        { "emoji": "🍠", "nome": "Batata-doce", "qtd": "2 médias" },
+        { "emoji": "🫒", "nome": "Azeite", "qtd": "1 colher" },
+        { "emoji": "🧂", "nome": "Sal", "qtd": "a gosto" },
+        { "emoji": "🌿", "nome": "Alecrim", "qtd": "1 ramo" }
+      ],
+      "passos": ["Corte a batata-doce em palitos", "Seque bem com papel toalha", "Tempere com azeite, sal e alecrim"],
+      "temperatura": 200, "minutos": 20, "dica": "Agite o cesto na metade!",
+      "narracao": [
+        "Batata-doce crocante, perfeita pra dieta!",
+        "Você vai precisar de duas batatas-doces, azeite, sal e alecrim.",
+        "Corte a batata-doce em palitos.",
+        "Seque bem com papel toalha.",
+        "Tempere com o azeite, o sal e o alecrim.",
+        "Duzentos graus por vinte minutos, agitando na metade.",
+        "Sequinha e docinha! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "pastel-de-queijo", "gancho": "PASTEL DE FEIRA SEM FRITAR!", "titulo": "Pastel de Queijo", "emoji": "🥟",
+      "ingredientes": [
+        { "emoji": "🥟", "nome": "Massa de pastel", "qtd": "6 discos" },
+        { "emoji": "🧀", "nome": "Mussarela", "qtd": "150 g" },
+        { "emoji": "🌿", "nome": "Orégano", "qtd": "a gosto" },
+        { "emoji": "🫒", "nome": "Óleo", "qtd": "1 colher" }
+      ],
+      "passos": ["Recheie os discos com queijo e orégano", "Feche apertando as bordas com um garfo", "Pincele óleo dos dois lados"],
+      "temperatura": 200, "minutos": 8, "dica": "Vire na metade pra dourar por igual!",
+      "narracao": [
+        "Pastel de feira sem fritar? Fica bolhudo sim!",
+        "Você vai precisar de seis discos de massa de pastel, mussarela, orégano e um pouco de óleo.",
+        "Recheie os discos com o queijo e o orégano.",
+        "Feche apertando as bordas com um garfo.",
+        "Pincele um pouquinho de óleo dos dois lados.",
+        "Duzentos graus por oito minutos, virando na metade.",
+        "Crocante igual de feira! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "costelinha-suina", "gancho": "COSTELINHA QUE SOLTA DO OSSO!", "titulo": "Costelinha Suína", "emoji": "🍖",
+      "ingredientes": [
+        { "emoji": "🍖", "nome": "Costelinha suína", "qtd": "1 kg" },
+        { "emoji": "🧄", "nome": "Alho", "qtd": "4 dentes" },
+        { "emoji": "🍋", "nome": "Limão", "qtd": "1 unidade" },
+        { "emoji": "🧂", "nome": "Sal", "qtd": "a gosto" },
+        { "emoji": "🌶️", "nome": "Páprica", "qtd": "1 colher" }
+      ],
+      "passos": ["Tempere com alho, limão, sal e páprica", "Deixe marinar por 1 hora", "Corte em pedaços e arrume no cesto"],
+      "temperatura": 180, "minutos": 40, "dica": "Vire na metade do tempo!",
+      "narracao": [
+        "Costelinha que solta do osso, feita na airfryer!",
+        "Você vai precisar de um quilo de costelinha suína, quatro dentes de alho, um limão, sal e páprica.",
+        "Tempere a costelinha com o alho, o limão, o sal e a páprica.",
+        "Deixe marinar por uma hora.",
+        "Corte em pedaços e arrume no cesto.",
+        "Cento e oitenta graus por quarenta minutos, virando na metade.",
+        "Macia e douradinha! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "cenoura-com-mel", "gancho": "CENOURA ASSADA COM MEL: PRECISA PROVAR!", "titulo": "Cenoura com Mel", "emoji": "🥕",
+      "ingredientes": [
+        { "emoji": "🥕", "nome": "Cenoura", "qtd": "3 unidades" },
+        { "emoji": "🍯", "nome": "Mel", "qtd": "1 colher" },
+        { "emoji": "🫒", "nome": "Azeite", "qtd": "1 colher" },
+        { "emoji": "🧂", "nome": "Sal", "qtd": "1 pitada" },
+        { "emoji": "🌿", "nome": "Tomilho", "qtd": "a gosto" }
+      ],
+      "passos": ["Corte as cenouras em palitos grossos", "Misture com mel, azeite, sal e tomilho", "Espalhe tudo no cesto"],
+      "temperatura": 190, "minutos": 15, "dica": "Agite o cesto na metade!",
+      "narracao": [
+        "Cenoura assada com mel. Você precisa provar!",
+        "Você vai precisar de três cenouras, uma colher de mel, azeite, uma pitada de sal e tomilho.",
+        "Corte as cenouras em palitos grossos.",
+        "Misture com o mel, o azeite, o sal e o tomilho.",
+        "Espalhe tudo no cesto.",
+        "Cento e noventa graus por quinze minutos, agitando na metade.",
+        "Caramelizada e macia! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "bolo-de-caneca", "gancho": "BOLO DE CHOCOLATE EM 12 MINUTOS!", "titulo": "Bolo de Caneca", "emoji": "🍫",
+      "ingredientes": [
+        { "emoji": "🥚", "nome": "Ovo", "qtd": "1 unidade" },
+        { "emoji": "🥛", "nome": "Leite e óleo", "qtd": "4 e 2 colheres" },
+        { "emoji": "🌾", "nome": "Farinha de trigo", "qtd": "4 colheres" },
+        { "emoji": "🍬", "nome": "Açúcar", "qtd": "3 colheres" },
+        { "emoji": "🍫", "nome": "Chocolate em pó", "qtd": "2 colheres" }
+      ],
+      "passos": ["Misture o ovo, o leite e o óleo", "Junte a farinha, o açúcar e o chocolate", "Coloque numa caneca que vai ao forno"],
+      "temperatura": 160, "minutos": 12, "dica": "Encha só até a metade da caneca!",
+      "narracao": [
+        "Bolo de chocolate em doze minutos, na airfryer!",
+        "Você vai precisar de um ovo, quatro colheres de leite, duas de óleo, quatro de farinha, três de açúcar e duas de chocolate em pó.",
+        "Misture o ovo, o leite e o óleo.",
+        "Junte a farinha, o açúcar e o chocolate em pó.",
+        "Coloque numa caneca que vai ao forno, só até a metade.",
+        "Cento e sessenta graus por doze minutos.",
+        "Fofinho e quentinho! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "maca-assada", "gancho": "MAÇÃ ASSADA COM CANELA EM 15 MINUTOS!", "titulo": "Maçã Assada", "emoji": "🍎",
+      "ingredientes": [
+        { "emoji": "🍎", "nome": "Maçãs", "qtd": "2 unidades" },
+        { "emoji": "🍯", "nome": "Açúcar mascavo", "qtd": "2 colheres" },
+        { "emoji": "🧈", "nome": "Manteiga", "qtd": "1 colher" },
+        { "emoji": "🍂", "nome": "Canela", "qtd": "1 colher chá" }
+      ],
+      "passos": ["Corte as maçãs ao meio e tire as sementes", "Recheie com açúcar mascavo, canela e manteiga", "Coloque no cesto com o recheio pra cima"],
+      "temperatura": 180, "minutos": 15, "dica": "Sirva com uma bola de sorvete!",
+      "narracao": [
+        "Maçã assada com canela, sobremesa em quinze minutos!",
+        "Você vai precisar de duas maçãs, açúcar mascavo, manteiga e canela.",
+        "Corte as maçãs ao meio e tire as sementes.",
+        "Recheie com o açúcar mascavo, a canela e a manteiga.",
+        "Coloque no cesto com o recheio pra cima.",
+        "Cento e oitenta graus por quinze minutos.",
+        "Cheirinho de casa de vó! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "calabresa-acebolada", "gancho": "CALABRESA ACEBOLADA DE BOTECO!", "titulo": "Calabresa Acebolada", "emoji": "🌭",
+      "ingredientes": [
+        { "emoji": "🌭", "nome": "Calabresa", "qtd": "1 unidade" },
+        { "emoji": "🧅", "nome": "Cebola", "qtd": "1 grande" },
+        { "emoji": "🫒", "nome": "Azeite", "qtd": "1 fio" }
+      ],
+      "passos": ["Corte a calabresa em rodelas", "Corte a cebola em meia-lua", "Misture tudo com um fio de azeite"],
+      "temperatura": 200, "minutos": 12, "dica": "Agite o cesto na metade!",
+      "narracao": [
+        "Calabresa acebolada de boteco, sem fritar!",
+        "Você vai precisar de uma calabresa, uma cebola grande e um fio de azeite.",
+        "Corte a calabresa em rodelas.",
+        "Corte a cebola em meia-lua.",
+        "Misture tudo com um fio de azeite.",
+        "Duzentos graus por doze minutos, agitando na metade.",
+        "Petisco pronto! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "aneis-de-cebola", "gancho": "ANÉIS DE CEBOLA CROCANTES SEM FRITURA!", "titulo": "Anéis de Cebola", "emoji": "🧅",
+      "ingredientes": [
+        { "emoji": "🧅", "nome": "Cebola", "qtd": "2 grandes" },
+        { "emoji": "🥚", "nome": "Ovos", "qtd": "2 unidades" },
+        { "emoji": "🍞", "nome": "Farinha de rosca", "qtd": "1 xícara" },
+        { "emoji": "🌶️", "nome": "Páprica", "qtd": "1 colher chá" },
+        { "emoji": "🧂", "nome": "Sal", "qtd": "a gosto" }
+      ],
+      "passos": ["Corte as cebolas em anéis grossos", "Passe no ovo e na farinha com páprica e sal", "Arrume no cesto e borrife azeite"],
+      "temperatura": 200, "minutos": 10, "dica": "Não sobreponha os anéis!",
+      "narracao": [
+        "Anéis de cebola crocantes, sem fritura!",
+        "Você vai precisar de duas cebolas grandes, dois ovos, farinha de rosca, páprica e sal.",
+        "Corte as cebolas em anéis grossos.",
+        "Passe no ovo batido e depois na farinha temperada com páprica e sal.",
+        "Arrume no cesto e borrife um pouco de azeite.",
+        "Duzentos graus por dez minutos.",
+        "Crocante igual lanchonete! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "couve-flor-dourada", "gancho": "COUVE-FLOR DOURADA QUE PARECE PETISCO!", "titulo": "Couve-flor Dourada", "emoji": "🥦",
+      "ingredientes": [
+        { "emoji": "🥦", "nome": "Couve-flor", "qtd": "1 pequena" },
+        { "emoji": "🫒", "nome": "Azeite", "qtd": "2 colheres" },
+        { "emoji": "🧄", "nome": "Alho em pó", "qtd": "1 colher chá" },
+        { "emoji": "🟡", "nome": "Cúrcuma", "qtd": "1 colher chá" },
+        { "emoji": "🧂", "nome": "Sal", "qtd": "a gosto" }
+      ],
+      "passos": ["Separe a couve-flor em floretes", "Misture com azeite, alho, cúrcuma e sal", "Espalhe no cesto sem amontoar"],
+      "temperatura": 200, "minutos": 15, "dica": "Agite o cesto na metade!",
+      "narracao": [
+        "Couve-flor dourada que parece petisco!",
+        "Você vai precisar de uma couve-flor pequena, azeite, alho em pó, cúrcuma e sal.",
+        "Separe a couve-flor em floretes.",
+        "Misture com o azeite, o alho, a cúrcuma e o sal.",
+        "Espalhe no cesto sem amontoar.",
+        "Duzentos graus por quinze minutos, agitando na metade.",
+        "Dourada e crocante! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "peito-de-frango", "gancho": "PEITO DE FRANGO QUE NÃO FICA SECO!", "titulo": "Peito de Frango", "emoji": "🐔",
+      "ingredientes": [
+        { "emoji": "🐔", "nome": "Filé de peito", "qtd": "2 unidades" },
+        { "emoji": "🫒", "nome": "Azeite", "qtd": "1 colher" },
+        { "emoji": "🧄", "nome": "Alho", "qtd": "2 dentes" },
+        { "emoji": "🌶️", "nome": "Páprica", "qtd": "1 colher chá" },
+        { "emoji": "🧂", "nome": "Sal", "qtd": "a gosto" }
+      ],
+      "passos": ["Abra os filés na mesma espessura", "Tempere com azeite, alho, páprica e sal", "Coloque no cesto sem sobrepor"],
+      "temperatura": 180, "minutos": 18, "dica": "Descanse 5 minutos antes de cortar!",
+      "narracao": [
+        "Peito de frango que não fica seco? Tem segredo!",
+        "Você vai precisar de dois filés de peito, azeite, alho, páprica e sal.",
+        "Abra os filés pra ficarem da mesma espessura.",
+        "Tempere com o azeite, o alho, a páprica e o sal.",
+        "Coloque no cesto sem sobrepor.",
+        "Cento e oitenta graus por dezoito minutos, virando na metade. Depois, descansa cinco minutos antes de cortar.",
+        "Suculento de verdade! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    }
+  ]
+}

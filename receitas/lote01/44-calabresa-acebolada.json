@@ -1,0 +1,53 @@
+{
+  "modelo": "receita",
+  "gancho": "CALABRESA ACEBOLADA DE BOTECO!",
+  "titulo": "Calabresa Acebolada",
+  "emoji": "🌭",
+  "ingredientes": [
+    {
+      "emoji": "🌭",
+      "nome": "Calabresa",
+      "qtd": "1 unidade"
+    },
+    {
+      "emoji": "🧅",
+      "nome": "Cebola",
+      "qtd": "1 grande"
+    },
+    {
+      "emoji": "🫒",
+      "nome": "Azeite",
+      "qtd": "1 fio"
+    }
+  ],
+  "passos": [
+    "Corte a calabresa em rodelas",
+    "Corte a cebola em meia-lua",
+    "Misture tudo com um fio de azeite"
+  ],
+  "temperatura": 200,
+  "minutos": 12,
+  "dica": "Agite o cesto na metade!",
+  "narracao": [
+    "Calabresa acebolada de boteco, sem fritar!",
+    "Você vai precisar de uma calabresa, uma cebola grande e um fio de azeite.",
+    "Corte a calabresa em rodelas.",
+    "Corte a cebola em meia-lua.",
+    "Misture tudo com um fio de azeite.",
+    "Duzentos graus por doze minutos, agitando na metade.",
+    "Petisco pronto! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/44-calabresa-acebolada.mp3",
+  "duracoes": [
+    96,
+    158,
+    74,
+    63,
+    85,
+    145,
+    225
+  ],
+  "legenda": "🌭 Calabresa acebolada de boteco! Receita completa 👇\n\n🛒 Ingredientes:\n• Calabresa: 1 unidade\n• Cebola: 1 grande\n• Azeite: 1 fio\n\n👩‍🍳 Modo de preparo:\n1. Corte a calabresa em rodelas\n2. Corte a cebola em meia-lua\n3. Misture tudo com um fio de azeite\n4. Airfryer a 200°C por 12 minutos\n\n💡 Agite o cesto na metade!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura"
+}

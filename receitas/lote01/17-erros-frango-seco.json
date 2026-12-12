@@ -1,0 +1,40 @@
+{
+  "modelo": "dica",
+  "gancho": "3 ERROS QUE DEIXAM SEU FRANGO SECO",
+  "emoji": "🐔",
+  "erros": [
+    {
+      "emoji": "⏳",
+      "errado": "Não deixar marinar",
+      "certo": "Tempere e espere 30 minutos"
+    },
+    {
+      "emoji": "⏱️",
+      "errado": "Deixar tempo demais",
+      "certo": "Siga o tempo e vire na metade"
+    },
+    {
+      "emoji": "🔪",
+      "errado": "Cortar assim que tira",
+      "certo": "Descanse 5 minutos antes"
+    }
+  ],
+  "narracao": [
+    "Três erros que deixam seu frango seco na airfryer!",
+    "Erro número um: não deixar marinar. O certo é temperar e esperar uns trinta minutos.",
+    "Erro número dois: deixar tempo demais. O certo é seguir o tempo e virar na metade.",
+    "Erro número três: cortar assim que tira da airfryer. O certo é deixar descansar cinco minutos.",
+    "Salva esse vídeo e manda pra quem tem airfryer! E segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/17-erros-frango-seco.mp3",
+  "duracoes": [
+    117,
+    236,
+    219,
+    245,
+    234
+  ],
+  "legenda": "🐔 3 erros que deixam seu frango seco!\n\n❌ Erro 1: Não deixar marinar\n✅ Certo: Tempere e espere 30 minutos\n\n❌ Erro 2: Deixar tempo demais\n✅ Certo: Siga o tempo e vire na metade\n\n❌ Erro 3: Cortar assim que tira\n✅ Certo: Descanse 5 minutos antes\n\n📲 Manda pra alguém que tem airfryer!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasairfryer #dicasdecozinha #cozinhainteligente #truquesdecozinha #airfryerbrasil"
+}

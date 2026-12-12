@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "CENOURA ASSADA COM MEL: PRECISA PROVAR!",
+  "titulo": "Cenoura com Mel",
+  "emoji": "🥕",
+  "ingredientes": [
+    {
+      "emoji": "🥕",
+      "nome": "Cenoura",
+      "qtd": "3 unidades"
+    },
+    {
+      "emoji": "🍯",
+      "nome": "Mel",
+      "qtd": "1 colher"
+    },
+    {
+      "emoji": "🫒",
+      "nome": "Azeite",
+      "qtd": "1 colher"
+    },
+    {
+      "emoji": "🧂",
+      "nome": "Sal",
+      "qtd": "1 pitada"
+    },
+    {
+      "emoji": "🌿",
+      "nome": "Tomilho",
+      "qtd": "a gosto"
+    }
+  ],
+  "passos": [
+    "Corte as cenouras em palitos grossos",
+    "Misture com mel, azeite, sal e tomilho",
+    "Espalhe tudo no cesto"
+  ],
+  "temperatura": 190,
+  "minutos": 15,
+  "dica": "Agite o cesto na metade!",
+  "narracao": [
+    "Cenoura assada com mel. Você precisa provar!",
+    "Você vai precisar de três cenouras, uma colher de mel, azeite, uma pitada de sal e tomilho.",
+    "Corte as cenouras em palitos grossos.",
+    "Misture com o mel, o azeite, o sal e o tomilho.",
+    "Espalhe tudo no cesto.",
+    "Cento e noventa graus por quinze minutos, agitando na metade.",
+    "Caramelizada e macia! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/38-cenoura-com-mel.mp3",
+  "duracoes": [
+    102,
+    216,
+    82,
+    148,
+    57,
+    136,
+    265
+  ],
+  "legenda": "🥕 Cenoura assada com mel: precisa provar! Receita completa 👇\n\n🛒 Ingredientes:\n• Cenoura: 3 unidades\n• Mel: 1 colher\n• Azeite: 1 colher\n• Sal: 1 pitada\n• Tomilho: a gosto\n\n👩‍🍳 Modo de preparo:\n1. Corte as cenouras em palitos grossos\n2. Misture com mel, azeite, sal e tomilho\n3. Espalhe tudo no cesto\n4. Airfryer a 190°C por 15 minutos\n\n💡 Agite o cesto na metade!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura"
+}

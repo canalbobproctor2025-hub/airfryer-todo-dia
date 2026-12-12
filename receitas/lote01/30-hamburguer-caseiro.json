@@ -1,0 +1,58 @@
+{
+  "modelo": "receita",
+  "gancho": "HAMBÚRGUER CASEIRO SEM FUMAÇA NA COZINHA!",
+  "titulo": "Hambúrguer Caseiro",
+  "emoji": "🍔",
+  "ingredientes": [
+    {
+      "emoji": "🥩",
+      "nome": "Carne moída",
+      "qtd": "500 g"
+    },
+    {
+      "emoji": "🧅",
+      "nome": "Cebola",
+      "qtd": "meia"
+    },
+    {
+      "emoji": "🧂",
+      "nome": "Sal",
+      "qtd": "a gosto"
+    },
+    {
+      "emoji": "🌶️",
+      "nome": "Pimenta-do-reino",
+      "qtd": "1 pitada"
+    }
+  ],
+  "passos": [
+    "Misture a carne com cebola ralada, sal e pimenta",
+    "Modele discos e aperte o centro",
+    "Coloque no cesto com espaço entre eles"
+  ],
+  "temperatura": 180,
+  "minutos": 14,
+  "dica": "Vire na metade do tempo!",
+  "narracao": [
+    "Hambúrguer caseiro sem fumaça na cozinha!",
+    "Você vai precisar de meio quilo de carne moída, meia cebola, sal e pimenta-do-reino.",
+    "Misture a carne com a cebola ralada, o sal e a pimenta.",
+    "Modele os discos e aperte o centro com o dedo.",
+    "Coloque no cesto com espaço entre eles.",
+    "Cento e oitenta graus por quatorze minutos, virando na metade.",
+    "Suculento e bem passado! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/30-hamburguer-caseiro.mp3",
+  "duracoes": [
+    91,
+    199,
+    130,
+    96,
+    84,
+    143,
+    263
+  ],
+  "legenda": "🍔 Hambúrguer caseiro sem fumaça na cozinha! Receita completa 👇\n\n🛒 Ingredientes:\n• Carne moída: 500 g\n• Cebola: meia\n• Sal: a gosto\n• Pimenta-do-reino: 1 pitada\n\n👩‍🍳 Modo de preparo:\n1. Misture a carne com cebola ralada, sal e pimenta\n2. Modele discos e aperte o centro\n3. Coloque no cesto com espaço entre eles\n4. Airfryer a 180°C por 14 minutos\n\n💡 Vire na metade do tempo!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura"
+}

@@ -1,0 +1,28 @@
+{
+  "modelo": "antesdepois",
+  "gancho": "BATATA CONGELADA CROCANTE SEM ÓLEO!",
+  "emoji": "🍟",
+  "antes": "Direto do pacote, sem óleo",
+  "depois": "Sequinha e crocante!",
+  "temperatura": 200,
+  "minutos": 15,
+  "dica": "Agite o cesto a cada 5 minutos!",
+  "narracao": [
+    "Batata congelada crocante, sem uma gota de óleo!",
+    "Antes: direto do pacote pro cesto, sem descongelar e sem óleo.",
+    "Duzentos graus por quinze minutos, agitando o cesto a cada cinco minutos.",
+    "Depois: sequinha e crocante, igual de lanchonete!",
+    "Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/10-antes-depois-batata-congelada.mp3",
+  "duracoes": [
+    125,
+    172,
+    183,
+    135,
+    163
+  ],
+  "legenda": "🍟 Batata congelada crocante sem óleo!\n\n⬅️ Antes: Direto do pacote, sem óleo\n🔥 Airfryer a 200°C por 15 minutos\n➡️ Depois: Sequinha e crocante!\n\n💡 Agite o cesto a cada 5 minutos!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #antesedepois #crocante #semoleo #receitasaudavel #airfryerbrasil"
+}

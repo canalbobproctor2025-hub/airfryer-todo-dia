@@ -1,0 +1,40 @@
+{
+  "modelo": "dica",
+  "gancho": "3 COISAS QUE VOCÊ NÃO DEVE FAZER NA AIRFRYER",
+  "emoji": "⚠️",
+  "erros": [
+    {
+      "emoji": "🥣",
+      "errado": "Massa líquida direto no cesto",
+      "certo": "Use uma forminha própria"
+    },
+    {
+      "emoji": "📄",
+      "errado": "Papel solto com a airfryer vazia",
+      "certo": "Papel só com comida em cima"
+    },
+    {
+      "emoji": "🧱",
+      "errado": "Airfryer encostada na parede",
+      "certo": "Deixe espaço pra ventilação"
+    }
+  ],
+  "narracao": [
+    "Três coisas que você não deve fazer na airfryer. A segunda é perigosa!",
+    "Erro número um: colocar massa líquida direto no cesto. O certo é usar uma forminha própria.",
+    "Erro número dois: papel solto com a airfryer vazia. O certo é colocar o papel só com comida em cima.",
+    "Erro número três: deixar a airfryer encostada na parede. O certo é deixar espaço pra ventilação.",
+    "Salva esse vídeo e manda pra quem tem airfryer! E segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/23-erros-o-que-nao-fazer.mp3",
+  "duracoes": [
+    174,
+    231,
+    270,
+    248,
+    234
+  ],
+  "legenda": "⚠️ 3 coisas que você não deve fazer na airfryer!\n\n❌ Erro 1: Massa líquida direto no cesto\n✅ Certo: Use uma forminha própria\n\n❌ Erro 2: Papel solto com a airfryer vazia\n✅ Certo: Papel só com comida em cima\n\n❌ Erro 3: Airfryer encostada na parede\n✅ Certo: Deixe espaço pra ventilação\n\n📲 Manda pra alguém que tem airfryer!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasairfryer #dicasdecozinha #cozinhainteligente #truquesdecozinha #airfryerbrasil"
+}

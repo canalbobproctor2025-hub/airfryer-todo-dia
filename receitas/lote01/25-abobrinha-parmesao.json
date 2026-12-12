@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "ABOBRINHA CROCANTE COM PARMESÃO!",
+  "titulo": "Abobrinha com Parmesão",
+  "emoji": "🥒",
+  "ingredientes": [
+    {
+      "emoji": "🥒",
+      "nome": "Abobrinha",
+      "qtd": "1 unidade"
+    },
+    {
+      "emoji": "🫒",
+      "nome": "Azeite",
+      "qtd": "1 colher"
+    },
+    {
+      "emoji": "🧂",
+      "nome": "Sal",
+      "qtd": "a gosto"
+    },
+    {
+      "emoji": "🌿",
+      "nome": "Orégano",
+      "qtd": "a gosto"
+    },
+    {
+      "emoji": "🧀",
+      "nome": "Parmesão",
+      "qtd": "3 colheres"
+    }
+  ],
+  "passos": [
+    "Corte a abobrinha em rodelas iguais",
+    "Tempere com azeite, sal e orégano",
+    "Arrume no cesto e cubra com parmesão"
+  ],
+  "temperatura": 180,
+  "minutos": 12,
+  "dica": "Rodelas da mesma espessura!",
+  "narracao": [
+    "Abobrinha crocante com parmesão, fica viciante!",
+    "Você vai precisar de uma abobrinha, azeite, sal, orégano e parmesão.",
+    "Corte a abobrinha em rodelas da mesma espessura.",
+    "Tempere com o azeite, o sal e o orégano.",
+    "Arrume no cesto e cubra com o parmesão.",
+    "Cento e oitenta graus por doze minutos.",
+    "Douradinha e cheia de sabor! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/25-abobrinha-parmesao.mp3",
+  "duracoes": [
+    110,
+    207,
+    107,
+    92,
+    84,
+    88,
+    238
+  ],
+  "legenda": "🥒 Abobrinha crocante com parmesão! Receita completa 👇\n\n🛒 Ingredientes:\n• Abobrinha: 1 unidade\n• Azeite: 1 colher\n• Sal: a gosto\n• Orégano: a gosto\n• Parmesão: 3 colheres\n\n👩‍🍳 Modo de preparo:\n1. Corte a abobrinha em rodelas iguais\n2. Tempere com azeite, sal e orégano\n3. Arrume no cesto e cubra com parmesão\n4. Airfryer a 180°C por 12 minutos\n\n💡 Rodelas da mesma espessura!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura"
+}

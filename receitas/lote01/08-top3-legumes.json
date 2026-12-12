@@ -1,0 +1,47 @@
+{
+  "modelo": "top3",
+  "gancho": "3 LEGUMES QUE FICAM INCRÍVEIS NA AIRFRYER",
+  "emoji": "🥕",
+  "pergunta": "QUAL VOCÊ VAI FAZER?",
+  "itens": [
+    {
+      "emoji": "🥦",
+      "nome": "Brócolis",
+      "detalhe": "Com alho e parmesão",
+      "temperatura": 190,
+      "minutos": 10
+    },
+    {
+      "emoji": "🥒",
+      "nome": "Abobrinha",
+      "detalhe": "Em rodelas, com orégano",
+      "temperatura": 180,
+      "minutos": 12
+    },
+    {
+      "emoji": "🥕",
+      "nome": "Cenoura com mel",
+      "detalhe": "Fica caramelizada!",
+      "temperatura": 190,
+      "minutos": 15
+    }
+  ],
+  "narracao": [
+    "Três legumes que ficam incríveis na airfryer!",
+    "Número três: brócolis com alho e parmesão. Cento e noventa graus por dez minutos.",
+    "Número dois: abobrinha em rodelas. Cento e oitenta graus por doze minutos.",
+    "E o número um: cenoura com mel! Cento e noventa graus por quinze minutos, e ela fica caramelizada.",
+    "Qual você vai fazer primeiro? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/08-top3-legumes.mp3",
+  "duracoes": [
+    115,
+    209,
+    191,
+    283,
+    241
+  ],
+  "legenda": "🥕 3 legumes que ficam incríveis na airfryer!\n\n#3 🥦 Brócolis: 190°C por 10 min (Com alho e parmesão)\n#2 🥒 Abobrinha: 180°C por 12 min (Em rodelas, com orégano)\n👑 #1 🥕 Cenoura com mel: 190°C por 15 min (Fica caramelizada!)\n\n💬 Qual você vai fazer? Conta aqui nos comentários!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasdecozinha #receitasrapidas #cozinhafacil #ideiasdereceitas #airfryerbrasil"
+}

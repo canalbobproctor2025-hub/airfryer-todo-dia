@@ -1,0 +1,47 @@
+{
+  "modelo": "top3",
+  "gancho": "3 JEITOS DE FAZER OVO NA AIRFRYER",
+  "emoji": "🥚",
+  "pergunta": "QUAL É O SEU JEITO?",
+  "itens": [
+    {
+      "emoji": "🥚",
+      "nome": "Ovo cozido",
+      "detalhe": "Sem água! Depois, água gelada",
+      "temperatura": 160,
+      "minutos": 13
+    },
+    {
+      "emoji": "🍳",
+      "nome": "Ovo na forminha",
+      "detalhe": "Forminha untada, gema mole",
+      "temperatura": 180,
+      "minutos": 6
+    },
+    {
+      "emoji": "🧀",
+      "nome": "Omelete",
+      "detalhe": "Com queijo e tomate",
+      "temperatura": 160,
+      "minutos": 10
+    }
+  ],
+  "narracao": [
+    "Três jeitos de fazer ovo na airfryer!",
+    "Número três: ovo cozido, sem água. Cento e sessenta graus por treze minutos, e depois água gelada.",
+    "Número dois: ovo na forminha untada. Cento e oitenta graus por seis minutos.",
+    "E o número um: omelete com queijo e tomate! Cento e sessenta graus por dez minutos.",
+    "Qual é o seu jeito preferido? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/31-top3-ovos.mp3",
+  "duracoes": [
+    92,
+    258,
+    183,
+    218,
+    249
+  ],
+  "legenda": "🥚 3 jeitos de fazer ovo na airfryer!\n\n#3 🥚 Ovo cozido: 160°C por 13 min (Sem água! Depois, água gelada)\n#2 🍳 Ovo na forminha: 180°C por 6 min (Forminha untada, gema mole)\n👑 #1 🧀 Omelete: 160°C por 10 min (Com queijo e tomate)\n\n💬 Qual é o seu jeito? Conta aqui nos comentários!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasdecozinha #receitasrapidas #cozinhafacil #ideiasdereceitas #airfryerbrasil"
+}

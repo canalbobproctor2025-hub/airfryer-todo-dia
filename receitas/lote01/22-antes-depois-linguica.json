@@ -1,0 +1,28 @@
+{
+  "modelo": "antesdepois",
+  "gancho": "DA LINGUIÇA CRUA ATÉ A DOURADINHA!",
+  "emoji": "🌭",
+  "antes": "Linguiça toscana crua, sem furar",
+  "depois": "Dourada e suculenta!",
+  "temperatura": 200,
+  "minutos": 18,
+  "dica": "Vire na metade do tempo!",
+  "narracao": [
+    "Da linguiça crua até a douradinha, sem sujar o fogão!",
+    "Antes: linguiça toscana crua, direto no cesto, sem furar.",
+    "Duzentos graus por dezoito minutos, virando na metade.",
+    "Depois: dourada por fora e suculenta por dentro!",
+    "Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/22-antes-depois-linguica.mp3",
+  "duracoes": [
+    122,
+    152,
+    131,
+    137,
+    163
+  ],
+  "legenda": "🌭 Da linguiça crua até a douradinha!\n\n⬅️ Antes: Linguiça toscana crua, sem furar\n🔥 Airfryer a 200°C por 18 minutos\n➡️ Depois: Dourada e suculenta!\n\n💡 Vire na metade do tempo!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #antesedepois #crocante #semoleo #receitasaudavel #airfryerbrasil"
+}

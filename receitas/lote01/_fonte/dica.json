@@ -1,0 +1,125 @@
+{
+  "modelo": "dica",
+  "videos": [
+    {
+      "nome": "erros-batata-frita", "gancho": "3 ERROS QUE DEIXAM SUA BATATA MOLE", "emoji": "🍟",
+      "erros": [
+        { "emoji": "💧", "errado": "Colocar a batata molhada", "certo": "Seque muito bem antes" },
+        { "emoji": "🧺", "errado": "Nunca agitar o cesto", "certo": "Agite na metade do tempo" },
+        { "emoji": "🧂", "errado": "Salgar antes de assar", "certo": "Sal só depois de pronta" }
+      ],
+      "narracao": [
+        "Três erros que deixam sua batata mole na airfryer!",
+        "Erro número um: colocar a batata molhada. O certo é secar muito bem antes.",
+        "Erro número dois: nunca agitar o cesto. O certo é agitar na metade do tempo.",
+        "Erro número três: salgar antes de assar. O certo é colocar o sal só depois de pronta.",
+        "Salva esse vídeo e manda pra quem tem airfryer! E segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "erros-limpeza", "gancho": "3 ERROS NA LIMPEZA QUE ESTRAGAM SUA AIRFRYER", "emoji": "🧽",
+      "erros": [
+        { "emoji": "🧽", "errado": "Esfregar com palha de aço", "certo": "Esponja macia e detergente" },
+        { "emoji": "🔥", "errado": "Lavar com ela ainda quente", "certo": "Espere esfriar antes" },
+        { "emoji": "🛢️", "errado": "Deixar a gordura acumular", "certo": "Limpe depois de cada uso" }
+      ],
+      "narracao": [
+        "Três erros na limpeza que estragam sua airfryer!",
+        "Erro número um: esfregar com palha de aço. O certo é usar esponja macia e detergente.",
+        "Erro número dois: lavar com ela ainda quente. O certo é esperar esfriar antes.",
+        "Erro número três: deixar a gordura acumular. O certo é limpar depois de cada uso.",
+        "Salva esse vídeo e manda pra quem tem airfryer! E segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "erros-frango-seco", "gancho": "3 ERROS QUE DEIXAM SEU FRANGO SECO", "emoji": "🐔",
+      "erros": [
+        { "emoji": "⏳", "errado": "Não deixar marinar", "certo": "Tempere e espere 30 minutos" },
+        { "emoji": "⏱️", "errado": "Deixar tempo demais", "certo": "Siga o tempo e vire na metade" },
+        { "emoji": "🔪", "errado": "Cortar assim que tira", "certo": "Descanse 5 minutos antes" }
+      ],
+      "narracao": [
+        "Três erros que deixam seu frango seco na airfryer!",
+        "Erro número um: não deixar marinar. O certo é temperar e esperar uns trinta minutos.",
+        "Erro número dois: deixar tempo demais. O certo é seguir o tempo e virar na metade.",
+        "Erro número três: cortar assim que tira da airfryer. O certo é deixar descansar cinco minutos.",
+        "Salva esse vídeo e manda pra quem tem airfryer! E segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "erros-o-que-nao-fazer", "gancho": "3 COISAS QUE VOCÊ NÃO DEVE FAZER NA AIRFRYER", "emoji": "⚠️",
+      "erros": [
+        { "emoji": "🥣", "errado": "Massa líquida direto no cesto", "certo": "Use uma forminha própria" },
+        { "emoji": "📄", "errado": "Papel solto com a airfryer vazia", "certo": "Papel só com comida em cima" },
+        { "emoji": "🧱", "errado": "Airfryer encostada na parede", "certo": "Deixe espaço pra ventilação" }
+      ],
+      "narracao": [
+        "Três coisas que você não deve fazer na airfryer. A segunda é perigosa!",
+        "Erro número um: colocar massa líquida direto no cesto. O certo é usar uma forminha própria.",
+        "Erro número dois: papel solto com a airfryer vazia. O certo é colocar o papel só com comida em cima.",
+        "Erro número três: deixar a airfryer encostada na parede. O certo é deixar espaço pra ventilação.",
+        "Salva esse vídeo e manda pra quem tem airfryer! E segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "erros-pao-de-queijo", "gancho": "3 ERROS COM PÃO DE QUEIJO CONGELADO", "emoji": "🧀",
+      "erros": [
+        { "emoji": "❄️", "errado": "Descongelar antes", "certo": "Direto do congelador" },
+        { "emoji": "🧺", "errado": "Amontoar no cesto", "certo": "Espaço entre eles pra crescer" },
+        { "emoji": "👀", "errado": "Abrir o cesto toda hora", "certo": "Espere 10 minutos pra olhar" }
+      ],
+      "narracao": [
+        "Três erros com pão de queijo congelado na airfryer!",
+        "Erro número um: descongelar antes. O certo é colocar direto do congelador.",
+        "Erro número dois: amontoar no cesto. O certo é deixar espaço entre eles pra crescer.",
+        "Erro número três: abrir o cesto toda hora. O certo é esperar uns dez minutos pra olhar.",
+        "Salva esse vídeo e manda pra quem tem airfryer! E segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "erros-carne", "gancho": "3 ERROS AO FAZER CARNE NA AIRFRYER", "emoji": "🥩",
+      "erros": [
+        { "emoji": "💧", "errado": "Colocar a carne molhada", "certo": "Seque com papel toalha" },
+        { "emoji": "🧂", "errado": "Temperar só de um lado", "certo": "Tempere dos dois lados" },
+        { "emoji": "🔪", "errado": "Cortar logo que sai", "certo": "Descanse 5 minutos antes" }
+      ],
+      "narracao": [
+        "Três erros ao fazer carne na airfryer!",
+        "Erro número um: colocar a carne molhada. O certo é secar com papel toalha.",
+        "Erro número dois: temperar só de um lado. O certo é temperar dos dois lados.",
+        "Erro número três: cortar logo que sai. O certo é deixar descansar cinco minutos.",
+        "Salva esse vídeo e manda pra quem tem airfryer! E segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "erros-forminhas", "gancho": "3 ERROS COM FORMINHAS NA AIRFRYER", "emoji": "🥧",
+      "erros": [
+        { "emoji": "🍶", "errado": "Vidro que não vai ao forno", "certo": "Só formas próprias pra forno" },
+        { "emoji": "📏", "errado": "Forma que tampa o cesto todo", "certo": "Deixe espaço nas laterais" },
+        { "emoji": "🧈", "errado": "Não untar a forma", "certo": "Unte com óleo ou manteiga" }
+      ],
+      "narracao": [
+        "Três erros com forminhas na airfryer!",
+        "Erro número um: usar vidro que não vai ao forno. O certo é usar só formas próprias pra forno.",
+        "Erro número dois: usar uma forma que tampa o cesto todo. O certo é deixar espaço nas laterais pro ar circular.",
+        "Erro número três: não untar a forma. O certo é untar com óleo ou manteiga.",
+        "Salva esse vídeo e manda pra quem tem airfryer! E segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "erros-ovos", "gancho": "3 ERROS COM OVO NA AIRFRYER", "emoji": "🥚",
+      "erros": [
+        { "emoji": "🍳", "errado": "Ovo cru direto no cesto", "certo": "Use uma forminha untada" },
+        { "emoji": "🧊", "errado": "Esquecer a água gelada", "certo": "Água gelada por 5 minutos" },
+        { "emoji": "🌡️", "errado": "Temperatura alta demais", "certo": "160 graus pro ovo cozido" }
+      ],
+      "narracao": [
+        "Três erros com ovo na airfryer!",
+        "Erro número um: quebrar o ovo cru direto no cesto. O certo é usar uma forminha untada.",
+        "Erro número dois: esquecer a água gelada no ovo cozido. O certo é deixar cinco minutos na água gelada.",
+        "Erro número três: temperatura alta demais. O certo é cento e sessenta graus pro ovo cozido.",
+        "Salva esse vídeo e manda pra quem tem airfryer! E segue o Airfryer Todo Dia!"
+      ]
+    }
+  ]
+}

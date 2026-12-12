@@ -1,0 +1,38 @@
+{
+  "modelo": "dica",
+  "gancho": "3 ERROS QUE ESTRAGAM SUA COMIDA NA AIRFRYER",
+  "emoji": "🚫",
+  "erros": [
+    {
+      "emoji": "🧺",
+      "errado": "Encher o cesto até a boca",
+      "certo": "Uma camada só, com espaço pro ar circular"
+    },
+    {
+      "emoji": "⏱️",
+      "errado": "Colocar a comida com a airfryer fria",
+      "certo": "Pré-aquecer por 3 minutinhos"
+    },
+    {
+      "emoji": "🧴",
+      "errado": "Spray de óleo aerossol direto no cesto",
+      "certo": "Borrifador ou pincel: protege o antiaderente"
+    }
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "narracao": [
+    "Três erros que estragam sua comida na airfryer. O último, quase todo mundo comete!",
+    "Erro número um: encher o cesto até a boca. O certo é fazer uma camada só, com espaço pro ar circular.",
+    "Erro número dois: colocar a comida com a airfryer fria. O certo é pré-aquecer por três minutinhos.",
+    "Erro número três: usar spray de óleo aerossol direto no cesto. O certo é borrifador ou pincel, que protege o antiaderente.",
+    "Salva esse vídeo e manda pra quem tem airfryer! E segue o Airfryer Todo Dia!"
+  ],
+  "audio": "audio/3-erros-airfryer.mp3",
+  "duracoes": [
+    184,
+    273,
+    272,
+    306,
+    234
+  ]
+}

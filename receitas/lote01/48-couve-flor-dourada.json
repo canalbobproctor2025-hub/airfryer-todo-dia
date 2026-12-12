@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "COUVE-FLOR DOURADA QUE PARECE PETISCO!",
+  "titulo": "Couve-flor Dourada",
+  "emoji": "🥦",
+  "ingredientes": [
+    {
+      "emoji": "🥦",
+      "nome": "Couve-flor",
+      "qtd": "1 pequena"
+    },
+    {
+      "emoji": "🫒",
+      "nome": "Azeite",
+      "qtd": "2 colheres"
+    },
+    {
+      "emoji": "🧄",
+      "nome": "Alho em pó",
+      "qtd": "1 colher chá"
+    },
+    {
+      "emoji": "🟡",
+      "nome": "Cúrcuma",
+      "qtd": "1 colher chá"
+    },
+    {
+      "emoji": "🧂",
+      "nome": "Sal",
+      "qtd": "a gosto"
+    }
+  ],
+  "passos": [
+    "Separe a couve-flor em floretes",
+    "Misture com azeite, alho, cúrcuma e sal",
+    "Espalhe no cesto sem amontoar"
+  ],
+  "temperatura": 200,
+  "minutos": 15,
+  "dica": "Agite o cesto na metade!",
+  "narracao": [
+    "Couve-flor dourada que parece petisco!",
+    "Você vai precisar de uma couve-flor pequena, azeite, alho em pó, cúrcuma e sal.",
+    "Separe a couve-flor em floretes.",
+    "Misture com o azeite, o alho, a cúrcuma e o sal.",
+    "Espalhe no cesto sem amontoar.",
+    "Duzentos graus por quinze minutos, agitando na metade.",
+    "Dourada e crocante! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/48-couve-flor-dourada.mp3",
+  "duracoes": [
+    80,
+    202,
+    82,
+    127,
+    77,
+    125,
+    235
+  ],
+  "legenda": "🥦 Couve-flor dourada que parece petisco! Receita completa 👇\n\n🛒 Ingredientes:\n• Couve-flor: 1 pequena\n• Azeite: 2 colheres\n• Alho em pó: 1 colher chá\n• Cúrcuma: 1 colher chá\n• Sal: a gosto\n\n👩‍🍳 Modo de preparo:\n1. Separe a couve-flor em floretes\n2. Misture com azeite, alho, cúrcuma e sal\n3. Espalhe no cesto sem amontoar\n4. Airfryer a 200°C por 15 minutos\n\n💡 Agite o cesto na metade!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura"
+}

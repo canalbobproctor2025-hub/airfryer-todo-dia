@@ -1,0 +1,45 @@
+# Airfryer Todo Dia
+
+Instagram **@airfryertododia_**: Reels de receitas de airfryer, feitos em Remotion, cores vivas.
+
+## Narração (Dark Planner)
+- Voz: `74c1ba46-d1c8-4361-a960-f0b3341f30d7` "Alexa - Soft, Clear and Friendly" (pt-BR, jovem, social media).
+- Gerar sempre por `python scripts/narrar.py receitas/<arquivo>.json` (1 áudio por vídeo, nunca de teste).
+- A cota do Dark Planner (50/dia) é dividida com os outros canais do usuário.
+
+## Modelos (campo `modelo` do JSON → composição)
+| modelo | composição | cenas (= frases de `narracao`, nessa ordem) | exemplo |
+|---|---|---|---|
+| `receita` (padrão) | ReceitaRapida | gancho, ingredientes, 1 por passo, airfryer, final | receitas/batata-rustica.json |
+| `top3` | Top3 | gancho, 1 por item (#3, #2, #1), final | receitas/top3-coisas-airfryer.json |
+| `antesdepois` | AntesDepois | gancho, antes, airfryer, depois, final | receitas/asinha-frango.json |
+| `dica` | Dica | gancho, 1 por erro, final | receitas/3-erros-airfryer.json |
+
+- Cada vídeo = um JSON em `receitas/`. Números da narração por extenso ("duzentos graus").
+- No modelo `dica`, cada frase de erro deve ter o formato "Erro número X: ... O certo é ..." (o cartão CERTO entra na metade da cena).
+- Variar modelo e música (`musica`) ao longo do dia. Conferir temperaturas/tempos (frango sempre bem passado).
+- Código: `src/cenas.tsx` (cenas compartilhadas), `src/cenas2.tsx` (cenas dos modelos 2–4), `src/modelos.tsx`, `src/duracoes.ts`.
+- `narrar.py` grava `public/audio/<nome>.mp3` e preenche `audio` e `duracoes` (frames por cena) no JSON.
+
+## Lote (vários Reels com 1 único áudio do Dark Planner) — forma padrão de produzir
+1. Roteiros em `receitas/<lote>/_fonte/{receita,top3,antesdepois,dica}.json` (`{"modelo": ..., "videos": [{ "nome": ..., ... }]}`).
+2. `python scripts/lote.py montar <lote>` → valida e cria `receitas/<lote>/NN-nome.json` (modelos intercalados, músicas em rodízio).
+3. `python scripts/lote.py gerar <lote>` → 1 áudio só (pausa de 3s entre Reels). Nunca rodar `montar` de novo depois de gerar.
+4. `python scripts/lote.py cortar <lote>` → corta nos silêncios conferindo pelo SRT; aborta se algo não bater. Salva `lote/<lote>/cortes.json`.
+5. `python scripts/lote.py render <lote>` → `out/<lote>/NN-nome.mp4` (pula os já renderizados).
+- lote01 (2026-12-10): 50 Reels, 25 receitas + 9 top3 + 8 antes/depois + 8 dicas, 27,9 min de áudio, conferido 50/50.
+- Para o próximo lote, não repetir receitas/temas do lote01 (ver nomes em `receitas/lote01/`).
+
+## Postagem (ver POSTAGEM.md)
+- `scripts/postar.py` (status | configurar | verificar | simular | postar). Fila = `out/lote*/NN-*.mp4` em ordem; registro em `postagem/postados.json`.
+- Modo padrão `facebook`: Graph API v27.0, upload resumable direto do PC (rupload.facebook.com), precisa Página do FB ligada ao IG.
+- O rupload recusa arquivos grandes ou enviados como fluxo ("ProcessingFailedError"): postar.py envia bytes e recomprime >25 MB para ≈4,5 Mbps em `postagem/envio/`; render.py já sai nesse bitrate.
+- Legendas: `python scripts/legendas.py receitas/<lote>` (campo `legenda`; rodar depois de `montar`, antes de postar).
+- App Meta: "Airfryer Todo Dia Publicador" (id 1667018381777844). Postagem ativa desde 2026-12-10 (token de Página que não expira no .env).
+- Agendador do Windows "Airfryer Todo Dia - Postagem" (criado por `scripts/agendar.ps1`): 8h, 11h30, 14h, 18h, 21h.
+- Tokens só no `.env` (o usuário cola). Nunca imprimir nem pedir o token no chat.
+
+## Render
+- `python scripts/render.py receitas/<nome>.json` → `out/<nome>.mp4` (já normaliza o volume a -14 LUFS).
+- Música: `public/musica/trilha-NN.mp3`, compostas por `python scripts/musica.py <semente> [bpm]`
+  (originais, sem direitos de terceiros). Escolher pelo campo `musica` da receita; variar entre vídeos.

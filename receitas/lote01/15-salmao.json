@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "SALMÃO DE RESTAURANTE EM 12 MINUTOS!",
+  "titulo": "Salmão",
+  "emoji": "🐟",
+  "ingredientes": [
+    {
+      "emoji": "🐟",
+      "nome": "Salmão",
+      "qtd": "2 postas"
+    },
+    {
+      "emoji": "🍋",
+      "nome": "Limão",
+      "qtd": "meio"
+    },
+    {
+      "emoji": "🫒",
+      "nome": "Azeite",
+      "qtd": "1 colher"
+    },
+    {
+      "emoji": "🧂",
+      "nome": "Sal",
+      "qtd": "a gosto"
+    },
+    {
+      "emoji": "🌿",
+      "nome": "Ervas finas",
+      "qtd": "1 pitada"
+    }
+  ],
+  "passos": [
+    "Seque bem as postas com papel toalha",
+    "Tempere com limão, sal, azeite e ervas",
+    "Coloque no cesto com a pele pra baixo"
+  ],
+  "temperatura": 180,
+  "minutos": 12,
+  "dica": "Não precisa virar!",
+  "narracao": [
+    "Salmão de restaurante em doze minutos!",
+    "Você vai precisar de duas postas de salmão, meio limão, azeite, sal e ervas finas.",
+    "Seque bem as postas com papel toalha.",
+    "Tempere com o limão, o sal, o azeite e as ervas.",
+    "Coloque no cesto com a pele virada pra baixo.",
+    "Cento e oitenta graus por doze minutos, e não precisa virar.",
+    "Douradinho e suculento! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/15-salmao.mp3",
+  "duracoes": [
+    90,
+    209,
+    82,
+    132,
+    91,
+    132,
+    246
+  ],
+  "legenda": "🐟 Salmão de restaurante em 12 minutos! Receita completa 👇\n\n🛒 Ingredientes:\n• Salmão: 2 postas\n• Limão: meio\n• Azeite: 1 colher\n• Sal: a gosto\n• Ervas finas: 1 pitada\n\n👩‍🍳 Modo de preparo:\n1. Seque bem as postas com papel toalha\n2. Tempere com limão, sal, azeite e ervas\n3. Coloque no cesto com a pele pra baixo\n4. Airfryer a 180°C por 12 minutos\n\n💡 Não precisa virar!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura"
+}

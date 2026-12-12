@@ -1,0 +1,101 @@
+{
+  "modelo": "antesdepois",
+  "videos": [
+    {
+      "nome": "antes-depois-pao-de-queijo", "gancho": "PÃO DE QUEIJO DIRETO DO CONGELADOR!", "emoji": "🧀",
+      "antes": "Direto do congelador, sem descongelar", "depois": "Estufado e dourado!",
+      "temperatura": 180, "minutos": 15, "dica": "Deixe espaço entre eles!",
+      "narracao": [
+        "Pão de queijo direto do congelador? Olha a diferença!",
+        "Antes: tira do congelador e coloca no cesto, sem descongelar.",
+        "Cento e oitenta graus por quinze minutos, com espaço entre eles.",
+        "Depois: estufado, dourado e quentinho por dentro!",
+        "Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "antes-depois-batata-congelada", "gancho": "BATATA CONGELADA CROCANTE SEM ÓLEO!", "emoji": "🍟",
+      "antes": "Direto do pacote, sem óleo", "depois": "Sequinha e crocante!",
+      "temperatura": 200, "minutos": 15, "dica": "Agite o cesto a cada 5 minutos!",
+      "narracao": [
+        "Batata congelada crocante, sem uma gota de óleo!",
+        "Antes: direto do pacote pro cesto, sem descongelar e sem óleo.",
+        "Duzentos graus por quinze minutos, agitando o cesto a cada cinco minutos.",
+        "Depois: sequinha e crocante, igual de lanchonete!",
+        "Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "antes-depois-salmao", "gancho": "SALMÃO PERFEITO EM 12 MINUTOS!", "emoji": "🐟",
+      "antes": "Sal, limão e um fio de azeite", "depois": "Douradinho e suculento!",
+      "temperatura": 180, "minutos": 12, "dica": "Pele pra baixo, não precisa virar!",
+      "narracao": [
+        "Salmão perfeito em doze minutos. Olha a diferença!",
+        "Antes: tempera com sal, limão e um fio de azeite.",
+        "Cento e oitenta graus por doze minutos, com a pele pra baixo.",
+        "Depois: douradinho por fora e suculento por dentro!",
+        "Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "antes-depois-linguica", "gancho": "DA LINGUIÇA CRUA ATÉ A DOURADINHA!", "emoji": "🌭",
+      "antes": "Linguiça toscana crua, sem furar", "depois": "Dourada e suculenta!",
+      "temperatura": 200, "minutos": 18, "dica": "Vire na metade do tempo!",
+      "narracao": [
+        "Da linguiça crua até a douradinha, sem sujar o fogão!",
+        "Antes: linguiça toscana crua, direto no cesto, sem furar.",
+        "Duzentos graus por dezoito minutos, virando na metade.",
+        "Depois: dourada por fora e suculenta por dentro!",
+        "Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "antes-depois-coxa-de-frango", "gancho": "COXA DE FRANGO COM PELE CROCANTE!", "emoji": "🍗",
+      "antes": "Tempere com alho, sal e páprica", "depois": "Pele crocante!",
+      "temperatura": 190, "minutos": 30, "dica": "Vire na metade do tempo!",
+      "narracao": [
+        "Coxa de frango com a pele crocante. Olha só!",
+        "Antes: tempera com alho, sal e páprica.",
+        "Cento e noventa graus por trinta minutos, virando na metade.",
+        "Depois: pele sequinha e carne suculenta!",
+        "Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "antes-depois-grao-de-bico", "gancho": "GRÃO-DE-BICO QUE VIRA PETISCO!", "emoji": "🫘",
+      "antes": "Cozido, escorrido e bem sequinho", "depois": "Crocante igual petisco!",
+      "temperatura": 200, "minutos": 15, "dica": "Agite o cesto duas vezes!",
+      "narracao": [
+        "Grão-de-bico que vira petisco crocante!",
+        "Antes: cozido, escorrido e muito bem sequinho.",
+        "Duzentos graus por quinze minutos, agitando o cesto duas vezes.",
+        "Depois: crocante, estalando igual amendoim!",
+        "Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "antes-depois-pastel", "gancho": "PASTEL SEM FRITAR FICA BOLHUDO?", "emoji": "🥟",
+      "antes": "Massa de pastel com queijo", "depois": "Bolhudo e crocante!",
+      "temperatura": 200, "minutos": 8, "dica": "Pincele um pouco de óleo antes!",
+      "narracao": [
+        "Pastel sem fritar fica bolhudo? Olha isso!",
+        "Antes: massa de pastel com queijo, pincelada com um pouquinho de óleo.",
+        "Duzentos graus por oito minutos, virando na metade.",
+        "Depois: bolhudo e crocante, igual de feira!",
+        "Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "antes-depois-pao-amanhecido", "gancho": "PÃO DE ONTEM VIRA PÃO DE HOJE!", "emoji": "🥖",
+      "antes": "Pão francês de ontem, duro", "depois": "Crocante como se fosse de hoje!",
+      "temperatura": 180, "minutos": 3, "dica": "Borrife um pouco de água antes!",
+      "narracao": [
+        "Pão de ontem vira pão de hoje na airfryer!",
+        "Antes: pão francês amanhecido, duro. Borrifa um pouquinho de água.",
+        "Cento e oitenta graus por três minutinhos.",
+        "Depois: crocante por fora e macio por dentro, como se fosse de hoje!",
+        "Salva pra fazer depois e segue o Airfryer Todo Dia!"
+      ]
+    }
+  ]
+}

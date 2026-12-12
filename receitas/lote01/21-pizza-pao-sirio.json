@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "PIZZA EM 6 MINUTOS COM PÃO SÍRIO!",
+  "titulo": "Pizza de Pão Sírio",
+  "emoji": "🍕",
+  "ingredientes": [
+    {
+      "emoji": "🫓",
+      "nome": "Pão sírio",
+      "qtd": "1 unidade"
+    },
+    {
+      "emoji": "🥫",
+      "nome": "Molho de tomate",
+      "qtd": "3 colheres"
+    },
+    {
+      "emoji": "🧀",
+      "nome": "Mussarela",
+      "qtd": "100 g"
+    },
+    {
+      "emoji": "🍅",
+      "nome": "Tomate",
+      "qtd": "em rodelas"
+    },
+    {
+      "emoji": "🌿",
+      "nome": "Orégano",
+      "qtd": "a gosto"
+    }
+  ],
+  "passos": [
+    "Espalhe o molho sobre o pão sírio",
+    "Cubra com mussarela e rodelas de tomate",
+    "Finalize com orégano e leve ao cesto"
+  ],
+  "temperatura": 180,
+  "minutos": 6,
+  "dica": "Queijo derretido e borda crocante!",
+  "narracao": [
+    "Pizza em seis minutos, com pão sírio!",
+    "Você vai precisar de um pão sírio, molho de tomate, mussarela, tomate e orégano.",
+    "Espalhe o molho sobre o pão sírio.",
+    "Cubra com a mussarela e as rodelas de tomate.",
+    "Finalize com orégano e leve ao cesto.",
+    "Cento e oitenta graus por seis minutos.",
+    "Queijo derretendo e borda crocante! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/21-pizza-pao-sirio.mp3",
+  "duracoes": [
+    98,
+    209,
+    88,
+    117,
+    88,
+    87,
+    255
+  ],
+  "legenda": "🍕 Pizza em 6 minutos com pão sírio! Receita completa 👇\n\n🛒 Ingredientes:\n• Pão sírio: 1 unidade\n• Molho de tomate: 3 colheres\n• Mussarela: 100 g\n• Tomate: em rodelas\n• Orégano: a gosto\n\n👩‍🍳 Modo de preparo:\n1. Espalhe o molho sobre o pão sírio\n2. Cubra com mussarela e rodelas de tomate\n3. Finalize com orégano e leve ao cesto\n4. Airfryer a 180°C por 6 minutos\n\n💡 Queijo derretido e borda crocante!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura"
+}

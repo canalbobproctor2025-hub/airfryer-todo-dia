@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "OMELETE FOFINHO SEM VIRAR NA FRIGIDEIRA!",
+  "titulo": "Omelete",
+  "emoji": "🍳",
+  "ingredientes": [
+    {
+      "emoji": "🥚",
+      "nome": "Ovos",
+      "qtd": "3 unidades"
+    },
+    {
+      "emoji": "🍅",
+      "nome": "Tomate",
+      "qtd": "meio"
+    },
+    {
+      "emoji": "🧀",
+      "nome": "Queijo ralado",
+      "qtd": "2 colheres"
+    },
+    {
+      "emoji": "🌿",
+      "nome": "Cebolinha",
+      "qtd": "a gosto"
+    },
+    {
+      "emoji": "🧂",
+      "nome": "Sal",
+      "qtd": "1 pitada"
+    }
+  ],
+  "passos": [
+    "Bata os ovos com uma pitada de sal",
+    "Misture o tomate, o queijo e a cebolinha",
+    "Despeje numa forminha untada"
+  ],
+  "temperatura": 160,
+  "minutos": 10,
+  "dica": "Use forma que vai ao forno!",
+  "narracao": [
+    "Omelete fofinho, sem precisar virar na frigideira!",
+    "Você vai precisar de três ovos, meio tomate, duas colheres de queijo ralado, cebolinha e sal.",
+    "Bata os ovos com uma pitada de sal.",
+    "Misture o tomate, o queijo e a cebolinha.",
+    "Despeje numa forminha untada que vai ao forno.",
+    "Cento e sessenta graus por dez minutos, até ficar firme no meio.",
+    "Fica alto e fofinho! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/07-omelete.mp3",
+  "duracoes": [
+    127,
+    247,
+    88,
+    98,
+    112,
+    155,
+    247
+  ],
+  "legenda": "🍳 Omelete fofinho sem virar na frigideira! Receita completa 👇\n\n🛒 Ingredientes:\n• Ovos: 3 unidades\n• Tomate: meio\n• Queijo ralado: 2 colheres\n• Cebolinha: a gosto\n• Sal: 1 pitada\n\n👩‍🍳 Modo de preparo:\n1. Bata os ovos com uma pitada de sal\n2. Misture o tomate, o queijo e a cebolinha\n3. Despeje numa forminha untada\n4. Airfryer a 160°C por 10 minutos\n\n💡 Use forma que vai ao forno!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura"
+}

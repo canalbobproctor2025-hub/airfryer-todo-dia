@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "FRANGO A PASSARINHO SEM FRITAR!",
+  "titulo": "Frango a Passarinho",
+  "emoji": "🍗",
+  "ingredientes": [
+    {
+      "emoji": "🍗",
+      "nome": "Frango a passarinho",
+      "qtd": "1 kg"
+    },
+    {
+      "emoji": "🧄",
+      "nome": "Alho",
+      "qtd": "4 dentes"
+    },
+    {
+      "emoji": "🍋",
+      "nome": "Limão",
+      "qtd": "1 unidade"
+    },
+    {
+      "emoji": "🧂",
+      "nome": "Sal",
+      "qtd": "a gosto"
+    },
+    {
+      "emoji": "🌶️",
+      "nome": "Páprica",
+      "qtd": "1 colher"
+    }
+  ],
+  "passos": [
+    "Tempere o frango com alho, limão e sal",
+    "Deixe pegar gosto por 30 minutos",
+    "Polvilhe a páprica e arrume no cesto"
+  ],
+  "temperatura": 200,
+  "minutos": 25,
+  "dica": "Vire os pedaços na metade do tempo!",
+  "narracao": [
+    "Frango a passarinho sem fritar? Dá sim, e fica sequinho!",
+    "Você vai precisar de um quilo de frango a passarinho, quatro dentes de alho, um limão, sal e páprica.",
+    "Tempere o frango com o alho, o limão e o sal.",
+    "Deixe pegar gosto por uns trinta minutos.",
+    "Polvilhe a páprica e arrume os pedaços no cesto, sem amontoar.",
+    "Duzentos graus por vinte e cinco minutos, virando os pedaços na metade do tempo.",
+    "Fica crocante por fora e suculento por dentro! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/01-frango-a-passarinho.mp3",
+  "duracoes": [
+    134,
+    239,
+    109,
+    84,
+    147,
+    182,
+    289
+  ],
+  "legenda": "🍗 Frango a passarinho sem fritar! Receita completa 👇\n\n🛒 Ingredientes:\n• Frango a passarinho: 1 kg\n• Alho: 4 dentes\n• Limão: 1 unidade\n• Sal: a gosto\n• Páprica: 1 colher\n\n👩‍🍳 Modo de preparo:\n1. Tempere o frango com alho, limão e sal\n2. Deixe pegar gosto por 30 minutos\n3. Polvilhe a páprica e arrume no cesto\n4. Airfryer a 200°C por 25 minutos\n\n💡 Vire os pedaços na metade do tempo!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura"
+}

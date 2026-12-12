@@ -1,0 +1,53 @@
+{
+  "modelo": "receita",
+  "gancho": "LINGUIÇA DOURADINHA SEM SUJAR O FOGÃO!",
+  "titulo": "Linguiça Toscana",
+  "emoji": "🌭",
+  "ingredientes": [
+    {
+      "emoji": "🌭",
+      "nome": "Linguiça toscana",
+      "qtd": "500 g"
+    },
+    {
+      "emoji": "🧅",
+      "nome": "Cebola",
+      "qtd": "1 unidade"
+    },
+    {
+      "emoji": "🌿",
+      "nome": "Cheiro-verde",
+      "qtd": "a gosto"
+    }
+  ],
+  "passos": [
+    "Coloque as linguiças inteiras no cesto",
+    "Asse por 12 minutos e vire",
+    "Junte a cebola em rodelas e termine"
+  ],
+  "temperatura": 200,
+  "minutos": 18,
+  "dica": "Não precisa furar a linguiça!",
+  "narracao": [
+    "Linguiça douradinha sem sujar o fogão? Olha isso!",
+    "Você vai precisar de meio quilo de linguiça toscana, uma cebola e cheiro-verde.",
+    "Coloque as linguiças inteiras no cesto.",
+    "Asse por doze minutos e vire as linguiças.",
+    "Junte a cebola em rodelas e deixe terminar.",
+    "No total são duzentos graus por dezoito minutos. E não precisa furar a linguiça!",
+    "Finaliza com cheiro-verde e pronto! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/06-linguica-toscana.mp3",
+  "duracoes": [
+    115,
+    195,
+    77,
+    95,
+    85,
+    188,
+    253
+  ],
+  "legenda": "🌭 Linguiça douradinha sem sujar o fogão! Receita completa 👇\n\n🛒 Ingredientes:\n• Linguiça toscana: 500 g\n• Cebola: 1 unidade\n• Cheiro-verde: a gosto\n\n👩‍🍳 Modo de preparo:\n1. Coloque as linguiças inteiras no cesto\n2. Asse por 12 minutos e vire\n3. Junte a cebola em rodelas e termine\n4. Airfryer a 200°C por 18 minutos\n\n💡 Não precisa furar a linguiça!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura"
+}

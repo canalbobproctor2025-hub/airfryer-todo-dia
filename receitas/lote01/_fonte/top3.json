@@ -1,0 +1,140 @@
+{
+  "modelo": "top3",
+  "videos": [
+    {
+      "nome": "top3-lanches-rapidos", "gancho": "3 LANCHES EM 10 MINUTOS NA AIRFRYER", "emoji": "🥪", "pergunta": "QUAL É O SEU FAVORITO?",
+      "itens": [
+        { "emoji": "🥖", "nome": "Pão de alho", "detalhe": "Manteiga, alho e parmesão", "temperatura": 180, "minutos": 6 },
+        { "emoji": "🥪", "nome": "Misto quente", "detalhe": "Nem precisa virar!", "temperatura": 180, "minutos": 5 },
+        { "emoji": "🍕", "nome": "Pizza de pão sírio", "detalhe": "Molho, queijo e orégano", "temperatura": 180, "minutos": 6 }
+      ],
+      "narracao": [
+        "Três lanches pra fazer em dez minutos na airfryer!",
+        "Número três: pão de alho. Cento e oitenta graus por seis minutos.",
+        "Número dois: misto quente. Cento e oitenta graus por cinco minutos, e nem precisa virar!",
+        "E o número um: pizza de pão sírio! Cento e oitenta graus por seis minutos, com o queijo derretendo.",
+        "Qual é o seu favorito? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "top3-legumes", "gancho": "3 LEGUMES QUE FICAM INCRÍVEIS NA AIRFRYER", "emoji": "🥕", "pergunta": "QUAL VOCÊ VAI FAZER?",
+      "itens": [
+        { "emoji": "🥦", "nome": "Brócolis", "detalhe": "Com alho e parmesão", "temperatura": 190, "minutos": 10 },
+        { "emoji": "🥒", "nome": "Abobrinha", "detalhe": "Em rodelas, com orégano", "temperatura": 180, "minutos": 12 },
+        { "emoji": "🥕", "nome": "Cenoura com mel", "detalhe": "Fica caramelizada!", "temperatura": 190, "minutos": 15 }
+      ],
+      "narracao": [
+        "Três legumes que ficam incríveis na airfryer!",
+        "Número três: brócolis com alho e parmesão. Cento e noventa graus por dez minutos.",
+        "Número dois: abobrinha em rodelas. Cento e oitenta graus por doze minutos.",
+        "E o número um: cenoura com mel! Cento e noventa graus por quinze minutos, e ela fica caramelizada.",
+        "Qual você vai fazer primeiro? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "top3-sobremesas", "gancho": "3 SOBREMESAS FÁCEIS NA AIRFRYER", "emoji": "🍰", "pergunta": "QUAL VOCÊ VAI TESTAR?",
+      "itens": [
+        { "emoji": "🍞", "nome": "Rabanada", "detalhe": "Sem fritar, vire na metade", "temperatura": 180, "minutos": 8 },
+        { "emoji": "🍎", "nome": "Maçã assada", "detalhe": "Canela e açúcar mascavo", "temperatura": 180, "minutos": 15 },
+        { "emoji": "🍫", "nome": "Bolo de caneca", "detalhe": "Chocolate fofinho em minutos", "temperatura": 160, "minutos": 12 }
+      ],
+      "narracao": [
+        "Três sobremesas fáceis pra fazer na airfryer!",
+        "Número três: rabanada sem fritar. Cento e oitenta graus por oito minutos, virando na metade.",
+        "Número dois: maçã assada com canela. Cento e oitenta graus por quinze minutos.",
+        "E o número um: bolo de caneca de chocolate! Cento e sessenta graus por doze minutos.",
+        "Qual você vai testar primeiro? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "top3-congelados", "gancho": "3 CONGELADOS QUE FICAM MELHORES NA AIRFRYER", "emoji": "🧊", "pergunta": "QUAL NUNCA FALTA AÍ?",
+      "itens": [
+        { "emoji": "🍗", "nome": "Nuggets", "detalhe": "Direto do pacote, vire na metade", "temperatura": 200, "minutos": 10 },
+        { "emoji": "🧀", "nome": "Pão de queijo", "detalhe": "Sem descongelar!", "temperatura": 180, "minutos": 15 },
+        { "emoji": "🍟", "nome": "Batata congelada", "detalhe": "Agite o cesto a cada 5 min", "temperatura": 200, "minutos": 15 }
+      ],
+      "narracao": [
+        "Três congelados que ficam muito melhores na airfryer!",
+        "Número três: nuggets. Duzentos graus por dez minutos, virando na metade.",
+        "Número dois: pão de queijo, sem descongelar! Cento e oitenta graus por quinze minutos.",
+        "E o número um: batata congelada! Duzentos graus por quinze minutos, agitando o cesto.",
+        "Qual desses nunca falta aí na sua casa? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "top3-petiscos", "gancho": "3 PETISCOS PRO FIM DE SEMANA NA AIRFRYER", "emoji": "🎉", "pergunta": "QUAL VOCÊ PEDE PRIMEIRO?",
+      "itens": [
+        { "emoji": "🧅", "nome": "Anéis de cebola", "detalhe": "Empanados e crocantes", "temperatura": 200, "minutos": 10 },
+        { "emoji": "🍠", "nome": "Mandioca frita", "detalhe": "Cozinhe antes!", "temperatura": 200, "minutos": 20 },
+        { "emoji": "🌭", "nome": "Calabresa acebolada", "detalhe": "Clássico de boteco", "temperatura": 200, "minutos": 12 }
+      ],
+      "narracao": [
+        "Três petiscos pro fim de semana, todos na airfryer!",
+        "Número três: anéis de cebola empanados. Duzentos graus por dez minutos.",
+        "Número dois: mandioca frita, já cozida. Duzentos graus por vinte minutos.",
+        "E o número um: calabresa acebolada! Duzentos graus por doze minutos.",
+        "Qual você pede primeiro? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "top3-ovos", "gancho": "3 JEITOS DE FAZER OVO NA AIRFRYER", "emoji": "🥚", "pergunta": "QUAL É O SEU JEITO?",
+      "itens": [
+        { "emoji": "🥚", "nome": "Ovo cozido", "detalhe": "Sem água! Depois, água gelada", "temperatura": 160, "minutos": 13 },
+        { "emoji": "🍳", "nome": "Ovo na forminha", "detalhe": "Forminha untada, gema mole", "temperatura": 180, "minutos": 6 },
+        { "emoji": "🧀", "nome": "Omelete", "detalhe": "Com queijo e tomate", "temperatura": 160, "minutos": 10 }
+      ],
+      "narracao": [
+        "Três jeitos de fazer ovo na airfryer!",
+        "Número três: ovo cozido, sem água. Cento e sessenta graus por treze minutos, e depois água gelada.",
+        "Número dois: ovo na forminha untada. Cento e oitenta graus por seis minutos.",
+        "E o número um: omelete com queijo e tomate! Cento e sessenta graus por dez minutos.",
+        "Qual é o seu jeito preferido? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "top3-marmita", "gancho": "3 PROTEÍNAS PRA MARMITA DA SEMANA", "emoji": "🍱", "pergunta": "O QUE VAI NA SUA MARMITA?",
+      "itens": [
+        { "emoji": "🐟", "nome": "Tilápia", "detalhe": "Com limão e sal", "temperatura": 200, "minutos": 12 },
+        { "emoji": "🍔", "nome": "Hambúrguer caseiro", "detalhe": "Bem passado e suculento", "temperatura": 180, "minutos": 14 },
+        { "emoji": "🐔", "nome": "Peito de frango", "detalhe": "Descanse antes de cortar", "temperatura": 180, "minutos": 18 }
+      ],
+      "narracao": [
+        "Três proteínas pra marmita da semana, todas na airfryer!",
+        "Número três: filé de tilápia com limão. Duzentos graus por doze minutos.",
+        "Número dois: hambúrguer caseiro. Cento e oitenta graus por quatorze minutos.",
+        "E o número um: peito de frango suculento! Cento e oitenta graus por dezoito minutos, virando na metade.",
+        "O que vai na sua marmita? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "top3-snacks-saudaveis", "gancho": "3 SNACKS SAUDÁVEIS NA AIRFRYER", "emoji": "🥗", "pergunta": "QUAL VOCÊ VAI FAZER?",
+      "itens": [
+        { "emoji": "🫘", "nome": "Grão-de-bico", "detalhe": "Estala igual amendoim", "temperatura": 200, "minutos": 15 },
+        { "emoji": "🍠", "nome": "Chips de batata-doce", "detalhe": "Fatias bem finas", "temperatura": 180, "minutos": 15 },
+        { "emoji": "🍌", "nome": "Chips de banana-da-terra", "detalhe": "Fatias finas e canela", "temperatura": 180, "minutos": 12 }
+      ],
+      "narracao": [
+        "Três snacks saudáveis pra fazer na airfryer!",
+        "Número três: grão-de-bico crocante. Duzentos graus por quinze minutos.",
+        "Número dois: chips de batata-doce em fatias bem finas. Cento e oitenta graus por quinze minutos.",
+        "E o número um: chips de banana-da-terra com canela! Cento e oitenta graus por doze minutos.",
+        "Qual você vai fazer primeiro? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+      ]
+    },
+    {
+      "nome": "top3-requentar", "gancho": "3 COISAS QUE FICAM MELHORES REQUENTADAS NA AIRFRYER", "emoji": "🔥", "pergunta": "AINDA USA MICRO-ONDAS?",
+      "itens": [
+        { "emoji": "🍟", "nome": "Batata frita", "detalhe": "Volta sequinha", "temperatura": 200, "minutos": 4 },
+        { "emoji": "🍗", "nome": "Frango frito", "detalhe": "A pele fica crocante de novo", "temperatura": 180, "minutos": 6 },
+        { "emoji": "🍕", "nome": "Pizza", "detalhe": "Nada de pizza borrachuda", "temperatura": 180, "minutos": 4 }
+      ],
+      "narracao": [
+        "Três coisas que ficam muito melhores requentadas na airfryer!",
+        "Número três: batata frita do delivery. Duzentos graus por quatro minutos, e ela volta sequinha.",
+        "Número dois: frango frito de ontem. Cento e oitenta graus por seis minutos.",
+        "E o número um: pizza! Cento e oitenta graus por quatro minutos, nada de pizza borrachuda.",
+        "Você ainda usa o micro-ondas? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+      ]
+    }
+  ]
+}

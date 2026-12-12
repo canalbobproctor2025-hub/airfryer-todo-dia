@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "COSTELINHA QUE SOLTA DO OSSO!",
+  "titulo": "Costelinha Suína",
+  "emoji": "🍖",
+  "ingredientes": [
+    {
+      "emoji": "🍖",
+      "nome": "Costelinha suína",
+      "qtd": "1 kg"
+    },
+    {
+      "emoji": "🧄",
+      "nome": "Alho",
+      "qtd": "4 dentes"
+    },
+    {
+      "emoji": "🍋",
+      "nome": "Limão",
+      "qtd": "1 unidade"
+    },
+    {
+      "emoji": "🧂",
+      "nome": "Sal",
+      "qtd": "a gosto"
+    },
+    {
+      "emoji": "🌶️",
+      "nome": "Páprica",
+      "qtd": "1 colher"
+    }
+  ],
+  "passos": [
+    "Tempere com alho, limão, sal e páprica",
+    "Deixe marinar por 1 hora",
+    "Corte em pedaços e arrume no cesto"
+  ],
+  "temperatura": 180,
+  "minutos": 40,
+  "dica": "Vire na metade do tempo!",
+  "narracao": [
+    "Costelinha que solta do osso, feita na airfryer!",
+    "Você vai precisar de um quilo de costelinha suína, quatro dentes de alho, um limão, sal e páprica.",
+    "Tempere a costelinha com o alho, o limão, o sal e a páprica.",
+    "Deixe marinar por uma hora.",
+    "Corte em pedaços e arrume no cesto.",
+    "Cento e oitenta graus por quarenta minutos, virando na metade.",
+    "Macia e douradinha! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/36-costelinha-suina.mp3",
+  "duracoes": [
+    110,
+    243,
+    137,
+    57,
+    82,
+    141,
+    227
+  ],
+  "legenda": "🍖 Costelinha que solta do osso! Receita completa 👇\n\n🛒 Ingredientes:\n• Costelinha suína: 1 kg\n• Alho: 4 dentes\n• Limão: 1 unidade\n• Sal: a gosto\n• Páprica: 1 colher\n\n👩‍🍳 Modo de preparo:\n1. Tempere com alho, limão, sal e páprica\n2. Deixe marinar por 1 hora\n3. Corte em pedaços e arrume no cesto\n4. Airfryer a 180°C por 40 minutos\n\n💡 Vire na metade do tempo!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura"
+}

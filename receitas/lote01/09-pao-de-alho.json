@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "PÃO DE ALHO DE CHURRASCARIA EM CASA!",
+  "titulo": "Pão de Alho",
+  "emoji": "🥖",
+  "ingredientes": [
+    {
+      "emoji": "🥖",
+      "nome": "Pão francês",
+      "qtd": "4 unidades"
+    },
+    {
+      "emoji": "🧈",
+      "nome": "Manteiga",
+      "qtd": "3 colheres"
+    },
+    {
+      "emoji": "🧄",
+      "nome": "Alho",
+      "qtd": "3 dentes"
+    },
+    {
+      "emoji": "🌿",
+      "nome": "Salsinha",
+      "qtd": "a gosto"
+    },
+    {
+      "emoji": "🧀",
+      "nome": "Parmesão",
+      "qtd": "2 colheres"
+    }
+  ],
+  "passos": [
+    "Misture manteiga, alho amassado e salsinha",
+    "Corte os pães sem separar as fatias",
+    "Recheie, polvilhe parmesão e leve ao cesto"
+  ],
+  "temperatura": 180,
+  "minutos": 6,
+  "dica": "Fica pronto em 6 minutinhos!",
+  "narracao": [
+    "Pão de alho de churrascaria, feito em casa!",
+    "Você vai precisar de quatro pães franceses, três colheres de manteiga, três dentes de alho, salsinha e parmesão.",
+    "Misture a manteiga com o alho amassado e a salsinha.",
+    "Corte os pães em fatias, sem separar até o fim.",
+    "Recheie com a pastinha, polvilhe o parmesão e leve ao cesto.",
+    "Cento e oitenta graus por seis minutinhos.",
+    "Crocante e cheiroso! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/09-pao-de-alho.mp3",
+  "duracoes": [
+    96,
+    268,
+    112,
+    115,
+    144,
+    93,
+    243
+  ],
+  "legenda": "🥖 Pão de alho de churrascaria em casa! Receita completa 👇\n\n🛒 Ingredientes:\n• Pão francês: 4 unidades\n• Manteiga: 3 colheres\n• Alho: 3 dentes\n• Salsinha: a gosto\n• Parmesão: 2 colheres\n\n👩‍🍳 Modo de preparo:\n1. Misture manteiga, alho amassado e salsinha\n2. Corte os pães sem separar as fatias\n3. Recheie, polvilhe parmesão e leve ao cesto\n4. Airfryer a 180°C por 6 minutos\n\n💡 Fica pronto em 6 minutinhos!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura"
+}

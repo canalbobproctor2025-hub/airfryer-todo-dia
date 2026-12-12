@@ -1,0 +1,47 @@
+{
+  "modelo": "top3",
+  "gancho": "3 SNACKS SAUDÁVEIS NA AIRFRYER",
+  "emoji": "🥗",
+  "pergunta": "QUAL VOCÊ VAI FAZER?",
+  "itens": [
+    {
+      "emoji": "🫘",
+      "nome": "Grão-de-bico",
+      "detalhe": "Estala igual amendoim",
+      "temperatura": 200,
+      "minutos": 15
+    },
+    {
+      "emoji": "🍠",
+      "nome": "Chips de batata-doce",
+      "detalhe": "Fatias bem finas",
+      "temperatura": 180,
+      "minutos": 15
+    },
+    {
+      "emoji": "🍌",
+      "nome": "Chips de banana-da-terra",
+      "detalhe": "Fatias finas e canela",
+      "temperatura": 180,
+      "minutos": 12
+    }
+  ],
+  "narracao": [
+    "Três snacks saudáveis pra fazer na airfryer!",
+    "Número três: grão-de-bico crocante. Duzentos graus por quinze minutos.",
+    "Número dois: chips de batata-doce em fatias bem finas. Cento e oitenta graus por quinze minutos.",
+    "E o número um: chips de banana-da-terra com canela! Cento e oitenta graus por doze minutos.",
+    "Qual você vai fazer primeiro? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/43-top3-snacks-saudaveis.mp3",
+  "duracoes": [
+    101,
+    195,
+    258,
+    252,
+    242
+  ],
+  "legenda": "🥗 3 snacks saudáveis na airfryer!\n\n#3 🫘 Grão-de-bico: 200°C por 15 min (Estala igual amendoim)\n#2 🍠 Chips de batata-doce: 180°C por 15 min (Fatias bem finas)\n👑 #1 🍌 Chips de banana-da-terra: 180°C por 12 min (Fatias finas e canela)\n\n💬 Qual você vai fazer? Conta aqui nos comentários!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasdecozinha #receitasrapidas #cozinhafacil #ideiasdereceitas #airfryerbrasil"
+}

@@ -1,0 +1,45 @@
+{
+  "modelo": "top3",
+  "gancho": "3 COISAS QUE VOCÊ NÃO SABIA QUE DAVA PRA FAZER NA AIRFRYER",
+  "emoji": "🤯",
+  "itens": [
+    {
+      "emoji": "🥚",
+      "nome": "Ovo cozido",
+      "detalhe": "Sem água! Depois, banho de água gelada",
+      "temperatura": 160,
+      "minutos": 13
+    },
+    {
+      "emoji": "🍌",
+      "nome": "Banana com canela",
+      "detalhe": "Polvilhe canela e açúcar: vira sobremesa",
+      "temperatura": 180,
+      "minutos": 8
+    },
+    {
+      "emoji": "🍕",
+      "nome": "Requentar pizza",
+      "detalhe": "Volta crocante, nada de pizza borrachuda!",
+      "temperatura": 180,
+      "minutos": 4
+    }
+  ],
+  "pergunta": "QUAL VOCÊ VAI TESTAR?",
+  "musica": "musica/trilha-02.mp3",
+  "narracao": [
+    "Três coisas que você não sabia que dava pra fazer na airfryer! A última é a minha favorita.",
+    "Número três: ovo cozido, sem água nenhuma! Cento e sessenta graus por treze minutos, e depois direto na água gelada.",
+    "Número dois: banana com canela. Cento e oitenta graus por oito minutos, e vira uma sobremesa caramelizada.",
+    "E o número um: requentar pizza! Cento e oitenta graus por quatro minutinhos, e ela volta crocante, como se tivesse saído do forno.",
+    "E aí, qual você vai testar primeiro? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+  ],
+  "audio": "audio/top3-coisas-airfryer.mp3",
+  "duracoes": [
+    210,
+    294,
+    283,
+    317,
+    260
+  ]
+}

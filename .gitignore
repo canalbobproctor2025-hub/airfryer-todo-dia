@@ -1,0 +1,9 @@
+node_modules
+out
+.env
+lote/
+public/audio/
+postagem/envio/
+postagem/capas/
+postagem/*.tmp
+*.tmp.mp4

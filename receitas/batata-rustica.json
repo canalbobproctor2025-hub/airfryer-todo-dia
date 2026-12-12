@@ -1,0 +1,59 @@
+{
+  "gancho": "BATATA CROCANTE SEM FRITURA?!",
+  "titulo": "Batata Rústica",
+  "emoji": "🥔",
+  "ingredientes": [
+    {
+      "emoji": "🥔",
+      "nome": "Batatas",
+      "qtd": "3 médias"
+    },
+    {
+      "emoji": "🫒",
+      "nome": "Azeite",
+      "qtd": "1 colher"
+    },
+    {
+      "emoji": "🌶️",
+      "nome": "Páprica",
+      "qtd": "1 colher chá"
+    },
+    {
+      "emoji": "🧂",
+      "nome": "Sal",
+      "qtd": "a gosto"
+    },
+    {
+      "emoji": "🌿",
+      "nome": "Alecrim",
+      "qtd": "1 ramo"
+    }
+  ],
+  "passos": [
+    "Corte as batatas em gomos, com casca",
+    "Deixe 10 min na água e seque bem",
+    "Misture com azeite, páprica, sal e alecrim"
+  ],
+  "temperatura": 200,
+  "minutos": 20,
+  "dica": "Agite o cesto na metade do tempo!",
+  "narracao": [
+    "Batata crocante sem fritura? Olha só como é fácil!",
+    "Você vai precisar de três batatas, uma colher de azeite, páprica, sal e um raminho de alecrim.",
+    "Corte as batatas em gomos, com casca e tudo.",
+    "Deixe dez minutinhos na água e seque muito bem.",
+    "Agora misture com o azeite, a páprica, o sal e o alecrim.",
+    "Leva pra airfryer a duzentos graus por vinte minutos, e agita o cesto na metade do tempo.",
+    "Fica sequinha por fora e macia por dentro! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "audio": "audio/batata-rustica.mp3",
+  "duracoes": [
+    128,
+    236,
+    98,
+    109,
+    160,
+    206,
+    288
+  ]
+}

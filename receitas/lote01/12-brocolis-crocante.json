@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "BRÓCOLIS QUE ATÉ CRIANÇA COME!",
+  "titulo": "Brócolis Crocante",
+  "emoji": "🥦",
+  "ingredientes": [
+    {
+      "emoji": "🥦",
+      "nome": "Brócolis",
+      "qtd": "1 maço"
+    },
+    {
+      "emoji": "🫒",
+      "nome": "Azeite",
+      "qtd": "1 colher"
+    },
+    {
+      "emoji": "🧄",
+      "nome": "Alho",
+      "qtd": "2 dentes"
+    },
+    {
+      "emoji": "🧂",
+      "nome": "Sal",
+      "qtd": "a gosto"
+    },
+    {
+      "emoji": "🧀",
+      "nome": "Parmesão",
+      "qtd": "2 colheres"
+    }
+  ],
+  "passos": [
+    "Separe o brócolis em floretes",
+    "Misture com azeite, alho e sal",
+    "Espalhe no cesto e cubra com parmesão"
+  ],
+  "temperatura": 190,
+  "minutos": 10,
+  "dica": "Floretes secos ficam mais crocantes!",
+  "narracao": [
+    "Brócolis que até criança come? Confia!",
+    "Você vai precisar de um maço de brócolis, uma colher de azeite, dois dentes de alho, sal e parmesão.",
+    "Separe o brócolis em floretes.",
+    "Misture com o azeite, o alho e o sal.",
+    "Espalhe no cesto e cubra com o parmesão.",
+    "Cento e noventa graus por dez minutos.",
+    "Fica douradinho e crocante! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/12-brocolis-crocante.mp3",
+  "duracoes": [
+    98,
+    251,
+    82,
+    97,
+    89,
+    82,
+    255
+  ],
+  "legenda": "🥦 Brócolis que até criança come! Receita completa 👇\n\n🛒 Ingredientes:\n• Brócolis: 1 maço\n• Azeite: 1 colher\n• Alho: 2 dentes\n• Sal: a gosto\n• Parmesão: 2 colheres\n\n👩‍🍳 Modo de preparo:\n1. Separe o brócolis em floretes\n2. Misture com azeite, alho e sal\n3. Espalhe no cesto e cubra com parmesão\n4. Airfryer a 190°C por 10 minutos\n\n💡 Floretes secos ficam mais crocantes!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura"
+}

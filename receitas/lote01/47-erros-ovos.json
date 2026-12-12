@@ -1,0 +1,40 @@
+{
+  "modelo": "dica",
+  "gancho": "3 ERROS COM OVO NA AIRFRYER",
+  "emoji": "🥚",
+  "erros": [
+    {
+      "emoji": "🍳",
+      "errado": "Ovo cru direto no cesto",
+      "certo": "Use uma forminha untada"
+    },
+    {
+      "emoji": "🧊",
+      "errado": "Esquecer a água gelada",
+      "certo": "Água gelada por 5 minutos"
+    },
+    {
+      "emoji": "🌡️",
+      "errado": "Temperatura alta demais",
+      "certo": "160 graus pro ovo cozido"
+    }
+  ],
+  "narracao": [
+    "Três erros com ovo na airfryer!",
+    "Erro número um: quebrar o ovo cru direto no cesto. O certo é usar uma forminha untada.",
+    "Erro número dois: esquecer a água gelada no ovo cozido. O certo é deixar cinco minutos na água gelada.",
+    "Erro número três: temperatura alta demais. O certo é cento e sessenta graus pro ovo cozido.",
+    "Salva esse vídeo e manda pra quem tem airfryer! E segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/47-erros-ovos.mp3",
+  "duracoes": [
+    74,
+    231,
+    262,
+    236,
+    234
+  ],
+  "legenda": "🥚 3 erros com ovo na airfryer!\n\n❌ Erro 1: Ovo cru direto no cesto\n✅ Certo: Use uma forminha untada\n\n❌ Erro 2: Esquecer a água gelada\n✅ Certo: Água gelada por 5 minutos\n\n❌ Erro 3: Temperatura alta demais\n✅ Certo: 160 graus pro ovo cozido\n\n📲 Manda pra alguém que tem airfryer!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasairfryer #dicasdecozinha #cozinhainteligente #truquesdecozinha #airfryerbrasil"
+}

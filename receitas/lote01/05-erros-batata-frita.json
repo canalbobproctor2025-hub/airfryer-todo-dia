@@ -1,0 +1,40 @@
+{
+  "modelo": "dica",
+  "gancho": "3 ERROS QUE DEIXAM SUA BATATA MOLE",
+  "emoji": "🍟",
+  "erros": [
+    {
+      "emoji": "💧",
+      "errado": "Colocar a batata molhada",
+      "certo": "Seque muito bem antes"
+    },
+    {
+      "emoji": "🧺",
+      "errado": "Nunca agitar o cesto",
+      "certo": "Agite na metade do tempo"
+    },
+    {
+      "emoji": "🧂",
+      "errado": "Salgar antes de assar",
+      "certo": "Sal só depois de pronta"
+    }
+  ],
+  "narracao": [
+    "Três erros que deixam sua batata mole na airfryer!",
+    "Erro número um: colocar a batata molhada. O certo é secar muito bem antes.",
+    "Erro número dois: nunca agitar o cesto. O certo é agitar na metade do tempo.",
+    "Erro número três: salgar antes de assar. O certo é colocar o sal só depois de pronta.",
+    "Salva esse vídeo e manda pra quem tem airfryer! E segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/05-erros-batata-frita.mp3",
+  "duracoes": [
+    122,
+    219,
+    200,
+    228,
+    234
+  ],
+  "legenda": "🍟 3 erros que deixam sua batata mole!\n\n❌ Erro 1: Colocar a batata molhada\n✅ Certo: Seque muito bem antes\n\n❌ Erro 2: Nunca agitar o cesto\n✅ Certo: Agite na metade do tempo\n\n❌ Erro 3: Salgar antes de assar\n✅ Certo: Sal só depois de pronta\n\n📲 Manda pra alguém que tem airfryer!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasairfryer #dicasdecozinha #cozinhainteligente #truquesdecozinha #airfryerbrasil"
+}

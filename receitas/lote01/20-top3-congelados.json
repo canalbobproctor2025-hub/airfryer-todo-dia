@@ -1,0 +1,47 @@
+{
+  "modelo": "top3",
+  "gancho": "3 CONGELADOS QUE FICAM MELHORES NA AIRFRYER",
+  "emoji": "🧊",
+  "pergunta": "QUAL NUNCA FALTA AÍ?",
+  "itens": [
+    {
+      "emoji": "🍗",
+      "nome": "Nuggets",
+      "detalhe": "Direto do pacote, vire na metade",
+      "temperatura": 200,
+      "minutos": 10
+    },
+    {
+      "emoji": "🧀",
+      "nome": "Pão de queijo",
+      "detalhe": "Sem descongelar!",
+      "temperatura": 180,
+      "minutos": 15
+    },
+    {
+      "emoji": "🍟",
+      "nome": "Batata congelada",
+      "detalhe": "Agite o cesto a cada 5 min",
+      "temperatura": 200,
+      "minutos": 15
+    }
+  ],
+  "narracao": [
+    "Três congelados que ficam muito melhores na airfryer!",
+    "Número três: nuggets. Duzentos graus por dez minutos, virando na metade.",
+    "Número dois: pão de queijo, sem descongelar! Cento e oitenta graus por quinze minutos.",
+    "E o número um: batata congelada! Duzentos graus por quinze minutos, agitando o cesto.",
+    "Qual desses nunca falta aí na sua casa? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/20-top3-congelados.mp3",
+  "duracoes": [
+    129,
+    187,
+    233,
+    245,
+    259
+  ],
+  "legenda": "🧊 3 congelados que ficam melhores na airfryer!\n\n#3 🍗 Nuggets: 200°C por 10 min (Direto do pacote, vire na metade)\n#2 🧀 Pão de queijo: 180°C por 15 min (Sem descongelar!)\n👑 #1 🍟 Batata congelada: 200°C por 15 min (Agite o cesto a cada 5 min)\n\n💬 Qual nunca falta aí? Conta aqui nos comentários!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasdecozinha #receitasrapidas #cozinhafacil #ideiasdereceitas #airfryerbrasil"
+}

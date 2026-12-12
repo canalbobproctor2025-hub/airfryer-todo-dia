@@ -1,0 +1,53 @@
+{
+  "modelo": "receita",
+  "gancho": "MANDIOCA FRITA SEM FRITURA!",
+  "titulo": "Mandioca Frita",
+  "emoji": "🍠",
+  "ingredientes": [
+    {
+      "emoji": "🍠",
+      "nome": "Mandioca",
+      "qtd": "500 g"
+    },
+    {
+      "emoji": "🫒",
+      "nome": "Azeite",
+      "qtd": "1 colher"
+    },
+    {
+      "emoji": "🧂",
+      "nome": "Sal",
+      "qtd": "a gosto"
+    }
+  ],
+  "passos": [
+    "Cozinhe a mandioca até ficar macia",
+    "Escorra, corte em palitos e deixe esfriar",
+    "Pincele azeite e arrume no cesto"
+  ],
+  "temperatura": 200,
+  "minutos": 20,
+  "dica": "Mandioca fria fica mais crocante!",
+  "narracao": [
+    "Mandioca frita, sem fritura nenhuma!",
+    "Você vai precisar de meio quilo de mandioca, uma colher de azeite e sal.",
+    "Cozinhe a mandioca até ficar macia.",
+    "Escorra, corte em palitos e deixe esfriar.",
+    "Pincele o azeite e arrume no cesto.",
+    "Duzentos graus por vinte minutos, agitando na metade.",
+    "Crocante por fora e macia por dentro! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/13-mandioca-frita.mp3",
+  "duracoes": [
+    94,
+    175,
+    85,
+    89,
+    82,
+    134,
+    270
+  ],
+  "legenda": "🍠 Mandioca frita sem fritura! Receita completa 👇\n\n🛒 Ingredientes:\n• Mandioca: 500 g\n• Azeite: 1 colher\n• Sal: a gosto\n\n👩‍🍳 Modo de preparo:\n1. Cozinhe a mandioca até ficar macia\n2. Escorra, corte em palitos e deixe esfriar\n3. Pincele azeite e arrume no cesto\n4. Airfryer a 200°C por 20 minutos\n\n💡 Mandioca fria fica mais crocante!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura"
+}

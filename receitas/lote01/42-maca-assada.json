@@ -1,0 +1,58 @@
+{
+  "modelo": "receita",
+  "gancho": "MAÇÃ ASSADA COM CANELA EM 15 MINUTOS!",
+  "titulo": "Maçã Assada",
+  "emoji": "🍎",
+  "ingredientes": [
+    {
+      "emoji": "🍎",
+      "nome": "Maçãs",
+      "qtd": "2 unidades"
+    },
+    {
+      "emoji": "🍯",
+      "nome": "Açúcar mascavo",
+      "qtd": "2 colheres"
+    },
+    {
+      "emoji": "🧈",
+      "nome": "Manteiga",
+      "qtd": "1 colher"
+    },
+    {
+      "emoji": "🍂",
+      "nome": "Canela",
+      "qtd": "1 colher chá"
+    }
+  ],
+  "passos": [
+    "Corte as maçãs ao meio e tire as sementes",
+    "Recheie com açúcar mascavo, canela e manteiga",
+    "Coloque no cesto com o recheio pra cima"
+  ],
+  "temperatura": 180,
+  "minutos": 15,
+  "dica": "Sirva com uma bola de sorvete!",
+  "narracao": [
+    "Maçã assada com canela, sobremesa em quinze minutos!",
+    "Você vai precisar de duas maçãs, açúcar mascavo, manteiga e canela.",
+    "Corte as maçãs ao meio e tire as sementes.",
+    "Recheie com o açúcar mascavo, a canela e a manteiga.",
+    "Coloque no cesto com o recheio pra cima.",
+    "Cento e oitenta graus por quinze minutos.",
+    "Cheirinho de casa de vó! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/42-maca-assada.mp3",
+  "duracoes": [
+    132,
+    193,
+    100,
+    133,
+    82,
+    84,
+    248
+  ],
+  "legenda": "🍎 Maçã assada com canela em 15 minutos! Receita completa 👇\n\n🛒 Ingredientes:\n• Maçãs: 2 unidades\n• Açúcar mascavo: 2 colheres\n• Manteiga: 1 colher\n• Canela: 1 colher chá\n\n👩‍🍳 Modo de preparo:\n1. Corte as maçãs ao meio e tire as sementes\n2. Recheie com açúcar mascavo, canela e manteiga\n3. Coloque no cesto com o recheio pra cima\n4. Airfryer a 180°C por 15 minutos\n\n💡 Sirva com uma bola de sorvete!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura"
+}

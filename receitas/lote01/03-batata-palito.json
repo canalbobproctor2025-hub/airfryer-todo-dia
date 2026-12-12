@@ -1,0 +1,53 @@
+{
+  "modelo": "receita",
+  "gancho": "BATATA FRITA SEM ÓLEO QUENTE!",
+  "titulo": "Batata Palito",
+  "emoji": "🍟",
+  "ingredientes": [
+    {
+      "emoji": "🥔",
+      "nome": "Batatas",
+      "qtd": "3 grandes"
+    },
+    {
+      "emoji": "🫒",
+      "nome": "Azeite",
+      "qtd": "1 colher"
+    },
+    {
+      "emoji": "🧂",
+      "nome": "Sal",
+      "qtd": "a gosto"
+    }
+  ],
+  "passos": [
+    "Corte em palitos do mesmo tamanho",
+    "Deixe 20 min na água e seque muito bem",
+    "Misture com o azeite e coloque no cesto"
+  ],
+  "temperatura": 200,
+  "minutos": 20,
+  "dica": "Sal só depois de pronta!",
+  "narracao": [
+    "Batata frita sem óleo quente? Vem que eu te mostro!",
+    "Você só precisa de três batatas grandes, uma colher de azeite e sal.",
+    "Corte as batatas em palitos do mesmo tamanho.",
+    "Deixe vinte minutos na água e seque muito bem.",
+    "Misture com o azeite e coloque no cesto.",
+    "Duzentos graus por vinte minutos, agitando o cesto na metade. E o sal, só depois de pronta!",
+    "Sequinha e crocante! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/03-batata-palito.mp3",
+  "duracoes": [
+    128,
+    161,
+    98,
+    109,
+    80,
+    230,
+    259
+  ],
+  "legenda": "🍟 Batata frita sem óleo quente! Receita completa 👇\n\n🛒 Ingredientes:\n• Batatas: 3 grandes\n• Azeite: 1 colher\n• Sal: a gosto\n\n👩‍🍳 Modo de preparo:\n1. Corte em palitos do mesmo tamanho\n2. Deixe 20 min na água e seque muito bem\n3. Misture com o azeite e coloque no cesto\n4. Airfryer a 200°C por 20 minutos\n\n💡 Sal só depois de pronta!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura"
+}

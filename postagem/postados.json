@@ -1,0 +1,60 @@
+{
+ "lote01/01-frango-a-passarinho": {
+  "status": "publicado",
+  "tentativas": 2,
+  "container": "18132257656658244",
+  "container_em": 1796937847.278854,
+  "media_id": "17957935242323698",
+  "link": "https://www.instagram.com/reel/DgyHXpFTQwz/",
+  "publicado_em": "2026-12-10T18:24:17"
+ },
+ "lote01/02-top3-lanches-rapidos": {
+  "status": "publicado",
+  "tentativas": 1,
+  "container": "18132353248658244",
+  "container_em": 1796991434.282663,
+  "media_id": "18126989081517539",
+  "link": "https://www.instagram.com/reel/DgztlI-h1co/",
+  "publicado_em": "2026-12-11T09:17:27"
+ },
+ "lote01/03-batata-palito": {
+  "status": "publicado",
+  "container": "18132377944658244",
+  "container_em": 1796999769.2881894,
+  "media_id": "18022826120980052",
+  "link": "https://www.instagram.com/reel/Dgz9el7hYOW/",
+  "publicado_em": "2026-12-11T11:36:23"
+ },
+ "lote01/04-antes-depois-pao-de-queijo": {
+  "status": "publicado",
+  "container": "18132407449658244",
+  "container_em": 1797009045.3951633,
+  "media_id": "18179091475454459",
+  "link": "https://www.instagram.com/reel/Dg0PK7hBIC7/",
+  "publicado_em": "2026-12-11T14:11:06"
+ },
+ "lote01/05-erros-batata-frita": {
+  "status": "publicado",
+  "container": "18132435202658244",
+  "container_em": 1797022939.0925498,
+  "media_id": "17899231281618660",
+  "link": "https://www.instagram.com/reel/Dg0prCJBXg1/",
+  "publicado_em": "2026-12-11T18:02:30"
+ },
+ "lote01/06-linguica-toscana": {
+  "status": "publicado",
+  "container": "18132454489658244",
+  "container_em": 1797034358.3786378,
+  "media_id": "18224643079345169",
+  "link": "https://www.instagram.com/reel/Dg0_cz9BOn2/",
+  "publicado_em": "2026-12-11T21:12:50"
+ },
+ "lote01/07-omelete": {
+  "status": "publicado",
+  "container": "18132568519658244",
+  "container_em": 1797087869.7767906,
+  "media_id": "18048546869836910",
+  "link": "https://www.instagram.com/reel/Dg2lhvnT1ki/",
+  "publicado_em": "2026-12-12T12:04:44"
+ }
+}

@@ -1,0 +1,58 @@
+{
+  "modelo": "receita",
+  "gancho": "BATATA-DOCE CROCANTE PRA DIETA!",
+  "titulo": "Batata-doce",
+  "emoji": "🍠",
+  "ingredientes": [
+    {
+      "emoji": "🍠",
+      "nome": "Batata-doce",
+      "qtd": "2 médias"
+    },
+    {
+      "emoji": "🫒",
+      "nome": "Azeite",
+      "qtd": "1 colher"
+    },
+    {
+      "emoji": "🧂",
+      "nome": "Sal",
+      "qtd": "a gosto"
+    },
+    {
+      "emoji": "🌿",
+      "nome": "Alecrim",
+      "qtd": "1 ramo"
+    }
+  ],
+  "passos": [
+    "Corte a batata-doce em palitos",
+    "Seque bem com papel toalha",
+    "Tempere com azeite, sal e alecrim"
+  ],
+  "temperatura": 200,
+  "minutos": 20,
+  "dica": "Agite o cesto na metade!",
+  "narracao": [
+    "Batata-doce crocante, perfeita pra dieta!",
+    "Você vai precisar de duas batatas-doces, azeite, sal e alecrim.",
+    "Corte a batata-doce em palitos.",
+    "Seque bem com papel toalha.",
+    "Tempere com o azeite, o sal e o alecrim.",
+    "Duzentos graus por vinte minutos, agitando na metade.",
+    "Sequinha e docinha! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/32-batata-doce.mp3",
+  "duracoes": [
+    96,
+    174,
+    78,
+    74,
+    86,
+    134,
+    255
+  ],
+  "legenda": "🍠 Batata-doce crocante pra dieta! Receita completa 👇\n\n🛒 Ingredientes:\n• Batata-doce: 2 médias\n• Azeite: 1 colher\n• Sal: a gosto\n• Alecrim: 1 ramo\n\n👩‍🍳 Modo de preparo:\n1. Corte a batata-doce em palitos\n2. Seque bem com papel toalha\n3. Tempere com azeite, sal e alecrim\n4. Airfryer a 200°C por 20 minutos\n\n💡 Agite o cesto na metade!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura"
+}

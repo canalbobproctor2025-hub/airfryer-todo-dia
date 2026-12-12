@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "PEIXE EMPANADO CROCANTE SEM ÓLEO!",
+  "titulo": "Tilápia Empanada",
+  "emoji": "🐠",
+  "ingredientes": [
+    {
+      "emoji": "🐟",
+      "nome": "Filé de tilápia",
+      "qtd": "4 unidades"
+    },
+    {
+      "emoji": "🥚",
+      "nome": "Ovo",
+      "qtd": "1 unidade"
+    },
+    {
+      "emoji": "🍞",
+      "nome": "Farinha panko",
+      "qtd": "1 xícara"
+    },
+    {
+      "emoji": "🍋",
+      "nome": "Limão",
+      "qtd": "meio"
+    },
+    {
+      "emoji": "🧂",
+      "nome": "Sal",
+      "qtd": "a gosto"
+    }
+  ],
+  "passos": [
+    "Tempere os filés com limão e sal",
+    "Passe no ovo batido e depois na panko",
+    "Arrume no cesto sem sobrepor"
+  ],
+  "temperatura": 200,
+  "minutos": 12,
+  "dica": "Borrife azeite pra dourar mais!",
+  "narracao": [
+    "Peixe empanado crocante, sem uma gota de óleo quente!",
+    "Você vai precisar de quatro filés de tilápia, um ovo, uma xícara de farinha panko, limão e sal.",
+    "Tempere os filés com o limão e o sal.",
+    "Passe no ovo batido e depois na farinha panko.",
+    "Arrume no cesto, sem sobrepor os filés.",
+    "Duzentos graus por doze minutos, virando na metade.",
+    "Crocante de verdade! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/18-tilapia-empanada.mp3",
+  "duracoes": [
+    115,
+    278,
+    83,
+    105,
+    86,
+    134,
+    253
+  ],
+  "legenda": "🐠 Peixe empanado crocante sem óleo! Receita completa 👇\n\n🛒 Ingredientes:\n• Filé de tilápia: 4 unidades\n• Ovo: 1 unidade\n• Farinha panko: 1 xícara\n• Limão: meio\n• Sal: a gosto\n\n👩‍🍳 Modo de preparo:\n1. Tempere os filés com limão e sal\n2. Passe no ovo batido e depois na panko\n3. Arrume no cesto sem sobrepor\n4. Airfryer a 200°C por 12 minutos\n\n💡 Borrife azeite pra dourar mais!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura"
+}

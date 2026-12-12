@@ -1,0 +1,40 @@
+{
+  "modelo": "dica",
+  "gancho": "3 ERROS AO FAZER CARNE NA AIRFRYER",
+  "emoji": "🥩",
+  "erros": [
+    {
+      "emoji": "💧",
+      "errado": "Colocar a carne molhada",
+      "certo": "Seque com papel toalha"
+    },
+    {
+      "emoji": "🧂",
+      "errado": "Temperar só de um lado",
+      "certo": "Tempere dos dois lados"
+    },
+    {
+      "emoji": "🔪",
+      "errado": "Cortar logo que sai",
+      "certo": "Descanse 5 minutos antes"
+    }
+  ],
+  "narracao": [
+    "Três erros ao fazer carne na airfryer!",
+    "Erro número um: colocar a carne molhada. O certo é secar com papel toalha.",
+    "Erro número dois: temperar só de um lado. O certo é temperar dos dois lados.",
+    "Erro número três: cortar logo que sai. O certo é deixar descansar cinco minutos.",
+    "Salva esse vídeo e manda pra quem tem airfryer! E segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/35-erros-carne.mp3",
+  "duracoes": [
+    87,
+    196,
+    204,
+    211,
+    234
+  ],
+  "legenda": "🥩 3 erros ao fazer carne na airfryer!\n\n❌ Erro 1: Colocar a carne molhada\n✅ Certo: Seque com papel toalha\n\n❌ Erro 2: Temperar só de um lado\n✅ Certo: Tempere dos dois lados\n\n❌ Erro 3: Cortar logo que sai\n✅ Certo: Descanse 5 minutos antes\n\n📲 Manda pra alguém que tem airfryer!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasairfryer #dicasdecozinha #cozinhainteligente #truquesdecozinha #airfryerbrasil"
+}

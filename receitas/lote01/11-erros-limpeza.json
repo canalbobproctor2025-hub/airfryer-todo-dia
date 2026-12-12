@@ -1,0 +1,40 @@
+{
+  "modelo": "dica",
+  "gancho": "3 ERROS NA LIMPEZA QUE ESTRAGAM SUA AIRFRYER",
+  "emoji": "🧽",
+  "erros": [
+    {
+      "emoji": "🧽",
+      "errado": "Esfregar com palha de aço",
+      "certo": "Esponja macia e detergente"
+    },
+    {
+      "emoji": "🔥",
+      "errado": "Lavar com ela ainda quente",
+      "certo": "Espere esfriar antes"
+    },
+    {
+      "emoji": "🛢️",
+      "errado": "Deixar a gordura acumular",
+      "certo": "Limpe depois de cada uso"
+    }
+  ],
+  "narracao": [
+    "Três erros na limpeza que estragam sua airfryer!",
+    "Erro número um: esfregar com palha de aço. O certo é usar esponja macia e detergente.",
+    "Erro número dois: lavar com ela ainda quente. O certo é esperar esfriar antes.",
+    "Erro número três: deixar a gordura acumular. O certo é limpar depois de cada uso.",
+    "Salva esse vídeo e manda pra quem tem airfryer! E segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/11-erros-limpeza.mp3",
+  "duracoes": [
+    115,
+    220,
+    211,
+    196,
+    235
+  ],
+  "legenda": "🧽 3 erros na limpeza que estragam sua airfryer!\n\n❌ Erro 1: Esfregar com palha de aço\n✅ Certo: Esponja macia e detergente\n\n❌ Erro 2: Lavar com ela ainda quente\n✅ Certo: Espere esfriar antes\n\n❌ Erro 3: Deixar a gordura acumular\n✅ Certo: Limpe depois de cada uso\n\n📲 Manda pra alguém que tem airfryer!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasairfryer #dicasdecozinha #cozinhainteligente #truquesdecozinha #airfryerbrasil"
+}

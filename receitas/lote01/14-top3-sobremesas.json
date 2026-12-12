@@ -1,0 +1,47 @@
+{
+  "modelo": "top3",
+  "gancho": "3 SOBREMESAS FÁCEIS NA AIRFRYER",
+  "emoji": "🍰",
+  "pergunta": "QUAL VOCÊ VAI TESTAR?",
+  "itens": [
+    {
+      "emoji": "🍞",
+      "nome": "Rabanada",
+      "detalhe": "Sem fritar, vire na metade",
+      "temperatura": 180,
+      "minutos": 8
+    },
+    {
+      "emoji": "🍎",
+      "nome": "Maçã assada",
+      "detalhe": "Canela e açúcar mascavo",
+      "temperatura": 180,
+      "minutos": 15
+    },
+    {
+      "emoji": "🍫",
+      "nome": "Bolo de caneca",
+      "detalhe": "Chocolate fofinho em minutos",
+      "temperatura": 160,
+      "minutos": 12
+    }
+  ],
+  "narracao": [
+    "Três sobremesas fáceis pra fazer na airfryer!",
+    "Número três: rabanada sem fritar. Cento e oitenta graus por oito minutos, virando na metade.",
+    "Número dois: maçã assada com canela. Cento e oitenta graus por quinze minutos.",
+    "E o número um: bolo de caneca de chocolate! Cento e sessenta graus por doze minutos.",
+    "Qual você vai testar primeiro? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/14-top3-sobremesas.mp3",
+  "duracoes": [
+    99,
+    238,
+    195,
+    225,
+    240
+  ],
+  "legenda": "🍰 3 sobremesas fáceis na airfryer!\n\n#3 🍞 Rabanada: 180°C por 8 min (Sem fritar, vire na metade)\n#2 🍎 Maçã assada: 180°C por 15 min (Canela e açúcar mascavo)\n👑 #1 🍫 Bolo de caneca: 160°C por 12 min (Chocolate fofinho em minutos)\n\n💬 Qual você vai testar? Conta aqui nos comentários!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasdecozinha #receitasrapidas #cozinhafacil #ideiasdereceitas #airfryerbrasil"
+}

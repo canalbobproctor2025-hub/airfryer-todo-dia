@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "ISCAS DE FRANGO MELHORES QUE NUGGETS!",
+  "titulo": "Iscas de Frango",
+  "emoji": "🐔",
+  "ingredientes": [
+    {
+      "emoji": "🐔",
+      "nome": "Peito de frango",
+      "qtd": "500 g"
+    },
+    {
+      "emoji": "🥚",
+      "nome": "Ovo",
+      "qtd": "1 unidade"
+    },
+    {
+      "emoji": "🍞",
+      "nome": "Farinha de rosca",
+      "qtd": "1 xícara"
+    },
+    {
+      "emoji": "🧄",
+      "nome": "Alho",
+      "qtd": "2 dentes"
+    },
+    {
+      "emoji": "🧂",
+      "nome": "Sal",
+      "qtd": "a gosto"
+    }
+  ],
+  "passos": [
+    "Corte o frango em tiras e tempere",
+    "Passe no ovo e na farinha de rosca",
+    "Arrume as tiras no cesto"
+  ],
+  "temperatura": 200,
+  "minutos": 15,
+  "dica": "Vire na metade do tempo!",
+  "narracao": [
+    "Iscas de frango melhores que nuggets!",
+    "Você vai precisar de meio quilo de peito de frango, um ovo, farinha de rosca, alho e sal.",
+    "Corte o frango em tiras e tempere com alho e sal.",
+    "Passe no ovo batido e depois na farinha de rosca.",
+    "Arrume as tiras no cesto, sem amontoar.",
+    "Duzentos graus por quinze minutos, virando na metade.",
+    "Crocante por fora e macia por dentro! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "lote": "lote01",
+  "audio": "audio/lote01/27-iscas-de-frango.mp3",
+  "duracoes": [
+    95,
+    225,
+    112,
+    120,
+    87,
+    132,
+    271
+  ],
+  "legenda": "🐔 Iscas de frango melhores que nuggets! Receita completa 👇\n\n🛒 Ingredientes:\n• Peito de frango: 500 g\n• Ovo: 1 unidade\n• Farinha de rosca: 1 xícara\n• Alho: 2 dentes\n• Sal: a gosto\n\n👩‍🍳 Modo de preparo:\n1. Corte o frango em tiras e tempere\n2. Passe no ovo e na farinha de rosca\n3. Arrume as tiras no cesto\n4. Airfryer a 200°C por 15 minutos\n\n💡 Vire na metade do tempo!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura"
+}
