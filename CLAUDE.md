@@ -37,7 +37,8 @@ Instagram **@airfryertododia_**: Reels de receitas de airfryer, feitos em Remoti
 - Legendas: `python scripts/legendas.py receitas/<lote>` (campo `legenda`; rodar depois de `montar`, antes de postar).
 - App Meta: "Airfryer Todo Dia Publicador" (id 1667018381777844). Postagem ativa desde 2026-12-10 (token de Página que não expira no .env).
 - **Postagem roda na NUVEM** (desde 2026-12-12): GitHub Actions `.github/workflows/postar.yml` no repo privado
-  canalbobproctor2025-hub/airfryer-todo-dia, 8h/11h30/14h/18h/21h (Brasília). Segredos IG_TOKEN e IG_USER_ID no GitHub.
+  canalbobproctor2025-hub/airfryer-todo-dia, 8h/11h30/14h/18h/21h (Brasília), 2 disparos por horário (:07 e :37, o GitHub
+  às vezes pula um) e o comando `agendado` só posta se o horário ainda não teve post. Segredos IG_TOKEN e IG_USER_ID.
   Vídeos finais (com capa) ficam no Release `<lote>`; a fila da nuvem é `postagem/nuvem.json`; o registro
   (`postados.json`, `log.txt`) é commitado pelo robô → rode `git pull` antes de `postar.py status`.
 - Lote novo: depois do `render`, rodar `python scripts/postar.py nuvem` (gera capas, sobe no Release, atualiza nuvem.json),
