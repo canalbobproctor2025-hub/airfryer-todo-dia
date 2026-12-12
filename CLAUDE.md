@@ -36,7 +36,14 @@ Instagram **@airfryertododia_**: Reels de receitas de airfryer, feitos em Remoti
 - O rupload recusa arquivos grandes ou enviados como fluxo ("ProcessingFailedError"): postar.py envia bytes e recomprime >25 MB para ≈4,5 Mbps em `postagem/envio/`; render.py já sai nesse bitrate.
 - Legendas: `python scripts/legendas.py receitas/<lote>` (campo `legenda`; rodar depois de `montar`, antes de postar).
 - App Meta: "Airfryer Todo Dia Publicador" (id 1667018381777844). Postagem ativa desde 2026-12-10 (token de Página que não expira no .env).
-- Agendador do Windows "Airfryer Todo Dia - Postagem" (criado por `scripts/agendar.ps1`): 8h, 11h30, 14h, 18h, 21h.
+- **Postagem roda na NUVEM** (desde 2026-12-12): GitHub Actions `.github/workflows/postar.yml` no repo privado
+  canalbobproctor2025-hub/airfryer-todo-dia, 8h/11h30/14h/18h/21h (Brasília). Segredos IG_TOKEN e IG_USER_ID no GitHub.
+  Vídeos finais (com capa) ficam no Release `<lote>`; a fila da nuvem é `postagem/nuvem.json`; o registro
+  (`postados.json`, `log.txt`) é commitado pelo robô → rode `git pull` antes de `postar.py status`.
+- Lote novo: depois do `render`, rodar `python scripts/postar.py nuvem` (gera capas, sobe no Release, atualiza nuvem.json),
+  depois `git add -A && git commit && git push`. Teste sem postar: `gh workflow run postar.yml -f acao=simular`.
+- Capas: composição `Capa` (src/Capa.tsx), entram como cartão final de 0,6 s + `thumb_offset`.
+- O agendador do Windows "Airfryer Todo Dia - Postagem" está DESABILITADO (não reativar, senão posta em dobro).
 - Tokens só no `.env` (o usuário cola). Nunca imprimir nem pedir o token no chat.
 
 ## Render
