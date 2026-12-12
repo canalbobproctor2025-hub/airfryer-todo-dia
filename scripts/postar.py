@@ -45,6 +45,14 @@ MANIFESTO = PASTA / "nuvem.json"  # {chave: {"thumb_ms": ...}} dos vídeos já e
 
 
 # ------------------------------------------------------------------ utilidades
+def limpar_segredo(k, v):
+    """Segredos colados no GitHub às vezes vêm com espaços, quebras de linha ou 'IG_TOKEN=' junto."""
+    import re
+    padrao = {"IG_TOKEN": r"EA[A-Za-z0-9]{40,}", "IG_USER_ID": r"\d{5,}"}.get(k)
+    m = re.search(padrao, v) if padrao else None
+    return m.group(0) if m else v.strip()
+
+
 def ler_env():
     env = {}
     arq = RAIZ / ".env"
@@ -56,7 +64,7 @@ def ler_env():
                 env[k.strip()] = v.strip()
     for k in ("IG_MODO", "IG_USER_ID", "IG_TOKEN"):  # na nuvem vêm dos segredos do GitHub
         if os.environ.get(k, "").strip() and not env.get(k):
-            env[k] = os.environ[k].strip()  # segredo colado com espaço/quebra de linha nas pontas
+            env[k] = limpar_segredo(k, os.environ[k])
     return env
 
 
@@ -318,6 +326,7 @@ def verificar():
     conta = api.get(api.ig, fields="username,name,followers_count,media_count")
     usado, total = api.cota()
     print(f"Conta OK: @{conta.get('username')} | seguidores {conta.get('followers_count')} | posts {conta.get('media_count')}")
+    print(f"Token com {len(api.token)} caracteres")
     print(f"Modo: {api.modo} | cota de publicação nas últimas 24h: {usado}/{total}")
 
 
