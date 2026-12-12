@@ -370,6 +370,23 @@ def simular():
     print(f"Postaria agora: {chave}  ({mp4.stat().st_size / 1e6:.1f} MB)\n--- legenda ---\n{v.get('legenda', '(SEM LEGENDA)')}")
 
 
+HORARIOS = ["08:00", "11:30", "14:00", "18:00", "21:00"]  # horário de Brasília (TZ do workflow)
+
+
+def agendado():
+    """Chamado pelo cron do GitHub (2 tentativas por horário, pois o GitHub às vezes pula um disparo).
+    Posta só se o último horário já passado ainda não teve post desde que começou."""
+    agora = datetime.now()
+    passados = [h for h in HORARIOS if agora.strftime("%H:%M") >= h]
+    if not passados:
+        return print("Antes do primeiro horário do dia: nada a fazer.")
+    inicio = agora.strftime("%Y-%m-%dT") + passados[-1] + ":00"
+    feitos = [v for v in ler_registro().values() if v.get("publicado_em", "") >= inicio]
+    if feitos:
+        return print(f"Horário das {passados[-1]} já teve post: nada a fazer.")
+    postar()
+
+
 def postar():
     reg = ler_registro()
     pend = pendentes(reg)
@@ -419,6 +436,6 @@ def postar():
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "status"
     try:
-        {"status": status, "configurar": configurar, "verificar": verificar, "simular": simular, "postar": postar, "capas": capas, "nuvem": nuvem}[cmd]()
+        {"status": status, "configurar": configurar, "verificar": verificar, "simular": simular, "postar": postar, "capas": capas, "nuvem": nuvem, "agendado": agendado}[cmd]()
     except RuntimeError as e:
         sys.exit(str(e))
