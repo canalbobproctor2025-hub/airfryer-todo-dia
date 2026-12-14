@@ -374,16 +374,18 @@ HORARIOS = ["08:00", "11:30", "14:00", "18:00", "21:00"]  # horário de Brasíli
 
 
 def agendado():
-    """Chamado pelo cron do GitHub (2 tentativas por horário, pois o GitHub às vezes pula um disparo).
-    Posta só se o último horário já passado ainda não teve post desde que começou."""
+    """Chamado pelos disparos agendados. O GitHub atrasa ou pula disparos, então o robô recupera:
+    posta se hoje saíram menos posts do que horários já passados, com no mínimo 50 min entre posts."""
     agora = datetime.now()
-    passados = [h for h in HORARIOS if agora.strftime("%H:%M") >= h]
-    if not passados:
-        return print("Antes do primeiro horário do dia: nada a fazer.")
-    inicio = agora.strftime("%Y-%m-%dT") + passados[-1] + ":00"
-    feitos = [v for v in ler_registro().values() if v.get("publicado_em", "") >= inicio]
-    if feitos:
-        return print(f"Horário das {passados[-1]} já teve post: nada a fazer.")
+    hoje = agora.strftime("%Y-%m-%d")
+    devidos = sum(1 for h in HORARIOS if agora.strftime("%H:%M") >= h)
+    datas = sorted(v["publicado_em"] for v in ler_registro().values() if v.get("publicado_em"))
+    feitos = sum(1 for d in datas if d.startswith(hoje))
+    if feitos >= devidos:
+        return print(f"Em dia: {feitos} post(s) hoje para {devidos} horário(s) já passados.")
+    if datas and (agora - datetime.fromisoformat(datas[-1])).total_seconds() < 50 * 60:
+        return print("Último post há menos de 50 min: espero o próximo disparo.")
+    print(f"Atrasado: {feitos} post(s) hoje para {devidos} horário(s). Postando.")
     postar()
 
 
