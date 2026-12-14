@@ -3,7 +3,8 @@
 O agendamento do GitHub atrasa horas ou pula disparos. Este script fica acordado dentro de uma
 execução do Actions e posta na hora exata (8h, 11h30, 14h, 18h, 21h de Brasília):
   1. ao começar, roda `postar.py agendado` (recupera algum horário perdido);
-  2. dorme até o próximo horário e roda `agendado` de novo, salvando o registro no repositório;
+  2. dorme até o próximo horário e roda `agendado` de novo, salvando o registro no repositório
+     (se estiver atrasado, confere de novo a cada 15 min até recuperar);
   3. perto do limite de 6 h do GitHub, aciona uma nova execução de si mesmo e termina.
 Um disparo agendado de hora em hora (relogio.yml) religa o relógio se ele parar por algum motivo.
 """
@@ -33,8 +34,11 @@ def sh(*cmd, ok=False):
 
 
 def rodada():
+    """Roda `agendado`; devolve True se ficou algum horário de hoje sem post."""
     sh("git", "pull", "-q", "--rebase")
-    sh(sys.executable, "scripts/postar.py", "agendado")
+    r = subprocess.run([sys.executable, "scripts/postar.py", "agendado"], cwd=RAIZ,
+                       capture_output=True, text=True, encoding="utf-8", errors="replace")
+    print(r.stdout + r.stderr, end="", flush=True)
     sh("git", "add", "postagem/postados.json", "postagem/log.txt")
     if sh("git", "diff", "--cached", "--quiet", ok=True):
         sh("git", "commit", "-qm", f"postagem: registro {datetime.now():%d/%m %H:%M}")
@@ -43,6 +47,7 @@ def rodada():
             if sh("git", "push", "-q") == 0:
                 break
             time.sleep(10)
+    return "Em dia" not in r.stdout
 
 
 def proximo_horario(agora):
@@ -56,9 +61,11 @@ def proximo_horario(agora):
 
 def main():
     log(f"Relógio ligado. Horários: {', '.join(HORARIOS)}")
-    rodada()
+    atrasado = rodada()
     while True:
         alvo = proximo_horario(datetime.now())
+        if atrasado:
+            alvo = min(alvo, datetime.now() + timedelta(minutes=15))
         espera = (alvo - datetime.now()).total_seconds()
         if time.time() + espera > INICIO + LIMITE_S:
             log(f"Próximo horário ({alvo:%d/%m %H:%M}) passa do limite desta execução: passando o bastão.")
@@ -66,7 +73,7 @@ def main():
             return
         log(f"Esperando até {alvo:%d/%m %H:%M} ({espera / 60:.0f} min).")
         time.sleep(max(0, espera))
-        rodada()
+        atrasado = rodada()
 
 
 if __name__ == "__main__":
