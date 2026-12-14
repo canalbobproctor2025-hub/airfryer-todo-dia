@@ -104,5 +104,10 @@
   "media_id": "18185003899448115",
   "link": "https://www.instagram.com/reel/Dg7t5T8iDVD/",
   "publicado_em": "2026-12-14T11:56:04"
+ },
+ "lote01/14-top3-sobremesas": {
+  "status": "falhou",
+  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
+  "tentativas": 1
  }
 }
