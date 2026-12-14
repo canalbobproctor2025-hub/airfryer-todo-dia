@@ -36,9 +36,11 @@ Instagram **@airfryertododia_**: Reels de receitas de airfryer, feitos em Remoti
 - O rupload recusa arquivos grandes ou enviados como fluxo ("ProcessingFailedError"): postar.py envia bytes e recomprime >25 MB para ≈4,5 Mbps em `postagem/envio/`; render.py já sai nesse bitrate.
 - Legendas: `python scripts/legendas.py receitas/<lote>` (campo `legenda`; rodar depois de `montar`, antes de postar).
 - App Meta: "Airfryer Todo Dia Publicador" (id 1667018381777844). Postagem ativa desde 2026-12-10 (token de Página que não expira no .env).
-- **Postagem roda na NUVEM** (desde 2026-12-12): GitHub Actions `.github/workflows/postar.yml` no repo privado
-  canalbobproctor2025-hub/airfryer-todo-dia, 8h/11h30/14h/18h/21h (Brasília), 2 disparos por horário (:07 e :37, o GitHub
-  às vezes pula um) e o comando `agendado` só posta se o horário ainda não teve post. Segredos IG_TOKEN e IG_USER_ID.
+- **Postagem roda na NUVEM** (desde 2026-12-12): repo **público** (desde 2026-12-14, minutos grátis)
+  canalbobproctor2025-hub/airfryer-todo-dia. O **relógio** `.github/workflows/relogio.yml` + `scripts/relogio.py` fica
+  acordado e posta na hora exata 8h/11h30/14h/18h/21h (Brasília), se religa a cada ~5h30 e um cron de hora em hora o
+  religa se parar (o cron do GitHub sozinho atrasava horas/pulava). `agendado` recupera horários perdidos no dia
+  (≥50 min entre posts). `postar.yml` agora é só manual. Segredos IG_TOKEN e IG_USER_ID (nunca commitar segredo: repo público).
   Vídeos finais (com capa) ficam no Release `<lote>`; a fila da nuvem é `postagem/nuvem.json`; o registro
   (`postados.json`, `log.txt`) é commitado pelo robô → rode `git pull` antes de `postar.py status`.
 - Lote novo: depois do `render`, rodar `python scripts/postar.py nuvem` (gera capas, sobe no Release, atualiza nuvem.json),
