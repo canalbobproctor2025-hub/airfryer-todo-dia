@@ -129,5 +129,10 @@
   "media_id": "17919647691472645",
   "link": "https://www.instagram.com/reel/Dg8sOK2Bxp7/",
   "publicado_em": "2026-12-14T21:00:37"
+ },
+ "lote01/17-erros-frango-seco": {
+  "status": "falhou",
+  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
+  "tentativas": 1
  }
 }
