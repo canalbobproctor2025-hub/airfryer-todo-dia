@@ -178,5 +178,10 @@
   "media_id": "18009591660355189",
   "link": "https://www.instagram.com/reel/DhAcjHMp6wN/",
   "publicado_em": "2026-12-16T08:00:40"
+ },
+ "lote01/23-erros-o-que-nao-fazer": {
+  "status": "falhou",
+  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
+  "tentativas": 1
  }
 }
