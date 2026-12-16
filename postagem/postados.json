@@ -180,8 +180,12 @@
   "publicado_em": "2026-12-16T08:00:40"
  },
  "lote01/23-erros-o-que-nao-fazer": {
-  "status": "falhou",
-  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
-  "tentativas": 1
+  "status": "publicado",
+  "tentativas": 1,
+  "container": "18133402435658244",
+  "container_em": 1797432367.211245,
+  "media_id": "17918921823561319",
+  "link": "https://www.instagram.com/reel/DhA2XetgghQ/",
+  "publicado_em": "2026-12-16T11:46:25"
  }
 }
