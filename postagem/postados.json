@@ -230,8 +230,12 @@
   "publicado_em": "2026-12-17T11:30:44"
  },
  "lote01/29-erros-pao-de-queijo": {
-  "status": "falhou",
-  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
-  "tentativas": 1
+  "status": "publicado",
+  "tentativas": 1,
+  "container": "18133627273658244",
+  "container_em": 1797527769.3111544,
+  "media_id": "18116634544973638",
+  "link": "https://www.instagram.com/reel/DhDsVHczxzF/",
+  "publicado_em": "2026-12-17T14:16:19"
  }
 }
