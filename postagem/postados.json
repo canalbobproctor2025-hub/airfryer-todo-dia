@@ -211,5 +211,10 @@
   "media_id": "18034315922869355",
   "link": "https://www.instagram.com/reel/DhB10M2AVCh/",
   "publicado_em": "2026-12-16T21:00:41"
+ },
+ "lote01/27-iscas-de-frango": {
+  "status": "falhou",
+  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
+  "tentativas": 1
  }
 }
