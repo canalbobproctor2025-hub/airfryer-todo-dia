@@ -1,0 +1,47 @@
+{
+  "modelo": "top3",
+  "gancho": "3 BATATAS MELHORES QUE A FRITA",
+  "emoji": "🥔",
+  "pergunta": "QUAL GANHOU DA FRITA?",
+  "itens": [
+    {
+      "emoji": "🍘",
+      "nome": "Chips de batata",
+      "detalhe": "Fatias bem fininhas e secas",
+      "temperatura": 160,
+      "minutos": 18
+    },
+    {
+      "emoji": "🥔",
+      "nome": "Batata em gomos",
+      "detalhe": "Com casca e páprica",
+      "temperatura": 200,
+      "minutos": 22
+    },
+    {
+      "emoji": "🧀",
+      "nome": "Batata esmagada",
+      "detalhe": "Cozida, amassada e com queijo",
+      "temperatura": 200,
+      "minutos": 15
+    }
+  ],
+  "narracao": [
+    "Três batatas melhores que a batata frita!",
+    "Número três: chips, em fatias bem fininhas. Cento e sessenta graus por dezoito minutos.",
+    "Número dois: batata em gomos, com casca e páprica. Duzentos graus por vinte e dois minutos.",
+    "E o número um: batata esmagada! Cozinha, amassa, cobre com queijo, e duzentos graus por quinze minutos.",
+    "Qual delas ganha da batata frita? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "lote": "lote02",
+  "legenda": "🥔 3 batatas melhores que a frita!\n\n#3 🍘 Chips de batata: 160°C por 18 min (Fatias bem fininhas e secas)\n#2 🥔 Batata em gomos: 200°C por 22 min (Com casca e páprica)\n👑 #1 🧀 Batata esmagada: 200°C por 15 min (Cozida, amassada e com queijo)\n\n💬 Qual ganhou da frita? Conta aqui nos comentários!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasdecozinha #receitasrapidas #cozinhafacil #ideiasdereceitas #airfryerbrasil",
+  "audio": "audio/lote02/25-top3-batatas.mp3",
+  "duracoes": [
+    91,
+    246,
+    239,
+    288,
+    245
+  ]
+}

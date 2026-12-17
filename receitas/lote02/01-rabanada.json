@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "RABANADA SEM FRITURA NENHUMA!",
+  "titulo": "Rabanada",
+  "emoji": "🍞",
+  "ingredientes": [
+    {
+      "emoji": "🍞",
+      "nome": "Pão amanhecido",
+      "qtd": "6 fatias"
+    },
+    {
+      "emoji": "🥛",
+      "nome": "Leite",
+      "qtd": "1 xícara"
+    },
+    {
+      "emoji": "🥚",
+      "nome": "Ovos",
+      "qtd": "2 unidades"
+    },
+    {
+      "emoji": "🍚",
+      "nome": "Açúcar",
+      "qtd": "meia xícara"
+    },
+    {
+      "emoji": "🟤",
+      "nome": "Canela",
+      "qtd": "1 colher"
+    }
+  ],
+  "passos": [
+    "Passe as fatias de pão no leite",
+    "Depois passe no ovo batido",
+    "Arrume no cesto untado, sem encostar"
+  ],
+  "temperatura": 180,
+  "minutos": 10,
+  "dica": "Vire na metade do tempo!",
+  "narracao": [
+    "Rabanada sem uma gota de fritura? Esse Natal vai ser diferente!",
+    "Separe seis fatias de pão amanhecido, uma xícara de leite, dois ovos, açúcar e canela.",
+    "Passe as fatias de pão rapidinho no leite.",
+    "Depois, passe no ovo batido.",
+    "Arrume no cesto untado, sem encostar uma na outra.",
+    "Cento e oitenta graus por dez minutos, virando na metade do tempo.",
+    "Agora é só passar no açúcar com canela! Salva pra fazer no Natal e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "lote": "lote02",
+  "legenda": "🍞 Rabanada sem fritura nenhuma! Receita completa 👇\n\n🛒 Ingredientes:\n• Pão amanhecido: 6 fatias\n• Leite: 1 xícara\n• Ovos: 2 unidades\n• Açúcar: meia xícara\n• Canela: 1 colher\n\n👩‍🍳 Modo de preparo:\n1. Passe as fatias de pão no leite\n2. Depois passe no ovo batido\n3. Arrume no cesto untado, sem encostar\n4. Airfryer a 180°C por 10 minutos\n\n💡 Vire na metade do tempo!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura",
+  "audio": "audio/lote02/01-rabanada.mp3",
+  "duracoes": [
+    136,
+    223,
+    86,
+    74,
+    112,
+    162,
+    300
+  ]
+}

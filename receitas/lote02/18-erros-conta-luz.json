@@ -1,0 +1,40 @@
+{
+  "modelo": "dica",
+  "gancho": "3 ERROS QUE GASTAM MAIS ENERGIA",
+  "emoji": "💡",
+  "erros": [
+    {
+      "emoji": "🔥",
+      "errado": "Aquecer por 10 minutos",
+      "certo": "Três minutos já bastam"
+    },
+    {
+      "emoji": "🚪",
+      "errado": "Abrir a gaveta toda hora",
+      "certo": "Abra só na metade"
+    },
+    {
+      "emoji": "🍟",
+      "errado": "Ligar pra fazer pouquinho",
+      "certo": "Asse mais coisas em seguida"
+    }
+  ],
+  "narracao": [
+    "Três erros que fazem sua airfryer gastar mais energia!",
+    "Erro número um: aquecer por dez minutos antes. O certo é só três minutos.",
+    "Erro número dois: abrir a gaveta toda hora. O certo é abrir só na metade do tempo.",
+    "Erro número três: ligar pra fazer um pouquinho de cada vez. O certo é aproveitar e assar mais coisas em seguida.",
+    "Manda pra quem paga a conta de luz! E segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "lote": "lote02",
+  "legenda": "💡 3 erros que gastam mais energia!\n\n❌ Erro 1: Aquecer por 10 minutos\n✅ Certo: Três minutos já bastam\n\n❌ Erro 2: Abrir a gaveta toda hora\n✅ Certo: Abra só na metade\n\n❌ Erro 3: Ligar pra fazer pouquinho\n✅ Certo: Asse mais coisas em seguida\n\n📲 Manda pra alguém que tem airfryer!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasairfryer #dicasdecozinha #cozinhainteligente #truquesdecozinha #airfryerbrasil",
+  "audio": "audio/lote02/18-erros-conta-luz.mp3",
+  "duracoes": [
+    129,
+    211,
+    207,
+    265,
+    206
+  ]
+}

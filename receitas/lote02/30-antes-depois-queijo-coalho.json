@@ -1,0 +1,28 @@
+{
+  "modelo": "antesdepois",
+  "gancho": "QUEIJO COALHO SEM CHURRASQUEIRA!",
+  "emoji": "🧀",
+  "antes": "Espetinho direto da geladeira",
+  "depois": "Dourado, sem derreter!",
+  "temperatura": 200,
+  "minutos": 8,
+  "dica": "Finalize com mel e orégano!",
+  "narracao": [
+    "Queijo coalho sem churrasqueira? Olha isso!",
+    "Antes: o espetinho de queijo coalho, direto da geladeira.",
+    "Duzentos graus por oito minutos, virando na metade do tempo.",
+    "Depois: dourado por fora e macio por dentro, sem derreter!",
+    "Salva pro fim de semana e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "lote": "lote02",
+  "legenda": "🧀 Queijo coalho sem churrasqueira!\n\n⬅️ Antes: Espetinho direto da geladeira\n🔥 Airfryer a 200°C por 8 minutos\n➡️ Depois: Dourado, sem derreter!\n\n💡 Finalize com mel e orégano!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #antesedepois #crocante #semoleo #receitasaudavel #airfryerbrasil",
+  "audio": "audio/lote02/30-antes-depois-queijo-coalho.mp3",
+  "duracoes": [
+    101,
+    150,
+    151,
+    163,
+    175
+  ]
+}

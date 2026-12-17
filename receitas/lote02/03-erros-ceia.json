@@ -1,0 +1,40 @@
+{
+  "modelo": "dica",
+  "gancho": "3 ERROS QUE ESTRAGAM SUA CEIA",
+  "emoji": "🎄",
+  "erros": [
+    {
+      "emoji": "⏰",
+      "errado": "Deixar tudo pra última hora",
+      "certo": "Adiante e só aqueça na hora"
+    },
+    {
+      "emoji": "🧺",
+      "errado": "Lotar o cesto pra ir rápido",
+      "certo": "Asse em duas levas"
+    },
+    {
+      "emoji": "🍗",
+      "errado": "Servir a ave sem conferir",
+      "certo": "Corte e veja: nada rosado"
+    }
+  ],
+  "narracao": [
+    "Três erros que estragam a sua ceia na airfryer!",
+    "Erro número um: deixar tudo pra última hora. O certo é adiantar e só aquecer na hora de servir.",
+    "Erro número dois: lotar o cesto pra ir mais rápido. O certo é assar em duas levas.",
+    "Erro número três: servir a ave sem conferir. O certo é cortar e ver se não tem nada rosado por dentro.",
+    "Salva antes do Natal e manda pra quem vai cozinhar! E segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "lote": "lote02",
+  "legenda": "🎄 3 erros que estragam sua ceia!\n\n❌ Erro 1: Deixar tudo pra última hora\n✅ Certo: Adiante e só aqueça na hora\n\n❌ Erro 2: Lotar o cesto pra ir rápido\n✅ Certo: Asse em duas levas\n\n❌ Erro 3: Servir a ave sem conferir\n✅ Certo: Corte e veja: nada rosado\n\n📲 Manda pra alguém que tem airfryer!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasairfryer #dicasdecozinha #cozinhainteligente #truquesdecozinha #airfryerbrasil",
+  "audio": "audio/lote02/03-erros-ceia.mp3",
+  "duracoes": [
+    118,
+    247,
+    208,
+    287,
+    234
+  ]
+}

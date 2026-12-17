@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "LOMBO DE NATAL QUE NÃO RESSECA!",
+  "titulo": "Lombo de Natal",
+  "emoji": "🍖",
+  "ingredientes": [
+    {
+      "emoji": "🍖",
+      "nome": "Lombo suíno",
+      "qtd": "1 kg"
+    },
+    {
+      "emoji": "🍯",
+      "nome": "Mel",
+      "qtd": "2 colheres"
+    },
+    {
+      "emoji": "🟡",
+      "nome": "Mostarda",
+      "qtd": "2 colheres"
+    },
+    {
+      "emoji": "🧄",
+      "nome": "Alho",
+      "qtd": "3 dentes"
+    },
+    {
+      "emoji": "🧂",
+      "nome": "Sal",
+      "qtd": "a gosto"
+    }
+  ],
+  "passos": [
+    "Misture o mel, a mostarda, o alho e o sal",
+    "Passe na carne e deixe 2 horas na geladeira",
+    "Coloque no cesto com a gordura pra cima"
+  ],
+  "temperatura": 180,
+  "minutos": 50,
+  "dica": "Descanse 10 min antes de fatiar!",
+  "narracao": [
+    "Lombo de Natal que não resseca? É na airfryer!",
+    "Você precisa de um quilo de lombo suíno, duas colheres de mel, duas de mostarda, alho e sal.",
+    "Misture o mel, a mostarda, o alho e o sal.",
+    "Passe em toda a carne e deixe duas horas na geladeira.",
+    "Coloque no cesto com a gordura pra cima.",
+    "Cento e oitenta graus por cinquenta minutos. Confira se o centro está cozido e espere dez minutos pra fatiar.",
+    "Dourado por fora e suculento por dentro! Salva pra sua ceia e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "lote": "lote02",
+  "legenda": "🍖 Lombo de natal que não resseca! Receita completa 👇\n\n🛒 Ingredientes:\n• Lombo suíno: 1 kg\n• Mel: 2 colheres\n• Mostarda: 2 colheres\n• Alho: 3 dentes\n• Sal: a gosto\n\n👩‍🍳 Modo de preparo:\n1. Misture o mel, a mostarda, o alho e o sal\n2. Passe na carne e deixe 2 horas na geladeira\n3. Coloque no cesto com a gordura pra cima\n4. Airfryer a 180°C por 50 minutos\n\n💡 Descanse 10 min antes de fatiar!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura",
+  "audio": "audio/lote02/05-lombo-natal.mp3",
+  "duracoes": [
+    123,
+    226,
+    104,
+    112,
+    85,
+    263,
+    269
+  ]
+}

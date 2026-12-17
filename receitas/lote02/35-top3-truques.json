@@ -1,0 +1,47 @@
+{
+  "modelo": "top3",
+  "gancho": "3 TRUQUES DE AIRFRYER QUE POUCA GENTE USA",
+  "emoji": "🤫",
+  "pergunta": "VOCÊ JÁ CONHECIA?",
+  "itens": [
+    {
+      "emoji": "🍞",
+      "nome": "Farinha de rosca",
+      "detalhe": "Seque o pão e triture",
+      "temperatura": 150,
+      "minutos": 10
+    },
+    {
+      "emoji": "🍟",
+      "nome": "Batata murcha",
+      "detalhe": "Volta a ficar crocante",
+      "temperatura": 200,
+      "minutos": 4
+    },
+    {
+      "emoji": "🥖",
+      "nome": "Pão de ontem",
+      "detalhe": "Borrife água antes",
+      "temperatura": 180,
+      "minutos": 3
+    }
+  ],
+  "narracao": [
+    "Três truques de airfryer que pouca gente usa!",
+    "Número três: seque pão velho e faça farinha de rosca. Cento e cinquenta graus por dez minutos, e tritura.",
+    "Número dois: recupere a batata murcha do delivery. Duzentos graus por quatro minutos.",
+    "E o número um: pão de ontem com cara de novo! Borrife água, e cento e oitenta graus por três minutos.",
+    "Você já conhecia algum? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "lote": "lote02",
+  "legenda": "🤫 3 truques de airfryer que pouca gente usa!\n\n#3 🍞 Farinha de rosca: 150°C por 10 min (Seque o pão e triture)\n#2 🍟 Batata murcha: 200°C por 4 min (Volta a ficar crocante)\n👑 #1 🥖 Pão de ontem: 180°C por 3 min (Borrife água antes)\n\n💬 Você já conhecia? Conta aqui nos comentários!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasdecozinha #receitasrapidas #cozinhafacil #ideiasdereceitas #airfryerbrasil",
+  "audio": "audio/lote02/35-top3-truques.mp3",
+  "duracoes": [
+    99,
+    266,
+    231,
+    259,
+    247
+  ]
+}

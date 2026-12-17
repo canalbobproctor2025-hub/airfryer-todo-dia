@@ -1,0 +1,545 @@
+{
+ "modelo": "top3",
+ "videos": [
+  {
+   "nome": "top3-ceia",
+   "gancho": "3 ACOMPANHAMENTOS PRA CEIA DE NATAL",
+   "emoji": "🎄",
+   "pergunta": "QUAL VAI PRA SUA CEIA?",
+   "itens": [
+    {
+     "emoji": "🍍",
+     "nome": "Abacaxi com canela",
+     "detalhe": "Combina com as carnes",
+     "temperatura": 200,
+     "minutos": 10
+    },
+    {
+     "emoji": "🫛",
+     "nome": "Vagem com alho",
+     "detalhe": "Verdinha e crocante",
+     "temperatura": 190,
+     "minutos": 10
+    },
+    {
+     "emoji": "🥔",
+     "nome": "Batata ao alecrim",
+     "detalhe": "Cortada ao meio, com azeite",
+     "temperatura": 200,
+     "minutos": 25
+    }
+   ],
+   "narracao": [
+    "Três acompanhamentos pra ceia de Natal, todos na airfryer!",
+    "Número três: abacaxi com canela. Duzentos graus por dez minutos, e combina com qualquer carne.",
+    "Número dois: vagem com alho. Cento e noventa graus por dez minutos, verdinha e crocante.",
+    "E o número um: batata ao alecrim! Cortada ao meio, duzentos graus por vinte e cinco minutos.",
+    "Qual deles vai pra sua ceia? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "top3-doces-natal",
+   "gancho": "3 DOCES DE NATAL NA AIRFRYER",
+   "emoji": "🎅",
+   "pergunta": "QUAL É O SEU PREFERIDO?",
+   "itens": [
+    {
+     "emoji": "🍞",
+     "nome": "Panetone tostado",
+     "detalhe": "Fatia quente e crocante",
+     "temperatura": 160,
+     "minutos": 4
+    },
+    {
+     "emoji": "🍌",
+     "nome": "Banana com canela",
+     "detalhe": "Cortada ao meio, com mel",
+     "temperatura": 180,
+     "minutos": 8
+    },
+    {
+     "emoji": "🍪",
+     "nome": "Biscoito de canela",
+     "detalhe": "Perfuma a casa inteira",
+     "temperatura": 160,
+     "minutos": 10
+    }
+   ],
+   "narracao": [
+    "Três doces de Natal pra fazer na airfryer!",
+    "Número três: panetone tostado. Cento e sessenta graus por quatro minutos, e ele vira outra coisa!",
+    "Número dois: banana com mel e canela. Cento e oitenta graus por oito minutos.",
+    "E o número um: biscoito de canela! Cento e sessenta graus por dez minutos, e perfuma a casa inteira.",
+    "Qual é o seu preferido? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "top3-voce-nao-sabia",
+   "gancho": "3 COISAS QUE VOCÊ NÃO SABIA QUE A AIRFRYER FAZ",
+   "emoji": "🤯",
+   "pergunta": "QUAL TE SURPREENDEU?",
+   "itens": [
+    {
+     "emoji": "🧄",
+     "nome": "Alho assado",
+     "detalhe": "No alumínio, vira um creme",
+     "temperatura": 180,
+     "minutos": 25
+    },
+    {
+     "emoji": "🥚",
+     "nome": "Ovo cozido",
+     "detalhe": "Sem água e sem panela",
+     "temperatura": 140,
+     "minutos": 15
+    },
+    {
+     "emoji": "🍰",
+     "nome": "Bolo fofinho",
+     "detalhe": "Numa forma pequena",
+     "temperatura": 160,
+     "minutos": 30
+    }
+   ],
+   "narracao": [
+    "Três coisas que você não sabia que a airfryer faz!",
+    "Número três: alho assado no papel alumínio. Cento e oitenta graus por vinte e cinco minutos, e vira um creme.",
+    "Número dois: ovo cozido sem água! Cento e quarenta graus por quinze minutos, e depois água gelada.",
+    "E o número um: bolo fofinho! Numa forma pequena, cento e sessenta graus por trinta minutos.",
+    "Qual delas te surpreendeu? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "top3-pao-velho",
+   "gancho": "NÃO JOGUE FORA O PÃO VELHO!",
+   "emoji": "🍞",
+   "pergunta": "QUAL VOCÊ VAI TESTAR?",
+   "itens": [
+    {
+     "emoji": "🥗",
+     "nome": "Croutons",
+     "detalhe": "Cubinhos com azeite e ervas",
+     "temperatura": 180,
+     "minutos": 6
+    },
+    {
+     "emoji": "🧄",
+     "nome": "Torradinha de alho",
+     "detalhe": "Fatias finas com manteiga",
+     "temperatura": 170,
+     "minutos": 6
+    },
+    {
+     "emoji": "🍕",
+     "nome": "Pão pizza",
+     "detalhe": "Molho, queijo e orégano",
+     "temperatura": 180,
+     "minutos": 6
+    }
+   ],
+   "narracao": [
+    "Não jogue fora o pão velho! Olha o que dá pra fazer.",
+    "Número três: croutons com azeite e ervas. Cento e oitenta graus por seis minutos.",
+    "Número dois: torradinha de alho, em fatias finas. Cento e setenta graus por seis minutos.",
+    "E o número um: pão pizza! Molho, queijo e orégano, cento e oitenta graus por seis minutos.",
+    "Qual você vai testar primeiro? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "top3-jantar-sem-tempo",
+   "gancho": "SÓ TEM 15 MINUTOS PRO JANTAR?",
+   "emoji": "⏰",
+   "pergunta": "QUAL VAI SER HOJE?",
+   "itens": [
+    {
+     "emoji": "🐟",
+     "nome": "Tilápia com limão",
+     "detalhe": "Filés finos, bem secos",
+     "temperatura": 200,
+     "minutos": 12
+    },
+    {
+     "emoji": "🍗",
+     "nome": "Frango em cubos",
+     "detalhe": "Com páprica e alho",
+     "temperatura": 200,
+     "minutos": 15
+    },
+    {
+     "emoji": "🥟",
+     "nome": "Pastel assado",
+     "detalhe": "Massa pronta e recheio a gosto",
+     "temperatura": 190,
+     "minutos": 10
+    }
+   ],
+   "narracao": [
+    "Só tem quinze minutos pro jantar? Essas três resolvem!",
+    "Número três: tilápia com limão. Duzentos graus por doze minutos.",
+    "Número dois: frango em cubos com páprica e alho. Duzentos graus por quinze minutos.",
+    "E o número um: pastel assado com massa pronta! Cento e noventa graus por dez minutos.",
+    "Qual vai ser o jantar de hoje? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "top3-proteina",
+   "gancho": "3 JANTARES CHEIOS DE PROTEÍNA",
+   "emoji": "💪",
+   "pergunta": "QUAL ENTRA NA SUA DIETA?",
+   "itens": [
+    {
+     "emoji": "🐟",
+     "nome": "Bolinho de atum",
+     "detalhe": "Atum, ovo e aveia",
+     "temperatura": 200,
+     "minutos": 12
+    },
+    {
+     "emoji": "🍗",
+     "nome": "Tirinhas de frango",
+     "detalhe": "Com limão e páprica",
+     "temperatura": 200,
+     "minutos": 14
+    },
+    {
+     "emoji": "🍔",
+     "nome": "Hambúrguer magro",
+     "detalhe": "De patinho, bem passado",
+     "temperatura": 200,
+     "minutos": 14
+    }
+   ],
+   "narracao": [
+    "Três jantares cheios de proteína e sem fritura!",
+    "Número três: bolinho de atum, com ovo e aveia. Duzentos graus por doze minutos.",
+    "Número dois: tirinhas de frango com limão. Duzentos graus por catorze minutos.",
+    "E o número um: hambúrguer de patinho! Duzentos graus por catorze minutos, virando na metade.",
+    "Qual entra na sua dieta? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "top3-tres-ingredientes",
+   "gancho": "3 RECEITAS COM SÓ 3 INGREDIENTES",
+   "emoji": "🤩",
+   "pergunta": "QUAL VOCÊ FAZ HOJE?",
+   "itens": [
+    {
+     "emoji": "🍌",
+     "nome": "Biscoito de banana",
+     "detalhe": "Banana, aveia e canela",
+     "temperatura": 170,
+     "minutos": 12
+    },
+    {
+     "emoji": "🍗",
+     "nome": "Croquete de frango",
+     "detalhe": "Frango, requeijão e farinha",
+     "temperatura": 200,
+     "minutos": 12
+    },
+    {
+     "emoji": "🥯",
+     "nome": "Pãozinho de iogurte",
+     "detalhe": "Farinha c/ fermento, iogurte, sal",
+     "temperatura": 180,
+     "minutos": 12
+    }
+   ],
+   "narracao": [
+    "Três receitas com só três ingredientes cada!",
+    "Número três: biscoito de banana, aveia e canela. Cento e setenta graus por doze minutos.",
+    "Número dois: croquete de frango, requeijão e farinha de rosca. Duzentos graus por doze minutos.",
+    "E o número um: pãozinho de iogurte! Farinha com fermento, iogurte e sal, cento e oitenta graus por doze minutos.",
+    "Qual você faz hoje? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "top3-batatas",
+   "gancho": "3 BATATAS MELHORES QUE A FRITA",
+   "emoji": "🥔",
+   "pergunta": "QUAL GANHOU DA FRITA?",
+   "itens": [
+    {
+     "emoji": "🍘",
+     "nome": "Chips de batata",
+     "detalhe": "Fatias bem fininhas e secas",
+     "temperatura": 160,
+     "minutos": 18
+    },
+    {
+     "emoji": "🥔",
+     "nome": "Batata em gomos",
+     "detalhe": "Com casca e páprica",
+     "temperatura": 200,
+     "minutos": 22
+    },
+    {
+     "emoji": "🧀",
+     "nome": "Batata esmagada",
+     "detalhe": "Cozida, amassada e com queijo",
+     "temperatura": 200,
+     "minutos": 15
+    }
+   ],
+   "narracao": [
+    "Três batatas melhores que a batata frita!",
+    "Número três: chips, em fatias bem fininhas. Cento e sessenta graus por dezoito minutos.",
+    "Número dois: batata em gomos, com casca e páprica. Duzentos graus por vinte e dois minutos.",
+    "E o número um: batata esmagada! Cozinha, amassa, cobre com queijo, e duzentos graus por quinze minutos.",
+    "Qual delas ganha da batata frita? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "top3-cafe-da-manha",
+   "gancho": "3 CAFÉS DA MANHÃ SEM SUJAR PANELA",
+   "emoji": "☕",
+   "pergunta": "QUAL É PRA AMANHÃ?",
+   "itens": [
+    {
+     "emoji": "🥣",
+     "nome": "Granola caseira",
+     "detalhe": "Aveia, mel e castanhas",
+     "temperatura": 150,
+     "minutos": 12
+    },
+    {
+     "emoji": "🍞",
+     "nome": "Pão na chapa",
+     "detalhe": "Com manteiga, sem chapa!",
+     "temperatura": 180,
+     "minutos": 4
+    },
+    {
+     "emoji": "🧀",
+     "nome": "Pão gratinado",
+     "detalhe": "Queijo dourado por cima",
+     "temperatura": 180,
+     "minutos": 6
+    }
+   ],
+   "narracao": [
+    "Três cafés da manhã sem sujar nenhuma panela!",
+    "Número três: granola caseira. Cento e cinquenta graus por doze minutos, mexendo na metade.",
+    "Número dois: pão na chapa, sem chapa! Com manteiga, cento e oitenta graus por quatro minutos.",
+    "E o número um: pão gratinado com queijo! Cento e oitenta graus por seis minutos.",
+    "Qual você vai fazer amanhã? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "top3-frango",
+   "gancho": "ENJOOU DE FRANGO? VEJA ISSO!",
+   "emoji": "🍗",
+   "pergunta": "QUAL VOCÊ COMERIA AGORA?",
+   "itens": [
+    {
+     "emoji": "🍋",
+     "nome": "Com mel e limão",
+     "detalhe": "Sobrecoxa sem osso",
+     "temperatura": 200,
+     "minutos": 20
+    },
+    {
+     "emoji": "🌽",
+     "nome": "Com flocos de milho",
+     "detalhe": "Tirinhas supercrocantes",
+     "temperatura": 200,
+     "minutos": 14
+    },
+    {
+     "emoji": "🔥",
+     "nome": "Asinha barbecue",
+     "detalhe": "Molho só nos 5 min finais",
+     "temperatura": 200,
+     "minutos": 25
+    }
+   ],
+   "narracao": [
+    "Enjoou de frango? Então veja essas três ideias!",
+    "Número três: sobrecoxa sem osso com mel e limão. Duzentos graus por vinte minutos.",
+    "Número dois: tirinhas com flocos de milho. Duzentos graus por catorze minutos, muito crocantes!",
+    "E o número um: asinha com barbecue! Duzentos graus por vinte e cinco minutos, com o molho só no final.",
+    "Qual você comeria agora? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "top3-truques",
+   "gancho": "3 TRUQUES DE AIRFRYER QUE POUCA GENTE USA",
+   "emoji": "🤫",
+   "pergunta": "VOCÊ JÁ CONHECIA?",
+   "itens": [
+    {
+     "emoji": "🍞",
+     "nome": "Farinha de rosca",
+     "detalhe": "Seque o pão e triture",
+     "temperatura": 150,
+     "minutos": 10
+    },
+    {
+     "emoji": "🍟",
+     "nome": "Batata murcha",
+     "detalhe": "Volta a ficar crocante",
+     "temperatura": 200,
+     "minutos": 4
+    },
+    {
+     "emoji": "🥖",
+     "nome": "Pão de ontem",
+     "detalhe": "Borrife água antes",
+     "temperatura": 180,
+     "minutos": 3
+    }
+   ],
+   "narracao": [
+    "Três truques de airfryer que pouca gente usa!",
+    "Número três: seque pão velho e faça farinha de rosca. Cento e cinquenta graus por dez minutos, e tritura.",
+    "Número dois: recupere a batata murcha do delivery. Duzentos graus por quatro minutos.",
+    "E o número um: pão de ontem com cara de novo! Borrife água, e cento e oitenta graus por três minutos.",
+    "Você já conhecia algum? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "top3-baratas",
+   "gancho": "GOSTOSO, RÁPIDO E BARATO!",
+   "emoji": "💰",
+   "pergunta": "QUAL VOCÊ FARIA EM CASA?",
+   "itens": [
+    {
+     "emoji": "🥔",
+     "nome": "Casca de batata",
+     "detalhe": "Bem lavada, vira petisco",
+     "temperatura": 180,
+     "minutos": 10
+    },
+    {
+     "emoji": "🍅",
+     "nome": "Ovo no tomate",
+     "detalhe": "Asse até a clara firmar",
+     "temperatura": 170,
+     "minutos": 14
+    },
+    {
+     "emoji": "🐟",
+     "nome": "Sardinha empanada",
+     "detalhe": "Com farinha de milho",
+     "temperatura": 200,
+     "minutos": 14
+    }
+   ],
+   "narracao": [
+    "Três receitas gostosas, rápidas e baratas!",
+    "Número três: casca de batata bem lavada, que vira petisco. Cento e oitenta graus por dez minutos.",
+    "Número dois: ovo dentro do tomate. Cento e setenta graus por catorze minutos, até a clara firmar.",
+    "E o número um: sardinha empanada na farinha de milho! Duzentos graus por catorze minutos.",
+    "Qual você faria aí na sua casa? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "top3-queijo",
+   "gancho": "SE VOCÊ AMA QUEIJO, VEJA ISSO!",
+   "emoji": "🧀",
+   "pergunta": "QUAL VOCÊ DEVORAVA?",
+   "itens": [
+    {
+     "emoji": "🍅",
+     "nome": "Tomate com queijo",
+     "detalhe": "Recheado e gratinado",
+     "temperatura": 180,
+     "minutos": 8
+    },
+    {
+     "emoji": "🍘",
+     "nome": "Chips de parmesão",
+     "detalhe": "Montinhos no papel manteiga",
+     "temperatura": 180,
+     "minutos": 5
+    },
+    {
+     "emoji": "🧀",
+     "nome": "Provolone empanado",
+     "detalhe": "Congele 30 min antes",
+     "temperatura": 200,
+     "minutos": 6
+    }
+   ],
+   "narracao": [
+    "Se você ama queijo, não veja esse vídeo com fome!",
+    "Número três: tomate recheado com queijo. Cento e oitenta graus por oito minutos.",
+    "Número dois: chips de parmesão, no papel manteiga. Cento e oitenta graus por cinco minutos.",
+    "E o número um: provolone empanado! Congele trinta minutos, e depois duzentos graus por seis minutos.",
+    "Qual você devorava agora? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "top3-virada",
+   "gancho": "3 PETISCOS PRA VIRADA DO ANO",
+   "emoji": "🎆",
+   "pergunta": "QUAL VAI PRA SUA FESTA?",
+   "itens": [
+    {
+     "emoji": "🐟",
+     "nome": "Bolinho de bacalhau",
+     "detalhe": "Com um fio de azeite",
+     "temperatura": 200,
+     "minutos": 14
+    },
+    {
+     "emoji": "🍤",
+     "nome": "Camarão empanado",
+     "detalhe": "Vire na metade do tempo",
+     "temperatura": 200,
+     "minutos": 9
+    },
+    {
+     "emoji": "🧀",
+     "nome": "Dadinho de tapioca",
+     "detalhe": "Com geleia de pimenta",
+     "temperatura": 200,
+     "minutos": 15
+    }
+   ],
+   "narracao": [
+    "Três petiscos pra virada do ano, sem passar a festa no fogão!",
+    "Número três: bolinho de bacalhau. Duzentos graus por catorze minutos, com um fio de azeite.",
+    "Número dois: camarão empanado. Duzentos graus por nove minutos, virando na metade.",
+    "E o número um: dadinho de tapioca com geleia de pimenta! Duzentos graus por quinze minutos.",
+    "Qual vai pra sua festa? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "top3-ano-leve",
+   "gancho": "COMECE O ANO COMENDO MELHOR!",
+   "emoji": "🥗",
+   "pergunta": "QUAL VOCÊ FAZ PRIMEIRO?",
+   "itens": [
+    {
+     "emoji": "🥬",
+     "nome": "Chips de couve",
+     "detalhe": "Folhas bem secas",
+     "temperatura": 150,
+     "minutos": 6
+    },
+    {
+     "emoji": "🥒",
+     "nome": "Palitos de abobrinha",
+     "detalhe": "Com parmesão e farinha",
+     "temperatura": 200,
+     "minutos": 12
+    },
+    {
+     "emoji": "🍗",
+     "nome": "Frango com legumes",
+     "detalhe": "Tudo junto no cesto",
+     "temperatura": 200,
+     "minutos": 20
+    }
+   ],
+   "narracao": [
+    "Comece o ano comendo melhor, com essas três ideias!",
+    "Número três: chips de couve. Cento e cinquenta graus por seis minutos, com as folhas bem secas.",
+    "Número dois: palitos de abobrinha com parmesão. Duzentos graus por doze minutos.",
+    "E o número um: frango em cubos com legumes, tudo junto! Duzentos graus por vinte minutos.",
+    "Qual você faz primeiro no ano novo? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "COXINHA SEM MASSA E SEM FRITURA!",
+  "titulo": "Coxinha sem Massa",
+  "emoji": "🍗",
+  "ingredientes": [
+    {
+      "emoji": "🍗",
+      "nome": "Frango desfiado",
+      "qtd": "500 g"
+    },
+    {
+      "emoji": "🥛",
+      "nome": "Requeijão",
+      "qtd": "3 colheres"
+    },
+    {
+      "emoji": "🥚",
+      "nome": "Ovo batido",
+      "qtd": "1 unidade"
+    },
+    {
+      "emoji": "🍞",
+      "nome": "Farinha de rosca",
+      "qtd": "1 xícara"
+    },
+    {
+      "emoji": "🧂",
+      "nome": "Sal e cheiro-verde",
+      "qtd": "a gosto"
+    }
+  ],
+  "passos": [
+    "Misture o frango e o requeijão até dar liga",
+    "Modele as coxinhas com as mãos",
+    "Passe no ovo e na farinha de rosca"
+  ],
+  "temperatura": 200,
+  "minutos": 12,
+  "dica": "Borrife azeite pra dourar!",
+  "narracao": [
+    "Coxinha sem massa e sem fritura, você precisa provar!",
+    "Meio quilo de frango cozido e desfiado, três colheres de requeijão, um ovo, farinha de rosca e temperos.",
+    "Misture o frango e o requeijão até dar liga.",
+    "Modele as coxinhas com as mãos.",
+    "Passe no ovo e depois na farinha de rosca.",
+    "Duzentos graus por doze minutos, com um pouquinho de azeite por cima.",
+    "É só recheio, do começo ao fim! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "lote": "lote02",
+  "legenda": "🍗 Coxinha sem massa e sem fritura! Receita completa 👇\n\n🛒 Ingredientes:\n• Frango desfiado: 500 g\n• Requeijão: 3 colheres\n• Ovo batido: 1 unidade\n• Farinha de rosca: 1 xícara\n• Sal e cheiro-verde: a gosto\n\n👩‍🍳 Modo de preparo:\n1. Misture o frango e o requeijão até dar liga\n2. Modele as coxinhas com as mãos\n3. Passe no ovo e na farinha de rosca\n4. Airfryer a 200°C por 12 minutos\n\n💡 Borrife azeite pra dourar!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura",
+  "audio": "audio/lote02/24-coxinha-sem-massa.mp3",
+  "duracoes": [
+    106,
+    266,
+    97,
+    73,
+    92,
+    161,
+    262
+  ]
+}

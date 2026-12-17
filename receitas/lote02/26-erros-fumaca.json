@@ -1,0 +1,40 @@
+{
+  "modelo": "dica",
+  "gancho": "SUA AIRFRYER SOLTA FUMAÇA?",
+  "emoji": "💨",
+  "erros": [
+    {
+      "emoji": "🧽",
+      "errado": "Gordura velha no fundo",
+      "certo": "Lave a gaveta após o uso"
+    },
+    {
+      "emoji": "🥓",
+      "errado": "Esquecer a carne gorda lá",
+      "certo": "Escorra a gordura na metade"
+    },
+    {
+      "emoji": "🫒",
+      "errado": "Encharcar de óleo",
+      "certo": "Um fio de azeite basta"
+    }
+  ],
+  "narracao": [
+    "Sua airfryer solta fumaça? Olha o que pode ser!",
+    "Erro número um: deixar gordura velha no fundo. O certo é lavar a gaveta depois de cada uso.",
+    "Erro número dois: esquecer a carne gorda assando. O certo é escorrer a gordura na metade do tempo.",
+    "Erro número três: encharcar a comida de óleo. O certo é só um fio de azeite.",
+    "Salva esse vídeo e manda pra quem passa por isso! E segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "lote": "lote02",
+  "legenda": "💨 Sua airfryer solta fumaça!\n\n❌ Erro 1: Gordura velha no fundo\n✅ Certo: Lave a gaveta após o uso\n\n❌ Erro 2: Esquecer a carne gorda lá\n✅ Certo: Escorra a gordura na metade\n\n❌ Erro 3: Encharcar de óleo\n✅ Certo: Um fio de azeite basta\n\n📲 Manda pra alguém que tem airfryer!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasairfryer #dicasdecozinha #cozinhainteligente #truquesdecozinha #airfryerbrasil",
+  "audio": "audio/lote02/26-erros-fumaca.mp3",
+  "duracoes": [
+    111,
+    232,
+    249,
+    203,
+    246
+  ]
+}

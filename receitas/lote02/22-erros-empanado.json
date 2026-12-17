@@ -1,0 +1,40 @@
+{
+  "modelo": "dica",
+  "gancho": "SEU EMPANADO FICA MOLE?",
+  "emoji": "🍤",
+  "erros": [
+    {
+      "emoji": "💧",
+      "errado": "Empanar a carne molhada",
+      "certo": "Seque com papel antes"
+    },
+    {
+      "emoji": "🫒",
+      "errado": "Não usar nada de óleo",
+      "certo": "Borrife um pouco de azeite"
+    },
+    {
+      "emoji": "🤲",
+      "errado": "Só jogar a farinha por cima",
+      "certo": "Aperte bem com as mãos"
+    }
+  ],
+  "narracao": [
+    "Seu empanado fica mole na airfryer? Deve ser um desses erros!",
+    "Erro número um: empanar a carne molhada. O certo é secar com papel antes.",
+    "Erro número dois: não usar nada de óleo. O certo é borrifar um pouquinho de azeite.",
+    "Erro número três: só jogar a farinha por cima. O certo é apertar bem com as mãos.",
+    "Salva pro próximo empanado e manda pra alguém! E segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "lote": "lote02",
+  "legenda": "🍤 Seu empanado fica mole!\n\n❌ Erro 1: Empanar a carne molhada\n✅ Certo: Seque com papel antes\n\n❌ Erro 2: Não usar nada de óleo\n✅ Certo: Borrife um pouco de azeite\n\n❌ Erro 3: Só jogar a farinha por cima\n✅ Certo: Aperte bem com as mãos\n\n📲 Manda pra alguém que tem airfryer!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasairfryer #dicasdecozinha #cozinhainteligente #truquesdecozinha #airfryerbrasil",
+  "audio": "audio/lote02/22-erros-empanado.mp3",
+  "duracoes": [
+    143,
+    215,
+    209,
+    192,
+    220
+  ]
+}

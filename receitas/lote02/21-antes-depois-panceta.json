@@ -1,0 +1,28 @@
+{
+  "modelo": "antesdepois",
+  "gancho": "PANCETA QUE FAZ CREC!",
+  "emoji": "🥓",
+  "antes": "Panceta em cubos, seca e com sal",
+  "depois": "Pele super crocante!",
+  "temperatura": 200,
+  "minutos": 40,
+  "dica": "Escorra a gordura na metade!",
+  "narracao": [
+    "Panceta na airfryer, daquelas que fazem crec!",
+    "Antes: panceta crua em cubos, bem seca e temperada com sal.",
+    "Duzentos graus por quarenta minutos, escorrendo a gordura na metade do tempo.",
+    "Depois: a pele estoura e fica super crocante!",
+    "Salva pro churrasco e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "lote": "lote02",
+  "legenda": "🥓 Panceta que faz crec!\n\n⬅️ Antes: Panceta em cubos, seca e com sal\n🔥 Airfryer a 200°C por 40 minutos\n➡️ Depois: Pele super crocante!\n\n💡 Escorra a gordura na metade!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #antesedepois #crocante #semoleo #receitasaudavel #airfryerbrasil",
+  "audio": "audio/lote02/21-antes-depois-panceta.mp3",
+  "duracoes": [
+    127,
+    171,
+    167,
+    130,
+    168
+  ]
+}

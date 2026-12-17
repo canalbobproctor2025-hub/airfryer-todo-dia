@@ -1,0 +1,47 @@
+{
+  "modelo": "top3",
+  "gancho": "3 COISAS QUE VOCÊ NÃO SABIA QUE A AIRFRYER FAZ",
+  "emoji": "🤯",
+  "pergunta": "QUAL TE SURPREENDEU?",
+  "itens": [
+    {
+      "emoji": "🧄",
+      "nome": "Alho assado",
+      "detalhe": "No alumínio, vira um creme",
+      "temperatura": 180,
+      "minutos": 25
+    },
+    {
+      "emoji": "🥚",
+      "nome": "Ovo cozido",
+      "detalhe": "Sem água e sem panela",
+      "temperatura": 140,
+      "minutos": 15
+    },
+    {
+      "emoji": "🍰",
+      "nome": "Bolo fofinho",
+      "detalhe": "Numa forma pequena",
+      "temperatura": 160,
+      "minutos": 30
+    }
+  ],
+  "narracao": [
+    "Três coisas que você não sabia que a airfryer faz!",
+    "Número três: alho assado no papel alumínio. Cento e oitenta graus por vinte e cinco minutos, e vira um creme.",
+    "Número dois: ovo cozido sem água! Cento e quarenta graus por quinze minutos, e depois água gelada.",
+    "E o número um: bolo fofinho! Numa forma pequena, cento e sessenta graus por trinta minutos.",
+    "Qual delas te surpreendeu? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "lote": "lote02",
+  "legenda": "🤯 3 coisas que você não sabia que a airfryer faz!\n\n#3 🧄 Alho assado: 180°C por 25 min (No alumínio, vira um creme)\n#2 🥚 Ovo cozido: 140°C por 15 min (Sem água e sem panela)\n👑 #1 🍰 Bolo fofinho: 160°C por 30 min (Numa forma pequena)\n\n💬 Qual te surpreendeu? Conta aqui nos comentários!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasdecozinha #receitasrapidas #cozinhafacil #ideiasdereceitas #airfryerbrasil",
+  "audio": "audio/lote02/09-top3-voce-nao-sabia.mp3",
+  "duracoes": [
+    111,
+    251,
+    252,
+    254,
+    252
+  ]
+}

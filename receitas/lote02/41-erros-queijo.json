@@ -1,0 +1,40 @@
+{
+  "modelo": "dica",
+  "gancho": "SEU QUEIJO EMPANADO VAZA TODO?",
+  "emoji": "🧀",
+  "erros": [
+    {
+      "emoji": "🧊",
+      "errado": "Empanar e assar na hora",
+      "certo": "Congele 30 minutos antes"
+    },
+    {
+      "emoji": "🍞",
+      "errado": "Empanar uma vez só",
+      "certo": "Empane duas vezes"
+    },
+    {
+      "emoji": "⏰",
+      "errado": "Deixar tempo demais",
+      "certo": "De 6 a 8 minutos e tira"
+    }
+  ],
+  "narracao": [
+    "Seu queijo empanado vaza todo na airfryer?",
+    "Erro número um: empanar e assar na hora. O certo é congelar por trinta minutos antes.",
+    "Erro número dois: empanar uma vez só. O certo é passar duas vezes no ovo e na farinha.",
+    "Erro número três: deixar tempo demais. O certo é de seis a oito minutos, e tirar logo.",
+    "Salva essa dica e manda pra quem ama queijo! E segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "lote": "lote02",
+  "legenda": "🧀 Seu queijo empanado vaza todo!\n\n❌ Erro 1: Empanar e assar na hora\n✅ Certo: Congele 30 minutos antes\n\n❌ Erro 2: Empanar uma vez só\n✅ Certo: Empane duas vezes\n\n❌ Erro 3: Deixar tempo demais\n✅ Certo: De 6 a 8 minutos e tira\n\n📲 Manda pra alguém que tem airfryer!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasairfryer #dicasdecozinha #cozinhainteligente #truquesdecozinha #airfryerbrasil",
+  "audio": "audio/lote02/41-erros-queijo.mp3",
+  "duracoes": [
+    91,
+    224,
+    229,
+    220,
+    240
+  ]
+}

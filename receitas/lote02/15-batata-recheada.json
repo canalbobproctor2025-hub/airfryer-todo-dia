@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "PEGUE UMA BATATA E FAÇA ISSO!",
+  "titulo": "Batata Recheada",
+  "emoji": "🥔",
+  "ingredientes": [
+    {
+      "emoji": "🥔",
+      "nome": "Batatas grandes",
+      "qtd": "2 unidades"
+    },
+    {
+      "emoji": "🥛",
+      "nome": "Requeijão",
+      "qtd": "4 colheres"
+    },
+    {
+      "emoji": "🍗",
+      "nome": "Frango desfiado",
+      "qtd": "1 xícara"
+    },
+    {
+      "emoji": "🧀",
+      "nome": "Mussarela",
+      "qtd": "100 g"
+    },
+    {
+      "emoji": "🌿",
+      "nome": "Cebolinha",
+      "qtd": "a gosto"
+    }
+  ],
+  "passos": [
+    "Fure a batata e embrulhe no papel alumínio",
+    "Asse a 200°C por 45 min e abra no meio",
+    "Recheie com requeijão, frango e queijo"
+  ],
+  "temperatura": 200,
+  "minutos": 5,
+  "dica": "Só pra gratinar o queijo!",
+  "narracao": [
+    "Pegue uma batata e faça isso na airfryer!",
+    "Você vai usar duas batatas grandes, requeijão, frango desfiado já cozido, mussarela e cebolinha.",
+    "Fure a batata com um garfo e embrulhe no papel alumínio.",
+    "Asse a duzentos graus por quarenta e cinco minutos e abra no meio.",
+    "Recheie com requeijão, frango e muito queijo.",
+    "Volte sem o papel, duzentos graus por cinco minutos, só pra gratinar.",
+    "Batata macia e queijo puxando! Manda pra quem ama batata e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "lote": "lote02",
+  "legenda": "🥔 Pegue uma batata e faça isso! Receita completa 👇\n\n🛒 Ingredientes:\n• Batatas grandes: 2 unidades\n• Requeijão: 4 colheres\n• Frango desfiado: 1 xícara\n• Mussarela: 100 g\n• Cebolinha: a gosto\n\n👩‍🍳 Modo de preparo:\n1. Fure a batata e embrulhe no papel alumínio\n2. Asse a 200°C por 45 min e abra no meio\n3. Recheie com requeijão, frango e queijo\n4. Airfryer a 200°C por 5 minutos\n\n💡 Só pra gratinar o queijo!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura",
+  "audio": "audio/lote02/15-batata-recheada.mp3",
+  "duracoes": [
+    108,
+    260,
+    125,
+    144,
+    125,
+    169,
+    270
+  ]
+}

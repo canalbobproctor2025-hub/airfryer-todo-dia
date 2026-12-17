@@ -1,0 +1,107 @@
+{
+ "modelo": "antesdepois",
+ "videos": [
+  {
+   "nome": "antes-depois-frango-inteiro",
+   "gancho": "FRANGO INTEIRO DOURADO!",
+   "emoji": "🍗",
+   "antes": "Frango pequeno, seco e temperado",
+   "depois": "Pele dourada e crocante!",
+   "temperatura": 180,
+   "minutos": 60,
+   "dica": "Comece com o peito pra baixo!",
+   "narracao": [
+    "Frango inteiro na airfryer? Olha como ele fica!",
+    "Antes: um frango pequeno, bem seco, com azeite, alho e páprica.",
+    "Cento e oitenta graus por sessenta minutos, virando na metade. Só sirva sem nenhuma parte rosada.",
+    "Depois: pele dourada e crocante, e carne suculenta!",
+    "Salva pra ceia e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "antes-depois-milho",
+   "gancho": "MILHO ASSADO COM GOSTO DE PRAIA!",
+   "emoji": "🌽",
+   "antes": "Espiga com manteiga e sal",
+   "depois": "Tostadinho e macio!",
+   "temperatura": 200,
+   "minutos": 15,
+   "dica": "Vire as espigas na metade!",
+   "narracao": [
+    "Milho assado com gosto de praia, sem sair de casa!",
+    "Antes: a espiga crua, com manteiga e sal.",
+    "Duzentos graus por quinze minutos, virando na metade do tempo.",
+    "Depois: tostadinho por fora e macio por dentro!",
+    "Manda pra quem ama milho e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "antes-depois-panceta",
+   "gancho": "PANCETA QUE FAZ CREC!",
+   "emoji": "🥓",
+   "antes": "Panceta em cubos, seca e com sal",
+   "depois": "Pele super crocante!",
+   "temperatura": 200,
+   "minutos": 40,
+   "dica": "Escorra a gordura na metade!",
+   "narracao": [
+    "Panceta na airfryer, daquelas que fazem crec!",
+    "Antes: panceta crua em cubos, bem seca e temperada com sal.",
+    "Duzentos graus por quarenta minutos, escorrendo a gordura na metade do tempo.",
+    "Depois: a pele estoura e fica super crocante!",
+    "Salva pro churrasco e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "antes-depois-queijo-coalho",
+   "gancho": "QUEIJO COALHO SEM CHURRASQUEIRA!",
+   "emoji": "🧀",
+   "antes": "Espetinho direto da geladeira",
+   "depois": "Dourado, sem derreter!",
+   "temperatura": 200,
+   "minutos": 8,
+   "dica": "Finalize com mel e orégano!",
+   "narracao": [
+    "Queijo coalho sem churrasqueira? Olha isso!",
+    "Antes: o espetinho de queijo coalho, direto da geladeira.",
+    "Duzentos graus por oito minutos, virando na metade do tempo.",
+    "Depois: dourado por fora e macio por dentro, sem derreter!",
+    "Salva pro fim de semana e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "antes-depois-amendoim",
+   "gancho": "AMENDOIM TORRADO SEM PANELA!",
+   "emoji": "🥜",
+   "antes": "Amendoim cru, azeite e sal",
+   "depois": "Torradinho e crocante!",
+   "temperatura": 160,
+   "minutos": 12,
+   "dica": "Agite o cesto a cada 4 minutos!",
+   "narracao": [
+    "Amendoim torrado sem ficar mexendo panela!",
+    "Antes: amendoim cru, com um fio de azeite e sal.",
+    "Cento e sessenta graus por doze minutos, agitando o cesto a cada quatro minutos.",
+    "Depois: torradinho, e fica ainda mais crocante quando esfria!",
+    "Salva pro próximo filme e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "antes-depois-nhoque",
+   "gancho": "NÃO COZINHE O NHOQUE, FAÇA ISSO!",
+   "emoji": "🥔",
+   "antes": "Nhoque pronto, azeite e queijo",
+   "depois": "Crocante e macio dentro!",
+   "temperatura": 200,
+   "minutos": 14,
+   "dica": "Sirva com molho de tomate!",
+   "narracao": [
+    "Não cozinhe o nhoque! Faça isso na airfryer.",
+    "Antes: nhoque pronto de pacote, com azeite e queijo ralado.",
+    "Duzentos graus por catorze minutos, agitando na metade do tempo.",
+    "Depois: crocante por fora e macio por dentro, perfeito pra petiscar!",
+    "Salva essa ideia e segue o Airfryer Todo Dia!"
+   ]
+  }
+ ]
+}

@@ -28,7 +28,11 @@ Instagram **@airfryertododia_**: Reels de receitas de airfryer, feitos em Remoti
 4. `python scripts/lote.py cortar <lote>` → corta nos silêncios conferindo pelo SRT; aborta se algo não bater. Salva `lote/<lote>/cortes.json`.
 5. `python scripts/lote.py render <lote>` → `out/<lote>/NN-nome.mp4` (pula os já renderizados).
 - lote01 (2026-12-10): 50 Reels, 25 receitas + 9 top3 + 8 antes/depois + 8 dicas, 27,9 min de áudio, conferido 50/50.
-- Para o próximo lote, não repetir receitas/temas do lote01 (ver nomes em `receitas/lote01/`).
+- lote02 (2026-12-17): 50 Reels, 16 receitas + 15 top3 + 13 dicas + 6 antes/depois, 30 min de áudio. Mais top3/dica porque
+  no perfil esses tiveram bem mais visualizações que receita simples. Sem produto à venda (o usuário vai definir depois).
+- Para o próximo lote, não repetir receitas/temas do lote01 nem do lote02 (ver nomes em `receitas/lote01/` e `receitas/lote02/`);
+  antes de `gerar`, rodar `python scripts/conferir_lote.py <lote>` (tamanho dos textos e nomes repetidos).
+- `montar` e `legendas.py` vêm antes de `gerar`; depois do `render`, conferir volume (-14 LUFS) e amostras de quadros.
 
 ## Postagem (ver POSTAGEM.md)
 - `scripts/postar.py` (status | configurar | verificar | simular | postar). Fila = `out/lote*/NN-*.mp4` em ordem; registro em `postagem/postados.json`.

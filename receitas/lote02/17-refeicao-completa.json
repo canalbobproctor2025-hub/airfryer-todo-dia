@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "ALMOÇO COMPLETO NUM CESTO SÓ!",
+  "titulo": "Almoço Completo",
+  "emoji": "🍽️",
+  "ingredientes": [
+    {
+      "emoji": "🍗",
+      "nome": "Sobrecoxa sem osso",
+      "qtd": "4 unidades"
+    },
+    {
+      "emoji": "🥔",
+      "nome": "Batata em cubos",
+      "qtd": "3 unidades"
+    },
+    {
+      "emoji": "🥕",
+      "nome": "Cenoura",
+      "qtd": "1 unidade"
+    },
+    {
+      "emoji": "🧅",
+      "nome": "Cebola",
+      "qtd": "1 unidade"
+    },
+    {
+      "emoji": "🌶️",
+      "nome": "Páprica e sal",
+      "qtd": "a gosto"
+    }
+  ],
+  "passos": [
+    "Corte os legumes em cubos pequenos",
+    "Tempere tudo com azeite, páprica e sal",
+    "Legumes embaixo e o frango por cima"
+  ],
+  "temperatura": 200,
+  "minutos": 30,
+  "dica": "Mexa os legumes na metade!",
+  "narracao": [
+    "Almoço completo num cesto só, e quase sem louça!",
+    "Quatro sobrecoxas sem osso, três batatas, uma cenoura, uma cebola, páprica e sal.",
+    "Corte os legumes em cubos pequenos.",
+    "Tempere tudo com azeite, páprica e sal.",
+    "Coloque os legumes embaixo e o frango por cima.",
+    "Duzentos graus por trinta minutos, mexendo os legumes na metade do tempo.",
+    "O caldinho do frango tempera os legumes! Salva pro almoço de amanhã e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "lote": "lote02",
+  "legenda": "🍽️ Almoço completo num cesto só! Receita completa 👇\n\n🛒 Ingredientes:\n• Sobrecoxa sem osso: 4 unidades\n• Batata em cubos: 3 unidades\n• Cenoura: 1 unidade\n• Cebola: 1 unidade\n• Páprica e sal: a gosto\n\n👩‍🍳 Modo de preparo:\n1. Corte os legumes em cubos pequenos\n2. Tempere tudo com azeite, páprica e sal\n3. Legumes embaixo e o frango por cima\n4. Airfryer a 200°C por 30 minutos\n\n💡 Mexa os legumes na metade!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura",
+  "audio": "audio/lote02/17-refeicao-completa.mp3",
+  "duracoes": [
+    126,
+    232,
+    76,
+    78,
+    107,
+    189,
+    288
+  ]
+}

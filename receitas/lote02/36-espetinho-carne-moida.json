@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "ESPETINHO SEM CHURRASQUEIRA!",
+  "titulo": "Espetinho",
+  "emoji": "🍢",
+  "ingredientes": [
+    {
+      "emoji": "🥩",
+      "nome": "Carne moída",
+      "qtd": "500 g"
+    },
+    {
+      "emoji": "🧅",
+      "nome": "Cebola ralada",
+      "qtd": "1 unidade"
+    },
+    {
+      "emoji": "🌿",
+      "nome": "Salsinha picada",
+      "qtd": "meia xícara"
+    },
+    {
+      "emoji": "🌶️",
+      "nome": "Cominho",
+      "qtd": "1 colherzinha"
+    },
+    {
+      "emoji": "🧂",
+      "nome": "Sal",
+      "qtd": "a gosto"
+    }
+  ],
+  "passos": [
+    "Misture a carne com todos os temperos",
+    "Aperte a carne em volta dos palitos",
+    "Arrume no cesto sem encostar"
+  ],
+  "temperatura": 200,
+  "minutos": 15,
+  "dica": "Molhe os palitos antes de usar!",
+  "narracao": [
+    "Espetinho de carne moída, sem acender a churrasqueira!",
+    "Meio quilo de carne moída, uma cebola ralada, salsinha picada, cominho e sal.",
+    "Misture a carne com todos os temperos.",
+    "Aperte bem a carne em volta dos palitos molhados.",
+    "Arrume no cesto, sem encostar um no outro.",
+    "Duzentos graus por quinze minutos, virando na metade, até cozinhar por dentro.",
+    "Com limão por cima fica demais! Salva pro fim de semana e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "lote": "lote02",
+  "legenda": "🍢 Espetinho sem churrasqueira! Receita completa 👇\n\n🛒 Ingredientes:\n• Carne moída: 500 g\n• Cebola ralada: 1 unidade\n• Salsinha picada: meia xícara\n• Cominho: 1 colherzinha\n• Sal: a gosto\n\n👩‍🍳 Modo de preparo:\n1. Misture a carne com todos os temperos\n2. Aperte a carne em volta dos palitos\n3. Arrume no cesto sem encostar\n4. Airfryer a 200°C por 15 minutos\n\n💡 Molhe os palitos antes de usar!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura",
+  "audio": "audio/lote02/36-espetinho-carne-moida.mp3",
+  "duracoes": [
+    125,
+    198,
+    85,
+    109,
+    83,
+    182,
+    262
+  ]
+}

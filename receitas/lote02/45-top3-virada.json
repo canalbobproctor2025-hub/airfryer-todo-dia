@@ -1,0 +1,47 @@
+{
+  "modelo": "top3",
+  "gancho": "3 PETISCOS PRA VIRADA DO ANO",
+  "emoji": "🎆",
+  "pergunta": "QUAL VAI PRA SUA FESTA?",
+  "itens": [
+    {
+      "emoji": "🐟",
+      "nome": "Bolinho de bacalhau",
+      "detalhe": "Com um fio de azeite",
+      "temperatura": 200,
+      "minutos": 14
+    },
+    {
+      "emoji": "🍤",
+      "nome": "Camarão empanado",
+      "detalhe": "Vire na metade do tempo",
+      "temperatura": 200,
+      "minutos": 9
+    },
+    {
+      "emoji": "🧀",
+      "nome": "Dadinho de tapioca",
+      "detalhe": "Com geleia de pimenta",
+      "temperatura": 200,
+      "minutos": 15
+    }
+  ],
+  "narracao": [
+    "Três petiscos pra virada do ano, sem passar a festa no fogão!",
+    "Número três: bolinho de bacalhau. Duzentos graus por catorze minutos, com um fio de azeite.",
+    "Número dois: camarão empanado. Duzentos graus por nove minutos, virando na metade.",
+    "E o número um: dadinho de tapioca com geleia de pimenta! Duzentos graus por quinze minutos.",
+    "Qual vai pra sua festa? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "lote": "lote02",
+  "legenda": "🎆 3 petiscos pra virada do ano!\n\n#3 🐟 Bolinho de bacalhau: 200°C por 14 min (Com um fio de azeite)\n#2 🍤 Camarão empanado: 200°C por 9 min (Vire na metade do tempo)\n👑 #1 🧀 Dadinho de tapioca: 200°C por 15 min (Com geleia de pimenta)\n\n💬 Qual vai pra sua festa? Conta aqui nos comentários!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasdecozinha #receitasrapidas #cozinhafacil #ideiasdereceitas #airfryerbrasil",
+  "audio": "audio/lote02/45-top3-virada.mp3",
+  "duracoes": [
+    143,
+    218,
+    204,
+    212,
+    244
+  ]
+}

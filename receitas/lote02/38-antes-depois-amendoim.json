@@ -1,0 +1,28 @@
+{
+  "modelo": "antesdepois",
+  "gancho": "AMENDOIM TORRADO SEM PANELA!",
+  "emoji": "🥜",
+  "antes": "Amendoim cru, azeite e sal",
+  "depois": "Torradinho e crocante!",
+  "temperatura": 160,
+  "minutos": 12,
+  "dica": "Agite o cesto a cada 4 minutos!",
+  "narracao": [
+    "Amendoim torrado sem ficar mexendo panela!",
+    "Antes: amendoim cru, com um fio de azeite e sal.",
+    "Cento e sessenta graus por doze minutos, agitando o cesto a cada quatro minutos.",
+    "Depois: torradinho, e fica ainda mais crocante quando esfria!",
+    "Salva pro próximo filme e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "lote": "lote02",
+  "legenda": "🥜 Amendoim torrado sem panela!\n\n⬅️ Antes: Amendoim cru, azeite e sal\n🔥 Airfryer a 160°C por 12 minutos\n➡️ Depois: Torradinho e crocante!\n\n💡 Agite o cesto a cada 4 minutos!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #antesedepois #crocante #semoleo #receitasaudavel #airfryerbrasil",
+  "audio": "audio/lote02/38-antes-depois-amendoim.mp3",
+  "duracoes": [
+    92,
+    137,
+    186,
+    157,
+    171
+  ]
+}

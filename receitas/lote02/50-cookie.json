@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "COOKIE QUENTINHO EM 10 MINUTOS!",
+  "titulo": "Cookie",
+  "emoji": "🍪",
+  "ingredientes": [
+    {
+      "emoji": "🧈",
+      "nome": "Manteiga mole",
+      "qtd": "100 g"
+    },
+    {
+      "emoji": "🟤",
+      "nome": "Açúcar mascavo",
+      "qtd": "meia xícara"
+    },
+    {
+      "emoji": "🥚",
+      "nome": "Ovo",
+      "qtd": "1 unidade"
+    },
+    {
+      "emoji": "🌾",
+      "nome": "Farinha c/ fermento",
+      "qtd": "1 xíc. e meia"
+    },
+    {
+      "emoji": "🍫",
+      "nome": "Gotas de chocolate",
+      "qtd": "1 xícara"
+    }
+  ],
+  "passos": [
+    "Misture a manteiga, o açúcar e o ovo",
+    "Junte a farinha e o chocolate",
+    "Faça bolinhas e coloque no papel manteiga"
+  ],
+  "temperatura": 160,
+  "minutos": 10,
+  "dica": "Sai mole e firma quando esfria!",
+  "narracao": [
+    "Cookie quentinho em dez minutos, a qualquer hora!",
+    "Cem gramas de manteiga, meia xícara de açúcar mascavo, um ovo, uma xícara e meia de farinha com fermento e gotas de chocolate.",
+    "Misture a manteiga, o açúcar e o ovo.",
+    "Junte a farinha e as gotas de chocolate.",
+    "Faça bolinhas e coloque no papel manteiga, com espaço entre elas.",
+    "Cento e sessenta graus por dez minutos. Ele sai mole e firma quando esfria.",
+    "Casquinha por fora e macio por dentro! Manda pra quem faria agora e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "lote": "lote02",
+  "legenda": "🍪 Cookie quentinho em 10 minutos! Receita completa 👇\n\n🛒 Ingredientes:\n• Manteiga mole: 100 g\n• Açúcar mascavo: meia xícara\n• Ovo: 1 unidade\n• Farinha c/ fermento: 1 xíc. e meia\n• Gotas de chocolate: 1 xícara\n\n👩‍🍳 Modo de preparo:\n1. Misture a manteiga, o açúcar e o ovo\n2. Junte a farinha e o chocolate\n3. Faça bolinhas e coloque no papel manteiga\n4. Airfryer a 160°C por 10 minutos\n\n💡 Sai mole e firma quando esfria!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura",
+  "audio": "audio/lote02/50-cookie.mp3",
+  "duracoes": [
+    124,
+    304,
+    84,
+    87,
+    168,
+    191,
+    290
+  ]
+}

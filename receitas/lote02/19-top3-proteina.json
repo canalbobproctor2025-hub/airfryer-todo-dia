@@ -1,0 +1,47 @@
+{
+  "modelo": "top3",
+  "gancho": "3 JANTARES CHEIOS DE PROTEÍNA",
+  "emoji": "💪",
+  "pergunta": "QUAL ENTRA NA SUA DIETA?",
+  "itens": [
+    {
+      "emoji": "🐟",
+      "nome": "Bolinho de atum",
+      "detalhe": "Atum, ovo e aveia",
+      "temperatura": 200,
+      "minutos": 12
+    },
+    {
+      "emoji": "🍗",
+      "nome": "Tirinhas de frango",
+      "detalhe": "Com limão e páprica",
+      "temperatura": 200,
+      "minutos": 14
+    },
+    {
+      "emoji": "🍔",
+      "nome": "Hambúrguer magro",
+      "detalhe": "De patinho, bem passado",
+      "temperatura": 200,
+      "minutos": 14
+    }
+  ],
+  "narracao": [
+    "Três jantares cheios de proteína e sem fritura!",
+    "Número três: bolinho de atum, com ovo e aveia. Duzentos graus por doze minutos.",
+    "Número dois: tirinhas de frango com limão. Duzentos graus por catorze minutos.",
+    "E o número um: hambúrguer de patinho! Duzentos graus por catorze minutos, virando na metade.",
+    "Qual entra na sua dieta? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "lote": "lote02",
+  "legenda": "💪 3 jantares cheios de proteína!\n\n#3 🐟 Bolinho de atum: 200°C por 12 min (Atum, ovo e aveia)\n#2 🍗 Tirinhas de frango: 200°C por 14 min (Com limão e páprica)\n👑 #1 🍔 Hambúrguer magro: 200°C por 14 min (De patinho, bem passado)\n\n💬 Qual entra na sua dieta? Conta aqui nos comentários!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasdecozinha #receitasrapidas #cozinhafacil #ideiasdereceitas #airfryerbrasil",
+  "audio": "audio/lote02/19-top3-proteina.mp3",
+  "duracoes": [
+    109,
+    215,
+    199,
+    233,
+    234
+  ]
+}

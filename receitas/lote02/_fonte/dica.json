@@ -1,0 +1,382 @@
+{
+ "modelo": "dica",
+ "videos": [
+  {
+   "nome": "erros-ceia",
+   "gancho": "3 ERROS QUE ESTRAGAM SUA CEIA",
+   "emoji": "🎄",
+   "erros": [
+    {
+     "emoji": "⏰",
+     "errado": "Deixar tudo pra última hora",
+     "certo": "Adiante e só aqueça na hora"
+    },
+    {
+     "emoji": "🧺",
+     "errado": "Lotar o cesto pra ir rápido",
+     "certo": "Asse em duas levas"
+    },
+    {
+     "emoji": "🍗",
+     "errado": "Servir a ave sem conferir",
+     "certo": "Corte e veja: nada rosado"
+    }
+   ],
+   "narracao": [
+    "Três erros que estragam a sua ceia na airfryer!",
+    "Erro número um: deixar tudo pra última hora. O certo é adiantar e só aquecer na hora de servir.",
+    "Erro número dois: lotar o cesto pra ir mais rápido. O certo é assar em duas levas.",
+    "Erro número três: servir a ave sem conferir. O certo é cortar e ver se não tem nada rosado por dentro.",
+    "Salva antes do Natal e manda pra quem vai cozinhar! E segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "erros-papel",
+   "gancho": "CUIDADO COM O PAPEL NA AIRFRYER!",
+   "emoji": "📄",
+   "erros": [
+    {
+     "emoji": "💨",
+     "errado": "Papel solto no cesto vazio",
+     "certo": "Só com comida em cima"
+    },
+    {
+     "emoji": "🧺",
+     "errado": "Tampar todos os furos",
+     "certo": "Deixe o ar passar dos lados"
+    },
+    {
+     "emoji": "📰",
+     "errado": "Usar qualquer papel",
+     "certo": "Papel manteiga pra forno"
+    }
+   ],
+   "narracao": [
+    "Cuidado com o papel na airfryer! Veja esses três erros.",
+    "Erro número um: colocar o papel solto no cesto vazio. O certo é só usar com comida em cima, porque ele voa.",
+    "Erro número dois: tampar todos os furos do cesto. O certo é deixar o ar passar dos lados.",
+    "Erro número três: usar qualquer papel. O certo é papel manteiga próprio pra forno.",
+    "Manda pra alguém que usa papel na airfryer! E segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "erros-so-batata",
+   "gancho": "PARE DE USAR A AIRFRYER SÓ PRA BATATA!",
+   "emoji": "🛑",
+   "erros": [
+    {
+     "emoji": "🍟",
+     "errado": "Achar que é só pra batata",
+     "certo": "Faça pão, carne e legumes"
+    },
+    {
+     "emoji": "🔥",
+     "errado": "Ligar o forno pra pouca coisa",
+     "certo": "Use a airfryer: aquece rápido"
+    },
+    {
+     "emoji": "🍰",
+     "errado": "Nunca testar um doce",
+     "certo": "Comece por cookie ou bolo"
+    }
+   ],
+   "narracao": [
+    "Pare de usar a airfryer só pra batata!",
+    "Erro número um: achar que ela só serve pra batata. O certo é usar pra pão, carne, peixe e legumes.",
+    "Erro número dois: ligar o forno pra pouca comida. O certo é usar a airfryer, que aquece bem mais rápido.",
+    "Erro número três: nunca testar um doce. O certo é começar por um cookie ou um bolo pequeno.",
+    "Manda pra quem só faz batata! E segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "erros-temperatura",
+   "gancho": "VOCÊ USA 200 GRAUS PRA TUDO?",
+   "emoji": "🔥",
+   "erros": [
+    {
+     "emoji": "🍰",
+     "errado": "Usar 200°C pra tudo",
+     "certo": "Bolos e doces: 160°C"
+    },
+    {
+     "emoji": "⏰",
+     "errado": "Confiar só no tempo",
+     "certo": "Olhe antes de acabar"
+    },
+    {
+     "emoji": "🧊",
+     "errado": "Começar com ela fria",
+     "certo": "Aqueça 3 minutos antes"
+    }
+   ],
+   "narracao": [
+    "Você usa duzentos graus pra tudo? Então olha isso!",
+    "Erro número um: usar duzentos graus pra tudo. O certo é assar bolos e doces a cento e sessenta.",
+    "Erro número dois: confiar só no tempo da receita. O certo é olhar antes de acabar, porque cada airfryer é diferente.",
+    "Erro número três: começar com ela fria. O certo é aquecer por três minutos antes.",
+    "Salva pra não esquecer e manda pra quem tem airfryer! E segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "erros-conta-luz",
+   "gancho": "3 ERROS QUE GASTAM MAIS ENERGIA",
+   "emoji": "💡",
+   "erros": [
+    {
+     "emoji": "🔥",
+     "errado": "Aquecer por 10 minutos",
+     "certo": "Três minutos já bastam"
+    },
+    {
+     "emoji": "🚪",
+     "errado": "Abrir a gaveta toda hora",
+     "certo": "Abra só na metade"
+    },
+    {
+     "emoji": "🍟",
+     "errado": "Ligar pra fazer pouquinho",
+     "certo": "Asse mais coisas em seguida"
+    }
+   ],
+   "narracao": [
+    "Três erros que fazem sua airfryer gastar mais energia!",
+    "Erro número um: aquecer por dez minutos antes. O certo é só três minutos.",
+    "Erro número dois: abrir a gaveta toda hora. O certo é abrir só na metade do tempo.",
+    "Erro número três: ligar pra fazer um pouquinho de cada vez. O certo é aproveitar e assar mais coisas em seguida.",
+    "Manda pra quem paga a conta de luz! E segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "erros-empanado",
+   "gancho": "SEU EMPANADO FICA MOLE?",
+   "emoji": "🍤",
+   "erros": [
+    {
+     "emoji": "💧",
+     "errado": "Empanar a carne molhada",
+     "certo": "Seque com papel antes"
+    },
+    {
+     "emoji": "🫒",
+     "errado": "Não usar nada de óleo",
+     "certo": "Borrife um pouco de azeite"
+    },
+    {
+     "emoji": "🤲",
+     "errado": "Só jogar a farinha por cima",
+     "certo": "Aperte bem com as mãos"
+    }
+   ],
+   "narracao": [
+    "Seu empanado fica mole na airfryer? Deve ser um desses erros!",
+    "Erro número um: empanar a carne molhada. O certo é secar com papel antes.",
+    "Erro número dois: não usar nada de óleo. O certo é borrifar um pouquinho de azeite.",
+    "Erro número três: só jogar a farinha por cima. O certo é apertar bem com as mãos.",
+    "Salva pro próximo empanado e manda pra alguém! E segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "erros-fumaca",
+   "gancho": "SUA AIRFRYER SOLTA FUMAÇA?",
+   "emoji": "💨",
+   "erros": [
+    {
+     "emoji": "🧽",
+     "errado": "Gordura velha no fundo",
+     "certo": "Lave a gaveta após o uso"
+    },
+    {
+     "emoji": "🥓",
+     "errado": "Esquecer a carne gorda lá",
+     "certo": "Escorra a gordura na metade"
+    },
+    {
+     "emoji": "🫒",
+     "errado": "Encharcar de óleo",
+     "certo": "Um fio de azeite basta"
+    }
+   ],
+   "narracao": [
+    "Sua airfryer solta fumaça? Olha o que pode ser!",
+    "Erro número um: deixar gordura velha no fundo. O certo é lavar a gaveta depois de cada uso.",
+    "Erro número dois: esquecer a carne gorda assando. O certo é escorrer a gordura na metade do tempo.",
+    "Erro número três: encharcar a comida de óleo. O certo é só um fio de azeite.",
+    "Salva esse vídeo e manda pra quem passa por isso! E segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "erros-peixe",
+   "gancho": "POR QUE SEU PEIXE DESMANCHA?",
+   "emoji": "🐟",
+   "erros": [
+    {
+     "emoji": "💧",
+     "errado": "Colocar o peixe molhado",
+     "certo": "Seque bem os dois lados"
+    },
+    {
+     "emoji": "🔄",
+     "errado": "Virar toda hora",
+     "certo": "Vire uma vez só, ou nenhuma"
+    },
+    {
+     "emoji": "🧺",
+     "errado": "Cesto sem untar",
+     "certo": "Passe azeite no cesto antes"
+    }
+   ],
+   "narracao": [
+    "Por que seu peixe desmancha na airfryer?",
+    "Erro número um: colocar o peixe molhado. O certo é secar bem os dois lados.",
+    "Erro número dois: ficar virando toda hora. O certo é virar uma vez só, ou nem virar.",
+    "Erro número três: não untar o cesto. O certo é passar um pouco de azeite antes.",
+    "Salva pro próximo peixe e manda pra alguém! E segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "erros-legumes",
+   "gancho": "LEGUME MOLE? NUNCA MAIS!",
+   "emoji": "🥦",
+   "erros": [
+    {
+     "emoji": "🔪",
+     "errado": "Cada pedaço de um tamanho",
+     "certo": "Corte todos iguais"
+    },
+    {
+     "emoji": "💦",
+     "errado": "Lavar e assar na hora",
+     "certo": "Seque muito bem antes"
+    },
+    {
+     "emoji": "🥕",
+     "errado": "Misturar duros e macios",
+     "certo": "Cenoura antes, abobrinha depois"
+    }
+   ],
+   "narracao": [
+    "Legume mole na airfryer? Nunca mais!",
+    "Erro número um: cortar cada pedaço de um tamanho. O certo é deixar todos iguais.",
+    "Erro número dois: lavar e colocar na hora. O certo é secar muito bem antes.",
+    "Erro número três: misturar duros e macios. O certo é começar com a cenoura e colocar a abobrinha depois.",
+    "Salva pro almoço de amanhã e manda pra alguém! E segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "erros-bolo",
+   "gancho": "SEU BOLO QUEIMA E FICA CRU DENTRO?",
+   "emoji": "🍰",
+   "erros": [
+    {
+     "emoji": "🔥",
+     "errado": "Assar em temperatura alta",
+     "certo": "Use 160°C, sem pressa"
+    },
+    {
+     "emoji": "🥣",
+     "errado": "Encher a forma até a borda",
+     "certo": "Só até a metade"
+    },
+    {
+     "emoji": "👀",
+     "errado": "Abrir antes da hora",
+     "certo": "Espere uns 20 minutos"
+    }
+   ],
+   "narracao": [
+    "Seu bolo queima por fora e fica cru por dentro?",
+    "Erro número um: assar com a temperatura alta. O certo é cento e sessenta graus, sem pressa.",
+    "Erro número dois: encher a forma até a borda. O certo é colocar massa só até a metade.",
+    "Erro número três: abrir antes da hora. O certo é esperar uns vinte minutos.",
+    "Salva pro próximo bolo e manda pra alguém! E segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "erros-queijo",
+   "gancho": "SEU QUEIJO EMPANADO VAZA TODO?",
+   "emoji": "🧀",
+   "erros": [
+    {
+     "emoji": "🧊",
+     "errado": "Empanar e assar na hora",
+     "certo": "Congele 30 minutos antes"
+    },
+    {
+     "emoji": "🍞",
+     "errado": "Empanar uma vez só",
+     "certo": "Empane duas vezes"
+    },
+    {
+     "emoji": "⏰",
+     "errado": "Deixar tempo demais",
+     "certo": "De 6 a 8 minutos e tira"
+    }
+   ],
+   "narracao": [
+    "Seu queijo empanado vaza todo na airfryer?",
+    "Erro número um: empanar e assar na hora. O certo é congelar por trinta minutos antes.",
+    "Erro número dois: empanar uma vez só. O certo é passar duas vezes no ovo e na farinha.",
+    "Erro número três: deixar tempo demais. O certo é de seis a oito minutos, e tirar logo.",
+    "Salva essa dica e manda pra quem ama queijo! E segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "erros-comprar",
+   "gancho": "NÃO COMPRE AIRFRYER ANTES DE VER ISSO!",
+   "emoji": "🛒",
+   "erros": [
+    {
+     "emoji": "💸",
+     "errado": "Olhar só o preço",
+     "certo": "Compare litros e potência"
+    },
+    {
+     "emoji": "👪",
+     "errado": "Pequena pra família grande",
+     "certo": "4 pessoas: 4 litros ou mais"
+    },
+    {
+     "emoji": "🔌",
+     "errado": "Esquecer a voltagem",
+     "certo": "Confira: 110 ou 220 volts"
+    }
+   ],
+   "narracao": [
+    "Não compre uma airfryer antes de ver isso!",
+    "Erro número um: olhar só o preço. O certo é comparar também os litros e a potência.",
+    "Erro número dois: comprar uma pequena pra família grande. O certo, pra quatro pessoas, é quatro litros ou mais.",
+    "Erro número três: esquecer a voltagem. O certo é conferir se é a mesma da sua casa.",
+    "Manda pra quem tá querendo comprar uma! E segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "erros-vida-util",
+   "gancho": "3 ERROS QUE ACABAM COM SUA AIRFRYER",
+   "emoji": "😱",
+   "erros": [
+    {
+     "emoji": "🧱",
+     "errado": "Encostar ela na parede",
+     "certo": "Deixe 10 cm livres atrás"
+    },
+    {
+     "emoji": "🍴",
+     "errado": "Garfo de metal no cesto",
+     "certo": "Use silicone ou madeira"
+    },
+    {
+     "emoji": "💧",
+     "errado": "Guardar ainda úmida",
+     "certo": "Seque tudo antes"
+    }
+   ],
+   "narracao": [
+    "Três erros que acabam com a sua airfryer!",
+    "Erro número um: usar ela encostada na parede. O certo é deixar uns dez centímetros livres atrás.",
+    "Erro número dois: usar garfo de metal no cesto. O certo é silicone ou madeira, que não risca.",
+    "Erro número três: guardar ainda úmida. O certo é secar tudo antes.",
+    "Salva esse vídeo e manda pra quem tem airfryer! E segue o Airfryer Todo Dia!"
+   ]
+  }
+ ]
+}

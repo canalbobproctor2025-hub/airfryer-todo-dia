@@ -1,0 +1,47 @@
+{
+  "modelo": "top3",
+  "gancho": "3 DOCES DE NATAL NA AIRFRYER",
+  "emoji": "🎅",
+  "pergunta": "QUAL É O SEU PREFERIDO?",
+  "itens": [
+    {
+      "emoji": "🍞",
+      "nome": "Panetone tostado",
+      "detalhe": "Fatia quente e crocante",
+      "temperatura": 160,
+      "minutos": 4
+    },
+    {
+      "emoji": "🍌",
+      "nome": "Banana com canela",
+      "detalhe": "Cortada ao meio, com mel",
+      "temperatura": 180,
+      "minutos": 8
+    },
+    {
+      "emoji": "🍪",
+      "nome": "Biscoito de canela",
+      "detalhe": "Perfuma a casa inteira",
+      "temperatura": 160,
+      "minutos": 10
+    }
+  ],
+  "narracao": [
+    "Três doces de Natal pra fazer na airfryer!",
+    "Número três: panetone tostado. Cento e sessenta graus por quatro minutos, e ele vira outra coisa!",
+    "Número dois: banana com mel e canela. Cento e oitenta graus por oito minutos.",
+    "E o número um: biscoito de canela! Cento e sessenta graus por dez minutos, e perfuma a casa inteira.",
+    "Qual é o seu preferido? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "lote": "lote02",
+  "legenda": "🎅 3 doces de natal na airfryer!\n\n#3 🍞 Panetone tostado: 160°C por 4 min (Fatia quente e crocante)\n#2 🍌 Banana com canela: 180°C por 8 min (Cortada ao meio, com mel)\n👑 #1 🍪 Biscoito de canela: 160°C por 10 min (Perfuma a casa inteira)\n\n💬 Qual é o seu preferido? Conta aqui nos comentários!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasdecozinha #receitasrapidas #cozinhafacil #ideiasdereceitas #airfryerbrasil",
+  "audio": "audio/lote02/06-top3-doces-natal.mp3",
+  "duracoes": [
+    96,
+    256,
+    191,
+    265,
+    241
+  ]
+}

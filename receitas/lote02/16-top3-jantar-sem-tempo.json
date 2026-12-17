@@ -1,0 +1,47 @@
+{
+  "modelo": "top3",
+  "gancho": "SÓ TEM 15 MINUTOS PRO JANTAR?",
+  "emoji": "⏰",
+  "pergunta": "QUAL VAI SER HOJE?",
+  "itens": [
+    {
+      "emoji": "🐟",
+      "nome": "Tilápia com limão",
+      "detalhe": "Filés finos, bem secos",
+      "temperatura": 200,
+      "minutos": 12
+    },
+    {
+      "emoji": "🍗",
+      "nome": "Frango em cubos",
+      "detalhe": "Com páprica e alho",
+      "temperatura": 200,
+      "minutos": 15
+    },
+    {
+      "emoji": "🥟",
+      "nome": "Pastel assado",
+      "detalhe": "Massa pronta e recheio a gosto",
+      "temperatura": 190,
+      "minutos": 10
+    }
+  ],
+  "narracao": [
+    "Só tem quinze minutos pro jantar? Essas três resolvem!",
+    "Número três: tilápia com limão. Duzentos graus por doze minutos.",
+    "Número dois: frango em cubos com páprica e alho. Duzentos graus por quinze minutos.",
+    "E o número um: pastel assado com massa pronta! Cento e noventa graus por dez minutos.",
+    "Qual vai ser o jantar de hoje? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "lote": "lote02",
+  "legenda": "⏰ Só tem 15 minutos pro jantar!\n\n#3 🐟 Tilápia com limão: 200°C por 12 min (Filés finos, bem secos)\n#2 🍗 Frango em cubos: 200°C por 15 min (Com páprica e alho)\n👑 #1 🥟 Pastel assado: 190°C por 10 min (Massa pronta e recheio a gosto)\n\n💬 Qual vai ser hoje? Conta aqui nos comentários!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasdecozinha #receitasrapidas #cozinhafacil #ideiasdereceitas #airfryerbrasil",
+  "audio": "audio/lote02/16-top3-jantar-sem-tempo.mp3",
+  "duracoes": [
+    124,
+    188,
+    202,
+    212,
+    244
+  ]
+}

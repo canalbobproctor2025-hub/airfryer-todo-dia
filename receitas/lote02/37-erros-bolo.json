@@ -1,0 +1,40 @@
+{
+  "modelo": "dica",
+  "gancho": "SEU BOLO QUEIMA E FICA CRU DENTRO?",
+  "emoji": "🍰",
+  "erros": [
+    {
+      "emoji": "🔥",
+      "errado": "Assar em temperatura alta",
+      "certo": "Use 160°C, sem pressa"
+    },
+    {
+      "emoji": "🥣",
+      "errado": "Encher a forma até a borda",
+      "certo": "Só até a metade"
+    },
+    {
+      "emoji": "👀",
+      "errado": "Abrir antes da hora",
+      "certo": "Espere uns 20 minutos"
+    }
+  ],
+  "narracao": [
+    "Seu bolo queima por fora e fica cru por dentro?",
+    "Erro número um: assar com a temperatura alta. O certo é cento e sessenta graus, sem pressa.",
+    "Erro número dois: encher a forma até a borda. O certo é colocar massa só até a metade.",
+    "Erro número três: abrir antes da hora. O certo é esperar uns vinte minutos.",
+    "Salva pro próximo bolo e manda pra alguém! E segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "lote": "lote02",
+  "legenda": "🍰 Seu bolo queima e fica cru dentro!\n\n❌ Erro 1: Assar em temperatura alta\n✅ Certo: Use 160°C, sem pressa\n\n❌ Erro 2: Encher a forma até a borda\n✅ Certo: Só até a metade\n\n❌ Erro 3: Abrir antes da hora\n✅ Certo: Espere uns 20 minutos\n\n📲 Manda pra alguém que tem airfryer!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasairfryer #dicasdecozinha #cozinhainteligente #truquesdecozinha #airfryerbrasil",
+  "audio": "audio/lote02/37-erros-bolo.mp3",
+  "duracoes": [
+    104,
+    252,
+    237,
+    211,
+    229
+  ]
+}

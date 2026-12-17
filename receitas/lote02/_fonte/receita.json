@@ -1,0 +1,790 @@
+{
+ "modelo": "receita",
+ "videos": [
+  {
+   "nome": "rabanada",
+   "gancho": "RABANADA SEM FRITURA NENHUMA!",
+   "titulo": "Rabanada",
+   "emoji": "🍞",
+   "ingredientes": [
+    {
+     "emoji": "🍞",
+     "nome": "Pão amanhecido",
+     "qtd": "6 fatias"
+    },
+    {
+     "emoji": "🥛",
+     "nome": "Leite",
+     "qtd": "1 xícara"
+    },
+    {
+     "emoji": "🥚",
+     "nome": "Ovos",
+     "qtd": "2 unidades"
+    },
+    {
+     "emoji": "🍚",
+     "nome": "Açúcar",
+     "qtd": "meia xícara"
+    },
+    {
+     "emoji": "🟤",
+     "nome": "Canela",
+     "qtd": "1 colher"
+    }
+   ],
+   "passos": [
+    "Passe as fatias de pão no leite",
+    "Depois passe no ovo batido",
+    "Arrume no cesto untado, sem encostar"
+   ],
+   "temperatura": 180,
+   "minutos": 10,
+   "dica": "Vire na metade do tempo!",
+   "narracao": [
+    "Rabanada sem uma gota de fritura? Esse Natal vai ser diferente!",
+    "Separe seis fatias de pão amanhecido, uma xícara de leite, dois ovos, açúcar e canela.",
+    "Passe as fatias de pão rapidinho no leite.",
+    "Depois, passe no ovo batido.",
+    "Arrume no cesto untado, sem encostar uma na outra.",
+    "Cento e oitenta graus por dez minutos, virando na metade do tempo.",
+    "Agora é só passar no açúcar com canela! Salva pra fazer no Natal e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "lombo-natal",
+   "gancho": "LOMBO DE NATAL QUE NÃO RESSECA!",
+   "titulo": "Lombo de Natal",
+   "emoji": "🍖",
+   "ingredientes": [
+    {
+     "emoji": "🍖",
+     "nome": "Lombo suíno",
+     "qtd": "1 kg"
+    },
+    {
+     "emoji": "🍯",
+     "nome": "Mel",
+     "qtd": "2 colheres"
+    },
+    {
+     "emoji": "🟡",
+     "nome": "Mostarda",
+     "qtd": "2 colheres"
+    },
+    {
+     "emoji": "🧄",
+     "nome": "Alho",
+     "qtd": "3 dentes"
+    },
+    {
+     "emoji": "🧂",
+     "nome": "Sal",
+     "qtd": "a gosto"
+    }
+   ],
+   "passos": [
+    "Misture o mel, a mostarda, o alho e o sal",
+    "Passe na carne e deixe 2 horas na geladeira",
+    "Coloque no cesto com a gordura pra cima"
+   ],
+   "temperatura": 180,
+   "minutos": 50,
+   "dica": "Descanse 10 min antes de fatiar!",
+   "narracao": [
+    "Lombo de Natal que não resseca? É na airfryer!",
+    "Você precisa de um quilo de lombo suíno, duas colheres de mel, duas de mostarda, alho e sal.",
+    "Misture o mel, a mostarda, o alho e o sal.",
+    "Passe em toda a carne e deixe duas horas na geladeira.",
+    "Coloque no cesto com a gordura pra cima.",
+    "Cento e oitenta graus por cinquenta minutos. Confira se o centro está cozido e espere dez minutos pra fatiar.",
+    "Dourado por fora e suculento por dentro! Salva pra sua ceia e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "pao-com-ovo",
+   "gancho": "ESSE PÃO COM OVO VAI TE VICIAR!",
+   "titulo": "Pão com Ovo",
+   "emoji": "🍳",
+   "ingredientes": [
+    {
+     "emoji": "🥖",
+     "nome": "Pão francês",
+     "qtd": "2 unidades"
+    },
+    {
+     "emoji": "🥚",
+     "nome": "Ovos",
+     "qtd": "2 unidades"
+    },
+    {
+     "emoji": "🧀",
+     "nome": "Mussarela",
+     "qtd": "4 fatias"
+    },
+    {
+     "emoji": "🌿",
+     "nome": "Orégano",
+     "qtd": "a gosto"
+    },
+    {
+     "emoji": "🧂",
+     "nome": "Sal",
+     "qtd": "1 pitada"
+    }
+   ],
+   "passos": [
+    "Abra o pão por cima e tire um pouco do miolo",
+    "Forre com queijo e quebre o ovo dentro",
+    "Tempere e cubra com mais queijo"
+   ],
+   "temperatura": 170,
+   "minutos": 10,
+   "dica": "Asse até a clara ficar firme!",
+   "narracao": [
+    "Esse pão com ovo vai te viciar, já vou avisando!",
+    "Você precisa de dois pães franceses, dois ovos, quatro fatias de mussarela, orégano e sal.",
+    "Abra o pão por cima e tire um pouco do miolo.",
+    "Forre com queijo e quebre um ovo lá dentro.",
+    "Tempere e cubra com mais queijo.",
+    "Cento e setenta graus por dez minutos, até a clara ficar bem firme.",
+    "Pão crocante e queijo derretendo! Salva pro café de amanhã e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "frango-molho-agridoce",
+   "gancho": "FAÇA ISSO COM O FRANGO HOJE!",
+   "titulo": "Frango Agridoce",
+   "emoji": "🍗",
+   "ingredientes": [
+    {
+     "emoji": "🍗",
+     "nome": "Frango em cubos",
+     "qtd": "500 g"
+    },
+    {
+     "emoji": "🌽",
+     "nome": "Amido de milho",
+     "qtd": "3 colheres"
+    },
+    {
+     "emoji": "🥢",
+     "nome": "Shoyu",
+     "qtd": "3 colheres"
+    },
+    {
+     "emoji": "🍯",
+     "nome": "Mel",
+     "qtd": "2 colheres"
+    },
+    {
+     "emoji": "🧄",
+     "nome": "Alho",
+     "qtd": "2 dentes"
+    }
+   ],
+   "passos": [
+    "Passe o frango no amido até cobrir tudo",
+    "Coloque no cesto com um fio de azeite",
+    "Ferva o shoyu, o mel e o alho na panela"
+   ],
+   "temperatura": 200,
+   "minutos": 18,
+   "dica": "Junte o molho só na hora de servir!",
+   "narracao": [
+    "Faça isso com o frango hoje e me agradeça depois!",
+    "Meio quilo de frango em cubos, três colheres de amido, três de shoyu, duas de mel e dois dentes de alho.",
+    "Passe o frango no amido até cobrir tudo.",
+    "Coloque no cesto com um fio de azeite.",
+    "Enquanto assa, ferva o shoyu, o mel e o alho até engrossar.",
+    "Duzentos graus por dezoito minutos, agitando na metade do tempo.",
+    "Misture no molho e sirva na hora, crocante e brilhando! Salva essa receita e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "batata-recheada",
+   "gancho": "PEGUE UMA BATATA E FAÇA ISSO!",
+   "titulo": "Batata Recheada",
+   "emoji": "🥔",
+   "ingredientes": [
+    {
+     "emoji": "🥔",
+     "nome": "Batatas grandes",
+     "qtd": "2 unidades"
+    },
+    {
+     "emoji": "🥛",
+     "nome": "Requeijão",
+     "qtd": "4 colheres"
+    },
+    {
+     "emoji": "🍗",
+     "nome": "Frango desfiado",
+     "qtd": "1 xícara"
+    },
+    {
+     "emoji": "🧀",
+     "nome": "Mussarela",
+     "qtd": "100 g"
+    },
+    {
+     "emoji": "🌿",
+     "nome": "Cebolinha",
+     "qtd": "a gosto"
+    }
+   ],
+   "passos": [
+    "Fure a batata e embrulhe no papel alumínio",
+    "Asse a 200°C por 45 min e abra no meio",
+    "Recheie com requeijão, frango e queijo"
+   ],
+   "temperatura": 200,
+   "minutos": 5,
+   "dica": "Só pra gratinar o queijo!",
+   "narracao": [
+    "Pegue uma batata e faça isso na airfryer!",
+    "Você vai usar duas batatas grandes, requeijão, frango desfiado já cozido, mussarela e cebolinha.",
+    "Fure a batata com um garfo e embrulhe no papel alumínio.",
+    "Asse a duzentos graus por quarenta e cinco minutos e abra no meio.",
+    "Recheie com requeijão, frango e muito queijo.",
+    "Volte sem o papel, duzentos graus por cinco minutos, só pra gratinar.",
+    "Batata macia e queijo puxando! Manda pra quem ama batata e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "refeicao-completa",
+   "gancho": "ALMOÇO COMPLETO NUM CESTO SÓ!",
+   "titulo": "Almoço Completo",
+   "emoji": "🍽️",
+   "ingredientes": [
+    {
+     "emoji": "🍗",
+     "nome": "Sobrecoxa sem osso",
+     "qtd": "4 unidades"
+    },
+    {
+     "emoji": "🥔",
+     "nome": "Batata em cubos",
+     "qtd": "3 unidades"
+    },
+    {
+     "emoji": "🥕",
+     "nome": "Cenoura",
+     "qtd": "1 unidade"
+    },
+    {
+     "emoji": "🧅",
+     "nome": "Cebola",
+     "qtd": "1 unidade"
+    },
+    {
+     "emoji": "🌶️",
+     "nome": "Páprica e sal",
+     "qtd": "a gosto"
+    }
+   ],
+   "passos": [
+    "Corte os legumes em cubos pequenos",
+    "Tempere tudo com azeite, páprica e sal",
+    "Legumes embaixo e o frango por cima"
+   ],
+   "temperatura": 200,
+   "minutos": 30,
+   "dica": "Mexa os legumes na metade!",
+   "narracao": [
+    "Almoço completo num cesto só, e quase sem louça!",
+    "Quatro sobrecoxas sem osso, três batatas, uma cenoura, uma cebola, páprica e sal.",
+    "Corte os legumes em cubos pequenos.",
+    "Tempere tudo com azeite, páprica e sal.",
+    "Coloque os legumes embaixo e o frango por cima.",
+    "Duzentos graus por trinta minutos, mexendo os legumes na metade do tempo.",
+    "O caldinho do frango tempera os legumes! Salva pro almoço de amanhã e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "pudim",
+   "gancho": "PUDIM NA AIRFRYER? DÁ CERTO SIM!",
+   "titulo": "Pudim",
+   "emoji": "🍮",
+   "ingredientes": [
+    {
+     "emoji": "🥫",
+     "nome": "Leite condensado",
+     "qtd": "1 lata"
+    },
+    {
+     "emoji": "🥛",
+     "nome": "Leite",
+     "qtd": "1 lata"
+    },
+    {
+     "emoji": "🥚",
+     "nome": "Ovos",
+     "qtd": "3 unidades"
+    },
+    {
+     "emoji": "🍯",
+     "nome": "Calda de caramelo",
+     "qtd": "meia xícara"
+    }
+   ],
+   "passos": [
+    "Bata o leite condensado, o leite e os ovos",
+    "Despeje na forma já com o caramelo",
+    "Cubra bem com papel alumínio"
+   ],
+   "temperatura": 160,
+   "minutos": 45,
+   "dica": "Gele 4 horas antes de virar!",
+   "narracao": [
+    "Pudim na airfryer? Dá certo sim, e fica lisinho!",
+    "Uma lata de leite condensado, a mesma medida de leite, três ovos e calda de caramelo.",
+    "Bata o leite condensado, o leite e os ovos.",
+    "Despeje numa forma pequena já com o caramelo.",
+    "Cubra bem com papel alumínio.",
+    "Cento e sessenta graus por quarenta e cinco minutos. Depois, quatro horas na geladeira.",
+    "Desenforma e olha esse brilho! Manda pra quem ama pudim e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "coxinha-sem-massa",
+   "gancho": "COXINHA SEM MASSA E SEM FRITURA!",
+   "titulo": "Coxinha sem Massa",
+   "emoji": "🍗",
+   "ingredientes": [
+    {
+     "emoji": "🍗",
+     "nome": "Frango desfiado",
+     "qtd": "500 g"
+    },
+    {
+     "emoji": "🥛",
+     "nome": "Requeijão",
+     "qtd": "3 colheres"
+    },
+    {
+     "emoji": "🥚",
+     "nome": "Ovo batido",
+     "qtd": "1 unidade"
+    },
+    {
+     "emoji": "🍞",
+     "nome": "Farinha de rosca",
+     "qtd": "1 xícara"
+    },
+    {
+     "emoji": "🧂",
+     "nome": "Sal e cheiro-verde",
+     "qtd": "a gosto"
+    }
+   ],
+   "passos": [
+    "Misture o frango e o requeijão até dar liga",
+    "Modele as coxinhas com as mãos",
+    "Passe no ovo e na farinha de rosca"
+   ],
+   "temperatura": 200,
+   "minutos": 12,
+   "dica": "Borrife azeite pra dourar!",
+   "narracao": [
+    "Coxinha sem massa e sem fritura, você precisa provar!",
+    "Meio quilo de frango cozido e desfiado, três colheres de requeijão, um ovo, farinha de rosca e temperos.",
+    "Misture o frango e o requeijão até dar liga.",
+    "Modele as coxinhas com as mãos.",
+    "Passe no ovo e depois na farinha de rosca.",
+    "Duzentos graus por doze minutos, com um pouquinho de azeite por cima.",
+    "É só recheio, do começo ao fim! Salva pra fazer depois e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "pao-que-puxa-queijo",
+   "gancho": "O PÃO QUE PUXA QUEIJO!",
+   "titulo": "Pão Recheado",
+   "emoji": "🥖",
+   "ingredientes": [
+    {
+     "emoji": "🥖",
+     "nome": "Pão italiano",
+     "qtd": "1 pequeno"
+    },
+    {
+     "emoji": "🧀",
+     "nome": "Mussarela",
+     "qtd": "200 g"
+    },
+    {
+     "emoji": "🧈",
+     "nome": "Manteiga",
+     "qtd": "2 colheres"
+    },
+    {
+     "emoji": "🥓",
+     "nome": "Bacon frito",
+     "qtd": "meia xícara"
+    },
+    {
+     "emoji": "🌿",
+     "nome": "Salsinha",
+     "qtd": "a gosto"
+    }
+   ],
+   "passos": [
+    "Corte o pão em xadrez sem ir até o fundo",
+    "Encaixe o queijo e o bacon nos cortes",
+    "Pincele a manteiga com a salsinha"
+   ],
+   "temperatura": 170,
+   "minutos": 10,
+   "dica": "Sirva na hora, bem quentinho!",
+   "narracao": [
+    "Esse pão que puxa queijo some da mesa em dois minutos!",
+    "Um pão italiano pequeno, duzentos gramas de mussarela, manteiga, bacon já frito e salsinha.",
+    "Corte o pão em xadrez, sem ir até o fundo.",
+    "Encaixe o queijo e o bacon nos cortes.",
+    "Pincele a manteiga com a salsinha.",
+    "Cento e setenta graus por dez minutos, até o queijo derreter todo.",
+    "Puxa um pedaço e vem queijo junto! Marca quem vai dividir com você e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "nuggets-caseiros",
+   "gancho": "NUNCA MAIS COMPRE NUGGETS!",
+   "titulo": "Nuggets Caseiros",
+   "emoji": "🍗",
+   "ingredientes": [
+    {
+     "emoji": "🍗",
+     "nome": "Peito de frango",
+     "qtd": "500 g"
+    },
+    {
+     "emoji": "🥚",
+     "nome": "Ovo",
+     "qtd": "1 unidade"
+    },
+    {
+     "emoji": "🍞",
+     "nome": "Farinha de rosca",
+     "qtd": "1 xícara"
+    },
+    {
+     "emoji": "🧂",
+     "nome": "Sal e alho",
+     "qtd": "a gosto"
+    }
+   ],
+   "passos": [
+    "Triture o frango com o sal e o alho",
+    "Modele os nuggets com a mão molhada",
+    "Passe no ovo e na farinha de rosca"
+   ],
+   "temperatura": 200,
+   "minutos": 15,
+   "dica": "Vire na metade do tempo!",
+   "narracao": [
+    "Depois dessa receita, você nunca mais compra nuggets!",
+    "Só quatro coisas: meio quilo de peito de frango, um ovo, farinha de rosca e temperos.",
+    "Triture o frango com o sal e o alho.",
+    "Modele os nuggets com a mão molhada, que não gruda.",
+    "Passe no ovo e na farinha de rosca.",
+    "Duzentos graus por quinze minutos, virando na metade do tempo.",
+    "Crocante, e você sabe tudo que tem dentro! Salva pro lanche das crianças e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "brownie",
+   "gancho": "BROWNIE MOLHADINHO NA AIRFRYER!",
+   "titulo": "Brownie",
+   "emoji": "🍫",
+   "ingredientes": [
+    {
+     "emoji": "🥚",
+     "nome": "Ovos",
+     "qtd": "2 unidades"
+    },
+    {
+     "emoji": "🍫",
+     "nome": "Chocolate em pó",
+     "qtd": "meia xícara"
+    },
+    {
+     "emoji": "🍚",
+     "nome": "Açúcar",
+     "qtd": "meia xícara"
+    },
+    {
+     "emoji": "🧈",
+     "nome": "Manteiga derretida",
+     "qtd": "100 g"
+    },
+    {
+     "emoji": "🌾",
+     "nome": "Farinha de trigo",
+     "qtd": "meia xícara"
+    }
+   ],
+   "passos": [
+    "Misture os ovos, o açúcar e a manteiga",
+    "Junte o chocolate e a farinha, sem bater",
+    "Despeje numa forma pequena untada"
+   ],
+   "temperatura": 160,
+   "minutos": 22,
+   "dica": "O meio deve ficar úmido!",
+   "narracao": [
+    "Brownie molhadinho na airfryer, com a casquinha perfeita!",
+    "Dois ovos, meia xícara de chocolate em pó, meia de açúcar, cem gramas de manteiga e meia xícara de farinha.",
+    "Misture os ovos, o açúcar e a manteiga derretida.",
+    "Junte o chocolate e a farinha, sem bater muito.",
+    "Despeje numa forma pequena untada.",
+    "Cento e sessenta graus por vinte e dois minutos. O meio tem que ficar úmido.",
+    "Espere esfriar um pouquinho e se joga! Manda pra quem é chocólatra e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "espetinho-carne-moida",
+   "gancho": "ESPETINHO SEM CHURRASQUEIRA!",
+   "titulo": "Espetinho",
+   "emoji": "🍢",
+   "ingredientes": [
+    {
+     "emoji": "🥩",
+     "nome": "Carne moída",
+     "qtd": "500 g"
+    },
+    {
+     "emoji": "🧅",
+     "nome": "Cebola ralada",
+     "qtd": "1 unidade"
+    },
+    {
+     "emoji": "🌿",
+     "nome": "Salsinha picada",
+     "qtd": "meia xícara"
+    },
+    {
+     "emoji": "🌶️",
+     "nome": "Cominho",
+     "qtd": "1 colherzinha"
+    },
+    {
+     "emoji": "🧂",
+     "nome": "Sal",
+     "qtd": "a gosto"
+    }
+   ],
+   "passos": [
+    "Misture a carne com todos os temperos",
+    "Aperte a carne em volta dos palitos",
+    "Arrume no cesto sem encostar"
+   ],
+   "temperatura": 200,
+   "minutos": 15,
+   "dica": "Molhe os palitos antes de usar!",
+   "narracao": [
+    "Espetinho de carne moída, sem acender a churrasqueira!",
+    "Meio quilo de carne moída, uma cebola ralada, salsinha picada, cominho e sal.",
+    "Misture a carne com todos os temperos.",
+    "Aperte bem a carne em volta dos palitos molhados.",
+    "Arrume no cesto, sem encostar um no outro.",
+    "Duzentos graus por quinze minutos, virando na metade, até cozinhar por dentro.",
+    "Com limão por cima fica demais! Salva pro fim de semana e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "bolinha-de-queijo",
+   "gancho": "BOLINHA DE QUEIJO QUE NÃO VAZA!",
+   "titulo": "Bolinha de Queijo",
+   "emoji": "🧀",
+   "ingredientes": [
+    {
+     "emoji": "🧀",
+     "nome": "Mussarela ralada",
+     "qtd": "300 g"
+    },
+    {
+     "emoji": "🥚",
+     "nome": "Ovos",
+     "qtd": "2 unidades"
+    },
+    {
+     "emoji": "🌾",
+     "nome": "Farinha de trigo",
+     "qtd": "4 colheres"
+    },
+    {
+     "emoji": "🍞",
+     "nome": "Farinha de rosca",
+     "qtd": "1 xícara"
+    }
+   ],
+   "passos": [
+    "Misture o queijo, um ovo e o trigo",
+    "Faça bolinhas e passe no ovo e na farinha",
+    "Deixe 30 minutos no congelador"
+   ],
+   "temperatura": 200,
+   "minutos": 8,
+   "dica": "O congelador evita que vaze!",
+   "narracao": [
+    "Bolinha de queijo sem óleo, e com um truque pra não vazar!",
+    "Trezentos gramas de mussarela ralada, dois ovos, quatro colheres de trigo e farinha de rosca.",
+    "Misture o queijo, um ovo e a farinha de trigo.",
+    "Faça bolinhas e passe no outro ovo e na farinha de rosca.",
+    "Agora o truque: trinta minutos no congelador.",
+    "Duzentos graus por oito minutos, direto do congelador.",
+    "Crocante por fora e derretendo por dentro! Salva pra próxima festa e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "torta-liquidificador",
+   "gancho": "TORTA DE LIQUIDIFICADOR NA AIRFRYER!",
+   "titulo": "Torta de Frango",
+   "emoji": "🥧",
+   "ingredientes": [
+    {
+     "emoji": "🥚",
+     "nome": "Ovos",
+     "qtd": "3 unidades"
+    },
+    {
+     "emoji": "🥛",
+     "nome": "Leite",
+     "qtd": "1 xícara"
+    },
+    {
+     "emoji": "🫒",
+     "nome": "Óleo",
+     "qtd": "meia xícara"
+    },
+    {
+     "emoji": "🌾",
+     "nome": "Farinha c/ fermento",
+     "qtd": "1 xíc. e meia"
+    },
+    {
+     "emoji": "🍗",
+     "nome": "Frango refogado",
+     "qtd": "2 xícaras"
+    }
+   ],
+   "passos": [
+    "Bata os ovos, o leite, o óleo e a farinha",
+    "Coloque metade da massa na forma untada",
+    "Espalhe o frango e cubra com o resto"
+   ],
+   "temperatura": 160,
+   "minutos": 35,
+   "dica": "O palito tem que sair seco!",
+   "narracao": [
+    "Torta de liquidificador na airfryer, e sem ligar o forno!",
+    "Três ovos, uma xícara de leite, meia de óleo, uma xícara e meia de farinha com fermento e frango refogado.",
+    "Bata os ovos, o leite, o óleo e a farinha.",
+    "Coloque metade da massa numa forma untada.",
+    "Espalhe o frango e cubra com o resto da massa.",
+    "Cento e sessenta graus por trinta e cinco minutos, até o palito sair seco.",
+    "Fofinha e bem recheada! Salva pro lanche da tarde e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "camarao-alho",
+   "gancho": "CAMARÃO PRONTO EM 8 MINUTOS!",
+   "titulo": "Camarão ao Alho",
+   "emoji": "🍤",
+   "ingredientes": [
+    {
+     "emoji": "🍤",
+     "nome": "Camarão limpo",
+     "qtd": "500 g"
+    },
+    {
+     "emoji": "🧄",
+     "nome": "Alho picado",
+     "qtd": "4 dentes"
+    },
+    {
+     "emoji": "🫒",
+     "nome": "Azeite",
+     "qtd": "2 colheres"
+    },
+    {
+     "emoji": "🍋",
+     "nome": "Limão",
+     "qtd": "1 unidade"
+    },
+    {
+     "emoji": "🧂",
+     "nome": "Sal",
+     "qtd": "a gosto"
+    }
+   ],
+   "passos": [
+    "Seque bem o camarão com papel",
+    "Misture com o alho, o azeite e o sal",
+    "Espalhe no cesto numa camada só"
+   ],
+   "temperatura": 200,
+   "minutos": 8,
+   "dica": "Passou do tempo, fica borrachudo!",
+   "narracao": [
+    "Camarão pronto em oito minutos, com cara de restaurante!",
+    "Meio quilo de camarão limpo, quatro dentes de alho, duas colheres de azeite, limão e sal.",
+    "Seque bem o camarão com papel.",
+    "Misture com o alho, o azeite e o sal.",
+    "Espalhe no cesto, numa camada só.",
+    "Duzentos graus por oito minutos. Se passar do tempo, fica borrachudo!",
+    "Finaliza com limão e serve na hora! Salva pra virada do ano e segue o Airfryer Todo Dia!"
+   ]
+  },
+  {
+   "nome": "cookie",
+   "gancho": "COOKIE QUENTINHO EM 10 MINUTOS!",
+   "titulo": "Cookie",
+   "emoji": "🍪",
+   "ingredientes": [
+    {
+     "emoji": "🧈",
+     "nome": "Manteiga mole",
+     "qtd": "100 g"
+    },
+    {
+     "emoji": "🟤",
+     "nome": "Açúcar mascavo",
+     "qtd": "meia xícara"
+    },
+    {
+     "emoji": "🥚",
+     "nome": "Ovo",
+     "qtd": "1 unidade"
+    },
+    {
+     "emoji": "🌾",
+     "nome": "Farinha c/ fermento",
+     "qtd": "1 xíc. e meia"
+    },
+    {
+     "emoji": "🍫",
+     "nome": "Gotas de chocolate",
+     "qtd": "1 xícara"
+    }
+   ],
+   "passos": [
+    "Misture a manteiga, o açúcar e o ovo",
+    "Junte a farinha e o chocolate",
+    "Faça bolinhas e coloque no papel manteiga"
+   ],
+   "temperatura": 160,
+   "minutos": 10,
+   "dica": "Sai mole e firma quando esfria!",
+   "narracao": [
+    "Cookie quentinho em dez minutos, a qualquer hora!",
+    "Cem gramas de manteiga, meia xícara de açúcar mascavo, um ovo, uma xícara e meia de farinha com fermento e gotas de chocolate.",
+    "Misture a manteiga, o açúcar e o ovo.",
+    "Junte a farinha e as gotas de chocolate.",
+    "Faça bolinhas e coloque no papel manteiga, com espaço entre elas.",
+    "Cento e sessenta graus por dez minutos. Ele sai mole e firma quando esfria.",
+    "Casquinha por fora e macio por dentro! Manda pra quem faria agora e segue o Airfryer Todo Dia!"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+  "modelo": "dica",
+  "gancho": "VOCÊ USA 200 GRAUS PRA TUDO?",
+  "emoji": "🔥",
+  "erros": [
+    {
+      "emoji": "🍰",
+      "errado": "Usar 200°C pra tudo",
+      "certo": "Bolos e doces: 160°C"
+    },
+    {
+      "emoji": "⏰",
+      "errado": "Confiar só no tempo",
+      "certo": "Olhe antes de acabar"
+    },
+    {
+      "emoji": "🧊",
+      "errado": "Começar com ela fria",
+      "certo": "Aqueça 3 minutos antes"
+    }
+  ],
+  "narracao": [
+    "Você usa duzentos graus pra tudo? Então olha isso!",
+    "Erro número um: usar duzentos graus pra tudo. O certo é assar bolos e doces a cento e sessenta.",
+    "Erro número dois: confiar só no tempo da receita. O certo é olhar antes de acabar, porque cada airfryer é diferente.",
+    "Erro número três: começar com ela fria. O certo é aquecer por três minutos antes.",
+    "Salva pra não esquecer e manda pra quem tem airfryer! E segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "lote": "lote02",
+  "legenda": "🔥 Você usa 200 graus pra tudo!\n\n❌ Erro 1: Usar 200°C pra tudo\n✅ Certo: Bolos e doces: 160°C\n\n❌ Erro 2: Confiar só no tempo\n✅ Certo: Olhe antes de acabar\n\n❌ Erro 3: Começar com ela fria\n✅ Certo: Aqueça 3 minutos antes\n\n📲 Manda pra alguém que tem airfryer!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasairfryer #dicasdecozinha #cozinhainteligente #truquesdecozinha #airfryerbrasil",
+  "audio": "audio/lote02/14-erros-temperatura.mp3",
+  "duracoes": [
+    138,
+    243,
+    297,
+    214,
+    246
+  ]
+}

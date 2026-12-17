@@ -1,0 +1,28 @@
+{
+  "modelo": "antesdepois",
+  "gancho": "MILHO ASSADO COM GOSTO DE PRAIA!",
+  "emoji": "🌽",
+  "antes": "Espiga com manteiga e sal",
+  "depois": "Tostadinho e macio!",
+  "temperatura": 200,
+  "minutos": 15,
+  "dica": "Vire as espigas na metade!",
+  "narracao": [
+    "Milho assado com gosto de praia, sem sair de casa!",
+    "Antes: a espiga crua, com manteiga e sal.",
+    "Duzentos graus por quinze minutos, virando na metade do tempo.",
+    "Depois: tostadinho por fora e macio por dentro!",
+    "Manda pra quem ama milho e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "lote": "lote02",
+  "legenda": "🌽 Milho assado com gosto de praia!\n\n⬅️ Antes: Espiga com manteiga e sal\n🔥 Airfryer a 200°C por 15 minutos\n➡️ Depois: Tostadinho e macio!\n\n💡 Vire as espigas na metade!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #antesedepois #crocante #semoleo #receitasaudavel #airfryerbrasil",
+  "audio": "audio/lote02/13-antes-depois-milho.mp3",
+  "duracoes": [
+    127,
+    93,
+    149,
+    141,
+    177
+  ]
+}

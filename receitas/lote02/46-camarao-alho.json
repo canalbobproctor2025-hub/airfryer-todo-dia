@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "CAMARÃO PRONTO EM 8 MINUTOS!",
+  "titulo": "Camarão ao Alho",
+  "emoji": "🍤",
+  "ingredientes": [
+    {
+      "emoji": "🍤",
+      "nome": "Camarão limpo",
+      "qtd": "500 g"
+    },
+    {
+      "emoji": "🧄",
+      "nome": "Alho picado",
+      "qtd": "4 dentes"
+    },
+    {
+      "emoji": "🫒",
+      "nome": "Azeite",
+      "qtd": "2 colheres"
+    },
+    {
+      "emoji": "🍋",
+      "nome": "Limão",
+      "qtd": "1 unidade"
+    },
+    {
+      "emoji": "🧂",
+      "nome": "Sal",
+      "qtd": "a gosto"
+    }
+  ],
+  "passos": [
+    "Seque bem o camarão com papel",
+    "Misture com o alho, o azeite e o sal",
+    "Espalhe no cesto numa camada só"
+  ],
+  "temperatura": 200,
+  "minutos": 8,
+  "dica": "Passou do tempo, fica borrachudo!",
+  "narracao": [
+    "Camarão pronto em oito minutos, com cara de restaurante!",
+    "Meio quilo de camarão limpo, quatro dentes de alho, duas colheres de azeite, limão e sal.",
+    "Seque bem o camarão com papel.",
+    "Misture com o alho, o azeite e o sal.",
+    "Espalhe no cesto, numa camada só.",
+    "Duzentos graus por oito minutos. Se passar do tempo, fica borrachudo!",
+    "Finaliza com limão e serve na hora! Salva pra virada do ano e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "lote": "lote02",
+  "legenda": "🍤 Camarão pronto em 8 minutos! Receita completa 👇\n\n🛒 Ingredientes:\n• Camarão limpo: 500 g\n• Alho picado: 4 dentes\n• Azeite: 2 colheres\n• Limão: 1 unidade\n• Sal: a gosto\n\n👩‍🍳 Modo de preparo:\n1. Seque bem o camarão com papel\n2. Misture com o alho, o azeite e o sal\n3. Espalhe no cesto numa camada só\n4. Airfryer a 200°C por 8 minutos\n\n💡 Passou do tempo, fica borrachudo!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura",
+  "audio": "audio/lote02/46-camarao-alho.mp3",
+  "duracoes": [
+    131,
+    227,
+    76,
+    87,
+    90,
+    170,
+    259
+  ]
+}

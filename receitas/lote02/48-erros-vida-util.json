@@ -1,0 +1,40 @@
+{
+  "modelo": "dica",
+  "gancho": "3 ERROS QUE ACABAM COM SUA AIRFRYER",
+  "emoji": "😱",
+  "erros": [
+    {
+      "emoji": "🧱",
+      "errado": "Encostar ela na parede",
+      "certo": "Deixe 10 cm livres atrás"
+    },
+    {
+      "emoji": "🍴",
+      "errado": "Garfo de metal no cesto",
+      "certo": "Use silicone ou madeira"
+    },
+    {
+      "emoji": "💧",
+      "errado": "Guardar ainda úmida",
+      "certo": "Seque tudo antes"
+    }
+  ],
+  "narracao": [
+    "Três erros que acabam com a sua airfryer!",
+    "Erro número um: usar ela encostada na parede. O certo é deixar uns dez centímetros livres atrás.",
+    "Erro número dois: usar garfo de metal no cesto. O certo é silicone ou madeira, que não risca.",
+    "Erro número três: guardar ainda úmida. O certo é secar tudo antes.",
+    "Salva esse vídeo e manda pra quem tem airfryer! E segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "lote": "lote02",
+  "legenda": "😱 3 erros que acabam com sua airfryer!\n\n❌ Erro 1: Encostar ela na parede\n✅ Certo: Deixe 10 cm livres atrás\n\n❌ Erro 2: Garfo de metal no cesto\n✅ Certo: Use silicone ou madeira\n\n❌ Erro 3: Guardar ainda úmida\n✅ Certo: Seque tudo antes\n\n📲 Manda pra alguém que tem airfryer!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasairfryer #dicasdecozinha #cozinhainteligente #truquesdecozinha #airfryerbrasil",
+  "audio": "audio/lote02/48-erros-vida-util.mp3",
+  "duracoes": [
+    92,
+    237,
+    256,
+    195,
+    234
+  ]
+}

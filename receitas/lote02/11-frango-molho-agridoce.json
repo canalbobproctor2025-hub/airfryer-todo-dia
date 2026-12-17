@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "FAÇA ISSO COM O FRANGO HOJE!",
+  "titulo": "Frango Agridoce",
+  "emoji": "🍗",
+  "ingredientes": [
+    {
+      "emoji": "🍗",
+      "nome": "Frango em cubos",
+      "qtd": "500 g"
+    },
+    {
+      "emoji": "🌽",
+      "nome": "Amido de milho",
+      "qtd": "3 colheres"
+    },
+    {
+      "emoji": "🥢",
+      "nome": "Shoyu",
+      "qtd": "3 colheres"
+    },
+    {
+      "emoji": "🍯",
+      "nome": "Mel",
+      "qtd": "2 colheres"
+    },
+    {
+      "emoji": "🧄",
+      "nome": "Alho",
+      "qtd": "2 dentes"
+    }
+  ],
+  "passos": [
+    "Passe o frango no amido até cobrir tudo",
+    "Coloque no cesto com um fio de azeite",
+    "Ferva o shoyu, o mel e o alho na panela"
+  ],
+  "temperatura": 200,
+  "minutos": 18,
+  "dica": "Junte o molho só na hora de servir!",
+  "narracao": [
+    "Faça isso com o frango hoje e me agradeça depois!",
+    "Meio quilo de frango em cubos, três colheres de amido, três de shoyu, duas de mel e dois dentes de alho.",
+    "Passe o frango no amido até cobrir tudo.",
+    "Coloque no cesto com um fio de azeite.",
+    "Enquanto assa, ferva o shoyu, o mel e o alho até engrossar.",
+    "Duzentos graus por dezoito minutos, agitando na metade do tempo.",
+    "Misture no molho e sirva na hora, crocante e brilhando! Salva essa receita e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "lote": "lote02",
+  "legenda": "🍗 Faça isso com o frango hoje! Receita completa 👇\n\n🛒 Ingredientes:\n• Frango em cubos: 500 g\n• Amido de milho: 3 colheres\n• Shoyu: 3 colheres\n• Mel: 2 colheres\n• Alho: 2 dentes\n\n👩‍🍳 Modo de preparo:\n1. Passe o frango no amido até cobrir tudo\n2. Coloque no cesto com um fio de azeite\n3. Ferva o shoyu, o mel e o alho na panela\n4. Airfryer a 200°C por 18 minutos\n\n💡 Junte o molho só na hora de servir!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura",
+  "audio": "audio/lote02/11-frango-molho-agridoce.mp3",
+  "duracoes": [
+    133,
+    258,
+    87,
+    85,
+    163,
+    170,
+    295
+  ]
+}

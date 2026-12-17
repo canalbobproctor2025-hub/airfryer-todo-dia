@@ -1,0 +1,47 @@
+{
+  "modelo": "top3",
+  "gancho": "3 CAFÉS DA MANHÃ SEM SUJAR PANELA",
+  "emoji": "☕",
+  "pergunta": "QUAL É PRA AMANHÃ?",
+  "itens": [
+    {
+      "emoji": "🥣",
+      "nome": "Granola caseira",
+      "detalhe": "Aveia, mel e castanhas",
+      "temperatura": 150,
+      "minutos": 12
+    },
+    {
+      "emoji": "🍞",
+      "nome": "Pão na chapa",
+      "detalhe": "Com manteiga, sem chapa!",
+      "temperatura": 180,
+      "minutos": 4
+    },
+    {
+      "emoji": "🧀",
+      "nome": "Pão gratinado",
+      "detalhe": "Queijo dourado por cima",
+      "temperatura": 180,
+      "minutos": 6
+    }
+  ],
+  "narracao": [
+    "Três cafés da manhã sem sujar nenhuma panela!",
+    "Número três: granola caseira. Cento e cinquenta graus por doze minutos, mexendo na metade.",
+    "Número dois: pão na chapa, sem chapa! Com manteiga, cento e oitenta graus por quatro minutos.",
+    "E o número um: pão gratinado com queijo! Cento e oitenta graus por seis minutos.",
+    "Qual você vai fazer amanhã? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "lote": "lote02",
+  "legenda": "☕ 3 cafés da manhã sem sujar panela!\n\n#3 🥣 Granola caseira: 150°C por 12 min (Aveia, mel e castanhas)\n#2 🍞 Pão na chapa: 180°C por 4 min (Com manteiga, sem chapa!)\n👑 #1 🧀 Pão gratinado: 180°C por 6 min (Queijo dourado por cima)\n\n💬 Qual é pra amanhã? Conta aqui nos comentários!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasdecozinha #receitasrapidas #cozinhafacil #ideiasdereceitas #airfryerbrasil",
+  "audio": "audio/lote02/28-top3-cafe-da-manha.mp3",
+  "duracoes": [
+    106,
+    230,
+    238,
+    208,
+    237
+  ]
+}

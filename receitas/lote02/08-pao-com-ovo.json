@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "ESSE PÃO COM OVO VAI TE VICIAR!",
+  "titulo": "Pão com Ovo",
+  "emoji": "🍳",
+  "ingredientes": [
+    {
+      "emoji": "🥖",
+      "nome": "Pão francês",
+      "qtd": "2 unidades"
+    },
+    {
+      "emoji": "🥚",
+      "nome": "Ovos",
+      "qtd": "2 unidades"
+    },
+    {
+      "emoji": "🧀",
+      "nome": "Mussarela",
+      "qtd": "4 fatias"
+    },
+    {
+      "emoji": "🌿",
+      "nome": "Orégano",
+      "qtd": "a gosto"
+    },
+    {
+      "emoji": "🧂",
+      "nome": "Sal",
+      "qtd": "1 pitada"
+    }
+  ],
+  "passos": [
+    "Abra o pão por cima e tire um pouco do miolo",
+    "Forre com queijo e quebre o ovo dentro",
+    "Tempere e cubra com mais queijo"
+  ],
+  "temperatura": 170,
+  "minutos": 10,
+  "dica": "Asse até a clara ficar firme!",
+  "narracao": [
+    "Esse pão com ovo vai te viciar, já vou avisando!",
+    "Você precisa de dois pães franceses, dois ovos, quatro fatias de mussarela, orégano e sal.",
+    "Abra o pão por cima e tire um pouco do miolo.",
+    "Forre com queijo e quebre um ovo lá dentro.",
+    "Tempere e cubra com mais queijo.",
+    "Cento e setenta graus por dez minutos, até a clara ficar bem firme.",
+    "Pão crocante e queijo derretendo! Salva pro café de amanhã e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "lote": "lote02",
+  "legenda": "🍳 Esse pão com ovo vai te viciar! Receita completa 👇\n\n🛒 Ingredientes:\n• Pão francês: 2 unidades\n• Ovos: 2 unidades\n• Mussarela: 4 fatias\n• Orégano: a gosto\n• Sal: 1 pitada\n\n👩‍🍳 Modo de preparo:\n1. Abra o pão por cima e tire um pouco do miolo\n2. Forre com queijo e quebre o ovo dentro\n3. Tempere e cubra com mais queijo\n4. Airfryer a 170°C por 10 minutos\n\n💡 Asse até a clara ficar firme!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura",
+  "audio": "audio/lote02/08-pao-com-ovo.mp3",
+  "duracoes": [
+    119,
+    233,
+    102,
+    94,
+    83,
+    185,
+    280
+  ]
+}

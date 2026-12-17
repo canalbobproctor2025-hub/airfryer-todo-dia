@@ -1,0 +1,40 @@
+{
+  "modelo": "dica",
+  "gancho": "LEGUME MOLE? NUNCA MAIS!",
+  "emoji": "🥦",
+  "erros": [
+    {
+      "emoji": "🔪",
+      "errado": "Cada pedaço de um tamanho",
+      "certo": "Corte todos iguais"
+    },
+    {
+      "emoji": "💦",
+      "errado": "Lavar e assar na hora",
+      "certo": "Seque muito bem antes"
+    },
+    {
+      "emoji": "🥕",
+      "errado": "Misturar duros e macios",
+      "certo": "Cenoura antes, abobrinha depois"
+    }
+  ],
+  "narracao": [
+    "Legume mole na airfryer? Nunca mais!",
+    "Erro número um: cortar cada pedaço de um tamanho. O certo é deixar todos iguais.",
+    "Erro número dois: lavar e colocar na hora. O certo é secar muito bem antes.",
+    "Erro número três: misturar duros e macios. O certo é começar com a cenoura e colocar a abobrinha depois.",
+    "Salva pro almoço de amanhã e manda pra alguém! E segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "lote": "lote02",
+  "legenda": "🥦 Legume mole? nunca mais!\n\n❌ Erro 1: Cada pedaço de um tamanho\n✅ Certo: Corte todos iguais\n\n❌ Erro 2: Lavar e assar na hora\n✅ Certo: Seque muito bem antes\n\n❌ Erro 3: Misturar duros e macios\n✅ Certo: Cenoura antes, abobrinha depois\n\n📲 Manda pra alguém que tem airfryer!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasairfryer #dicasdecozinha #cozinhainteligente #truquesdecozinha #airfryerbrasil",
+  "audio": "audio/lote02/33-erros-legumes.mp3",
+  "duracoes": [
+    114,
+    220,
+    198,
+    261,
+    231
+  ]
+}

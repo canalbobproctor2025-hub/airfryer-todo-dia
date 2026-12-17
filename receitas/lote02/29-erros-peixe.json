@@ -1,0 +1,40 @@
+{
+  "modelo": "dica",
+  "gancho": "POR QUE SEU PEIXE DESMANCHA?",
+  "emoji": "🐟",
+  "erros": [
+    {
+      "emoji": "💧",
+      "errado": "Colocar o peixe molhado",
+      "certo": "Seque bem os dois lados"
+    },
+    {
+      "emoji": "🔄",
+      "errado": "Virar toda hora",
+      "certo": "Vire uma vez só, ou nenhuma"
+    },
+    {
+      "emoji": "🧺",
+      "errado": "Cesto sem untar",
+      "certo": "Passe azeite no cesto antes"
+    }
+  ],
+  "narracao": [
+    "Por que seu peixe desmancha na airfryer?",
+    "Erro número um: colocar o peixe molhado. O certo é secar bem os dois lados.",
+    "Erro número dois: ficar virando toda hora. O certo é virar uma vez só, ou nem virar.",
+    "Erro número três: não untar o cesto. O certo é passar um pouco de azeite antes.",
+    "Salva pro próximo peixe e manda pra alguém! E segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "lote": "lote02",
+  "legenda": "🐟 Por que seu peixe desmancha!\n\n❌ Erro 1: Colocar o peixe molhado\n✅ Certo: Seque bem os dois lados\n\n❌ Erro 2: Virar toda hora\n✅ Certo: Vire uma vez só, ou nenhuma\n\n❌ Erro 3: Cesto sem untar\n✅ Certo: Passe azeite no cesto antes\n\n📲 Manda pra alguém que tem airfryer!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasairfryer #dicasdecozinha #cozinhainteligente #truquesdecozinha #airfryerbrasil",
+  "audio": "audio/lote02/29-erros-peixe.mp3",
+  "duracoes": [
+    76,
+    193,
+    223,
+    201,
+    226
+  ]
+}

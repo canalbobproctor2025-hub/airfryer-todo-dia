@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "TORTA DE LIQUIDIFICADOR NA AIRFRYER!",
+  "titulo": "Torta de Frango",
+  "emoji": "🥧",
+  "ingredientes": [
+    {
+      "emoji": "🥚",
+      "nome": "Ovos",
+      "qtd": "3 unidades"
+    },
+    {
+      "emoji": "🥛",
+      "nome": "Leite",
+      "qtd": "1 xícara"
+    },
+    {
+      "emoji": "🫒",
+      "nome": "Óleo",
+      "qtd": "meia xícara"
+    },
+    {
+      "emoji": "🌾",
+      "nome": "Farinha c/ fermento",
+      "qtd": "1 xíc. e meia"
+    },
+    {
+      "emoji": "🍗",
+      "nome": "Frango refogado",
+      "qtd": "2 xícaras"
+    }
+  ],
+  "passos": [
+    "Bata os ovos, o leite, o óleo e a farinha",
+    "Coloque metade da massa na forma untada",
+    "Espalhe o frango e cubra com o resto"
+  ],
+  "temperatura": 160,
+  "minutos": 35,
+  "dica": "O palito tem que sair seco!",
+  "narracao": [
+    "Torta de liquidificador na airfryer, e sem ligar o forno!",
+    "Três ovos, uma xícara de leite, meia de óleo, uma xícara e meia de farinha com fermento e frango refogado.",
+    "Bata os ovos, o leite, o óleo e a farinha.",
+    "Coloque metade da massa numa forma untada.",
+    "Espalhe o frango e cubra com o resto da massa.",
+    "Cento e sessenta graus por trinta e cinco minutos, até o palito sair seco.",
+    "Fofinha e bem recheada! Salva pro lanche da tarde e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "lote": "lote02",
+  "legenda": "🥧 Torta de liquidificador na airfryer! Receita completa 👇\n\n🛒 Ingredientes:\n• Ovos: 3 unidades\n• Leite: 1 xícara\n• Óleo: meia xícara\n• Farinha c/ fermento: 1 xíc. e meia\n• Frango refogado: 2 xícaras\n\n👩‍🍳 Modo de preparo:\n1. Bata os ovos, o leite, o óleo e a farinha\n2. Coloque metade da massa na forma untada\n3. Espalhe o frango e cubra com o resto\n4. Airfryer a 160°C por 35 minutos\n\n💡 O palito tem que sair seco!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura",
+  "audio": "audio/lote02/43-torta-liquidificador.mp3",
+  "duracoes": [
+    160,
+    273,
+    84,
+    91,
+    98,
+    179,
+    252
+  ]
+}

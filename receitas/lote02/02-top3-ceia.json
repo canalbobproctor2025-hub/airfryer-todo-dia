@@ -1,0 +1,47 @@
+{
+  "modelo": "top3",
+  "gancho": "3 ACOMPANHAMENTOS PRA CEIA DE NATAL",
+  "emoji": "🎄",
+  "pergunta": "QUAL VAI PRA SUA CEIA?",
+  "itens": [
+    {
+      "emoji": "🍍",
+      "nome": "Abacaxi com canela",
+      "detalhe": "Combina com as carnes",
+      "temperatura": 200,
+      "minutos": 10
+    },
+    {
+      "emoji": "🫛",
+      "nome": "Vagem com alho",
+      "detalhe": "Verdinha e crocante",
+      "temperatura": 190,
+      "minutos": 10
+    },
+    {
+      "emoji": "🥔",
+      "nome": "Batata ao alecrim",
+      "detalhe": "Cortada ao meio, com azeite",
+      "temperatura": 200,
+      "minutos": 25
+    }
+  ],
+  "narracao": [
+    "Três acompanhamentos pra ceia de Natal, todos na airfryer!",
+    "Número três: abacaxi com canela. Duzentos graus por dez minutos, e combina com qualquer carne.",
+    "Número dois: vagem com alho. Cento e noventa graus por dez minutos, verdinha e crocante.",
+    "E o número um: batata ao alecrim! Cortada ao meio, duzentos graus por vinte e cinco minutos.",
+    "Qual deles vai pra sua ceia? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "lote": "lote02",
+  "legenda": "🎄 3 acompanhamentos pra ceia de natal!\n\n#3 🍍 Abacaxi com canela: 200°C por 10 min (Combina com as carnes)\n#2 🫛 Vagem com alho: 190°C por 10 min (Verdinha e crocante)\n👑 #1 🥔 Batata ao alecrim: 200°C por 25 min (Cortada ao meio, com azeite)\n\n💬 Qual vai pra sua ceia? Conta aqui nos comentários!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasdecozinha #receitasrapidas #cozinhafacil #ideiasdereceitas #airfryerbrasil",
+  "audio": "audio/lote02/02-top3-ceia.mp3",
+  "duracoes": [
+    133,
+    256,
+    234,
+    220,
+    243
+  ]
+}

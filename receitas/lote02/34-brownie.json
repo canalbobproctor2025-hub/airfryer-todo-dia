@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "BROWNIE MOLHADINHO NA AIRFRYER!",
+  "titulo": "Brownie",
+  "emoji": "🍫",
+  "ingredientes": [
+    {
+      "emoji": "🥚",
+      "nome": "Ovos",
+      "qtd": "2 unidades"
+    },
+    {
+      "emoji": "🍫",
+      "nome": "Chocolate em pó",
+      "qtd": "meia xícara"
+    },
+    {
+      "emoji": "🍚",
+      "nome": "Açúcar",
+      "qtd": "meia xícara"
+    },
+    {
+      "emoji": "🧈",
+      "nome": "Manteiga derretida",
+      "qtd": "100 g"
+    },
+    {
+      "emoji": "🌾",
+      "nome": "Farinha de trigo",
+      "qtd": "meia xícara"
+    }
+  ],
+  "passos": [
+    "Misture os ovos, o açúcar e a manteiga",
+    "Junte o chocolate e a farinha, sem bater",
+    "Despeje numa forma pequena untada"
+  ],
+  "temperatura": 160,
+  "minutos": 22,
+  "dica": "O meio deve ficar úmido!",
+  "narracao": [
+    "Brownie molhadinho na airfryer, com a casquinha perfeita!",
+    "Dois ovos, meia xícara de chocolate em pó, meia de açúcar, cem gramas de manteiga e meia xícara de farinha.",
+    "Misture os ovos, o açúcar e a manteiga derretida.",
+    "Junte o chocolate e a farinha, sem bater muito.",
+    "Despeje numa forma pequena untada.",
+    "Cento e sessenta graus por vinte e dois minutos. O meio tem que ficar úmido.",
+    "Espere esfriar um pouquinho e se joga! Manda pra quem é chocólatra e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "lote": "lote02",
+  "legenda": "🍫 Brownie molhadinho na airfryer! Receita completa 👇\n\n🛒 Ingredientes:\n• Ovos: 2 unidades\n• Chocolate em pó: meia xícara\n• Açúcar: meia xícara\n• Manteiga derretida: 100 g\n• Farinha de trigo: meia xícara\n\n👩‍🍳 Modo de preparo:\n1. Misture os ovos, o açúcar e a manteiga\n2. Junte o chocolate e a farinha, sem bater\n3. Despeje numa forma pequena untada\n4. Airfryer a 160°C por 22 minutos\n\n💡 O meio deve ficar úmido!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura",
+  "audio": "audio/lote02/34-brownie.mp3",
+  "duracoes": [
+    124,
+    275,
+    116,
+    125,
+    94,
+    180,
+    304
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "modelo": "top3",
+  "gancho": "GOSTOSO, RÁPIDO E BARATO!",
+  "emoji": "💰",
+  "pergunta": "QUAL VOCÊ FARIA EM CASA?",
+  "itens": [
+    {
+      "emoji": "🥔",
+      "nome": "Casca de batata",
+      "detalhe": "Bem lavada, vira petisco",
+      "temperatura": 180,
+      "minutos": 10
+    },
+    {
+      "emoji": "🍅",
+      "nome": "Ovo no tomate",
+      "detalhe": "Asse até a clara firmar",
+      "temperatura": 170,
+      "minutos": 14
+    },
+    {
+      "emoji": "🐟",
+      "nome": "Sardinha empanada",
+      "detalhe": "Com farinha de milho",
+      "temperatura": 200,
+      "minutos": 14
+    }
+  ],
+  "narracao": [
+    "Três receitas gostosas, rápidas e baratas!",
+    "Número três: casca de batata bem lavada, que vira petisco. Cento e oitenta graus por dez minutos.",
+    "Número dois: ovo dentro do tomate. Cento e setenta graus por catorze minutos, até a clara firmar.",
+    "E o número um: sardinha empanada na farinha de milho! Duzentos graus por catorze minutos.",
+    "Qual você faria aí na sua casa? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "lote": "lote02",
+  "legenda": "💰 Gostoso, rápido e barato!\n\n#3 🥔 Casca de batata: 180°C por 10 min (Bem lavada, vira petisco)\n#2 🍅 Ovo no tomate: 170°C por 14 min (Asse até a clara firmar)\n👑 #1 🐟 Sardinha empanada: 200°C por 14 min (Com farinha de milho)\n\n💬 Qual você faria em casa? Conta aqui nos comentários!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasdecozinha #receitasrapidas #cozinhafacil #ideiasdereceitas #airfryerbrasil",
+  "audio": "audio/lote02/39-top3-baratas.mp3",
+  "duracoes": [
+    101,
+    242,
+    246,
+    231,
+    242
+  ]
+}

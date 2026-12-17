@@ -1,0 +1,47 @@
+{
+  "modelo": "top3",
+  "gancho": "ENJOOU DE FRANGO? VEJA ISSO!",
+  "emoji": "🍗",
+  "pergunta": "QUAL VOCÊ COMERIA AGORA?",
+  "itens": [
+    {
+      "emoji": "🍋",
+      "nome": "Com mel e limão",
+      "detalhe": "Sobrecoxa sem osso",
+      "temperatura": 200,
+      "minutos": 20
+    },
+    {
+      "emoji": "🌽",
+      "nome": "Com flocos de milho",
+      "detalhe": "Tirinhas supercrocantes",
+      "temperatura": 200,
+      "minutos": 14
+    },
+    {
+      "emoji": "🔥",
+      "nome": "Asinha barbecue",
+      "detalhe": "Molho só nos 5 min finais",
+      "temperatura": 200,
+      "minutos": 25
+    }
+  ],
+  "narracao": [
+    "Enjoou de frango? Então veja essas três ideias!",
+    "Número três: sobrecoxa sem osso com mel e limão. Duzentos graus por vinte minutos.",
+    "Número dois: tirinhas com flocos de milho. Duzentos graus por catorze minutos, muito crocantes!",
+    "E o número um: asinha com barbecue! Duzentos graus por vinte e cinco minutos, com o molho só no final.",
+    "Qual você comeria agora? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "lote": "lote02",
+  "legenda": "🍗 Enjoou de frango? veja isso!\n\n#3 🍋 Com mel e limão: 200°C por 20 min (Sobrecoxa sem osso)\n#2 🌽 Com flocos de milho: 200°C por 14 min (Tirinhas supercrocantes)\n👑 #1 🔥 Asinha barbecue: 200°C por 25 min (Molho só nos 5 min finais)\n\n💬 Qual você comeria agora? Conta aqui nos comentários!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasdecozinha #receitasrapidas #cozinhafacil #ideiasdereceitas #airfryerbrasil",
+  "audio": "audio/lote02/32-top3-frango.mp3",
+  "duracoes": [
+    119,
+    220,
+    243,
+    257,
+    235
+  ]
+}

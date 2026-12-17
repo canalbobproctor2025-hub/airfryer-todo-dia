@@ -1,0 +1,47 @@
+{
+  "modelo": "top3",
+  "gancho": "NÃO JOGUE FORA O PÃO VELHO!",
+  "emoji": "🍞",
+  "pergunta": "QUAL VOCÊ VAI TESTAR?",
+  "itens": [
+    {
+      "emoji": "🥗",
+      "nome": "Croutons",
+      "detalhe": "Cubinhos com azeite e ervas",
+      "temperatura": 180,
+      "minutos": 6
+    },
+    {
+      "emoji": "🧄",
+      "nome": "Torradinha de alho",
+      "detalhe": "Fatias finas com manteiga",
+      "temperatura": 170,
+      "minutos": 6
+    },
+    {
+      "emoji": "🍕",
+      "nome": "Pão pizza",
+      "detalhe": "Molho, queijo e orégano",
+      "temperatura": 180,
+      "minutos": 6
+    }
+  ],
+  "narracao": [
+    "Não jogue fora o pão velho! Olha o que dá pra fazer.",
+    "Número três: croutons com azeite e ervas. Cento e oitenta graus por seis minutos.",
+    "Número dois: torradinha de alho, em fatias finas. Cento e setenta graus por seis minutos.",
+    "E o número um: pão pizza! Molho, queijo e orégano, cento e oitenta graus por seis minutos.",
+    "Qual você vai testar primeiro? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "lote": "lote02",
+  "legenda": "🍞 Não jogue fora o pão velho!\n\n#3 🥗 Croutons: 180°C por 6 min (Cubinhos com azeite e ervas)\n#2 🧄 Torradinha de alho: 170°C por 6 min (Fatias finas com manteiga)\n👑 #1 🍕 Pão pizza: 180°C por 6 min (Molho, queijo e orégano)\n\n💬 Qual você vai testar? Conta aqui nos comentários!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasdecozinha #receitasrapidas #cozinhafacil #ideiasdereceitas #airfryerbrasil",
+  "audio": "audio/lote02/12-top3-pao-velho.mp3",
+  "duracoes": [
+    117,
+    195,
+    217,
+    275,
+    239
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "modelo": "dica",
+  "gancho": "NÃO COMPRE AIRFRYER ANTES DE VER ISSO!",
+  "emoji": "🛒",
+  "erros": [
+    {
+      "emoji": "💸",
+      "errado": "Olhar só o preço",
+      "certo": "Compare litros e potência"
+    },
+    {
+      "emoji": "👪",
+      "errado": "Pequena pra família grande",
+      "certo": "4 pessoas: 4 litros ou mais"
+    },
+    {
+      "emoji": "🔌",
+      "errado": "Esquecer a voltagem",
+      "certo": "Confira: 110 ou 220 volts"
+    }
+  ],
+  "narracao": [
+    "Não compre uma airfryer antes de ver isso!",
+    "Erro número um: olhar só o preço. O certo é comparar também os litros e a potência.",
+    "Erro número dois: comprar uma pequena pra família grande. O certo, pra quatro pessoas, é quatro litros ou mais.",
+    "Erro número três: esquecer a voltagem. O certo é conferir se é a mesma da sua casa.",
+    "Manda pra quem tá querendo comprar uma! E segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "lote": "lote02",
+  "legenda": "🛒 Não compre airfryer antes de ver isso!\n\n❌ Erro 1: Olhar só o preço\n✅ Certo: Compare litros e potência\n\n❌ Erro 2: Pequena pra família grande\n✅ Certo: 4 pessoas: 4 litros ou mais\n\n❌ Erro 3: Esquecer a voltagem\n✅ Certo: Confira: 110 ou 220 volts\n\n📲 Manda pra alguém que tem airfryer!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasairfryer #dicasdecozinha #cozinhainteligente #truquesdecozinha #airfryerbrasil",
+  "audio": "audio/lote02/44-erros-comprar.mp3",
+  "duracoes": [
+    96,
+    228,
+    285,
+    208,
+    204
+  ]
+}

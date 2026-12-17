@@ -1,0 +1,40 @@
+{
+  "modelo": "dica",
+  "gancho": "PARE DE USAR A AIRFRYER SÓ PRA BATATA!",
+  "emoji": "🛑",
+  "erros": [
+    {
+      "emoji": "🍟",
+      "errado": "Achar que é só pra batata",
+      "certo": "Faça pão, carne e legumes"
+    },
+    {
+      "emoji": "🔥",
+      "errado": "Ligar o forno pra pouca coisa",
+      "certo": "Use a airfryer: aquece rápido"
+    },
+    {
+      "emoji": "🍰",
+      "errado": "Nunca testar um doce",
+      "certo": "Comece por cookie ou bolo"
+    }
+  ],
+  "narracao": [
+    "Pare de usar a airfryer só pra batata!",
+    "Erro número um: achar que ela só serve pra batata. O certo é usar pra pão, carne, peixe e legumes.",
+    "Erro número dois: ligar o forno pra pouca comida. O certo é usar a airfryer, que aquece bem mais rápido.",
+    "Erro número três: nunca testar um doce. O certo é começar por um cookie ou um bolo pequeno.",
+    "Manda pra quem só faz batata! E segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "lote": "lote02",
+  "legenda": "🛑 Pare de usar a airfryer só pra batata!\n\n❌ Erro 1: Achar que é só pra batata\n✅ Certo: Faça pão, carne e legumes\n\n❌ Erro 2: Ligar o forno pra pouca coisa\n✅ Certo: Use a airfryer: aquece rápido\n\n❌ Erro 3: Nunca testar um doce\n✅ Certo: Comece por cookie ou bolo\n\n📲 Manda pra alguém que tem airfryer!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasairfryer #dicasdecozinha #cozinhainteligente #truquesdecozinha #airfryerbrasil",
+  "audio": "audio/lote02/10-erros-so-batata.mp3",
+  "duracoes": [
+    98,
+    280,
+    260,
+    223,
+    185
+  ]
+}

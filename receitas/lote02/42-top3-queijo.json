@@ -1,0 +1,47 @@
+{
+  "modelo": "top3",
+  "gancho": "SE VOCÊ AMA QUEIJO, VEJA ISSO!",
+  "emoji": "🧀",
+  "pergunta": "QUAL VOCÊ DEVORAVA?",
+  "itens": [
+    {
+      "emoji": "🍅",
+      "nome": "Tomate com queijo",
+      "detalhe": "Recheado e gratinado",
+      "temperatura": 180,
+      "minutos": 8
+    },
+    {
+      "emoji": "🍘",
+      "nome": "Chips de parmesão",
+      "detalhe": "Montinhos no papel manteiga",
+      "temperatura": 180,
+      "minutos": 5
+    },
+    {
+      "emoji": "🧀",
+      "nome": "Provolone empanado",
+      "detalhe": "Congele 30 min antes",
+      "temperatura": 200,
+      "minutos": 6
+    }
+  ],
+  "narracao": [
+    "Se você ama queijo, não veja esse vídeo com fome!",
+    "Número três: tomate recheado com queijo. Cento e oitenta graus por oito minutos.",
+    "Número dois: chips de parmesão, no papel manteiga. Cento e oitenta graus por cinco minutos.",
+    "E o número um: provolone empanado! Congele trinta minutos, e depois duzentos graus por seis minutos.",
+    "Qual você devorava agora? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "lote": "lote02",
+  "legenda": "🧀 Se você ama queijo, veja isso!\n\n#3 🍅 Tomate com queijo: 180°C por 8 min (Recheado e gratinado)\n#2 🍘 Chips de parmesão: 180°C por 5 min (Montinhos no papel manteiga)\n👑 #1 🧀 Provolone empanado: 200°C por 6 min (Congele 30 min antes)\n\n💬 Qual você devorava? Conta aqui nos comentários!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasdecozinha #receitasrapidas #cozinhafacil #ideiasdereceitas #airfryerbrasil",
+  "audio": "audio/lote02/42-top3-queijo.mp3",
+  "duracoes": [
+    122,
+    201,
+    238,
+    267,
+    238
+  ]
+}

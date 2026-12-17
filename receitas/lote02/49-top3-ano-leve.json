@@ -1,0 +1,47 @@
+{
+  "modelo": "top3",
+  "gancho": "COMECE O ANO COMENDO MELHOR!",
+  "emoji": "🥗",
+  "pergunta": "QUAL VOCÊ FAZ PRIMEIRO?",
+  "itens": [
+    {
+      "emoji": "🥬",
+      "nome": "Chips de couve",
+      "detalhe": "Folhas bem secas",
+      "temperatura": 150,
+      "minutos": 6
+    },
+    {
+      "emoji": "🥒",
+      "nome": "Palitos de abobrinha",
+      "detalhe": "Com parmesão e farinha",
+      "temperatura": 200,
+      "minutos": 12
+    },
+    {
+      "emoji": "🍗",
+      "nome": "Frango com legumes",
+      "detalhe": "Tudo junto no cesto",
+      "temperatura": 200,
+      "minutos": 20
+    }
+  ],
+  "narracao": [
+    "Comece o ano comendo melhor, com essas três ideias!",
+    "Número três: chips de couve. Cento e cinquenta graus por seis minutos, com as folhas bem secas.",
+    "Número dois: palitos de abobrinha com parmesão. Duzentos graus por doze minutos.",
+    "E o número um: frango em cubos com legumes, tudo junto! Duzentos graus por vinte minutos.",
+    "Qual você faz primeiro no ano novo? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "lote": "lote02",
+  "legenda": "🥗 Comece o ano comendo melhor!\n\n#3 🥬 Chips de couve: 150°C por 6 min (Folhas bem secas)\n#2 🥒 Palitos de abobrinha: 200°C por 12 min (Com parmesão e farinha)\n👑 #1 🍗 Frango com legumes: 200°C por 20 min (Tudo junto no cesto)\n\n💬 Qual você faz primeiro? Conta aqui nos comentários!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasdecozinha #receitasrapidas #cozinhafacil #ideiasdereceitas #airfryerbrasil",
+  "audio": "audio/lote02/49-top3-ano-leve.mp3",
+  "duracoes": [
+    132,
+    246,
+    195,
+    257,
+    244
+  ]
+}

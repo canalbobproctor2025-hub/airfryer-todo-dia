@@ -1,0 +1,28 @@
+{
+  "modelo": "antesdepois",
+  "gancho": "FRANGO INTEIRO DOURADO!",
+  "emoji": "🍗",
+  "antes": "Frango pequeno, seco e temperado",
+  "depois": "Pele dourada e crocante!",
+  "temperatura": 180,
+  "minutos": 60,
+  "dica": "Comece com o peito pra baixo!",
+  "narracao": [
+    "Frango inteiro na airfryer? Olha como ele fica!",
+    "Antes: um frango pequeno, bem seco, com azeite, alho e páprica.",
+    "Cento e oitenta graus por sessenta minutos, virando na metade. Só sirva sem nenhuma parte rosada.",
+    "Depois: pele dourada e crocante, e carne suculenta!",
+    "Salva pra ceia e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "lote": "lote02",
+  "legenda": "🍗 Frango inteiro dourado!\n\n⬅️ Antes: Frango pequeno, seco e temperado\n🔥 Airfryer a 180°C por 60 minutos\n➡️ Depois: Pele dourada e crocante!\n\n💡 Comece com o peito pra baixo!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #antesedepois #crocante #semoleo #receitasaudavel #airfryerbrasil",
+  "audio": "audio/lote02/04-antes-depois-frango-inteiro.mp3",
+  "duracoes": [
+    114,
+    175,
+    225,
+    142,
+    152
+  ]
+}

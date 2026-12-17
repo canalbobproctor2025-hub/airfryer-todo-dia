@@ -1,0 +1,58 @@
+{
+  "modelo": "receita",
+  "gancho": "PUDIM NA AIRFRYER? DÁ CERTO SIM!",
+  "titulo": "Pudim",
+  "emoji": "🍮",
+  "ingredientes": [
+    {
+      "emoji": "🥫",
+      "nome": "Leite condensado",
+      "qtd": "1 lata"
+    },
+    {
+      "emoji": "🥛",
+      "nome": "Leite",
+      "qtd": "1 lata"
+    },
+    {
+      "emoji": "🥚",
+      "nome": "Ovos",
+      "qtd": "3 unidades"
+    },
+    {
+      "emoji": "🍯",
+      "nome": "Calda de caramelo",
+      "qtd": "meia xícara"
+    }
+  ],
+  "passos": [
+    "Bata o leite condensado, o leite e os ovos",
+    "Despeje na forma já com o caramelo",
+    "Cubra bem com papel alumínio"
+  ],
+  "temperatura": 160,
+  "minutos": 45,
+  "dica": "Gele 4 horas antes de virar!",
+  "narracao": [
+    "Pudim na airfryer? Dá certo sim, e fica lisinho!",
+    "Uma lata de leite condensado, a mesma medida de leite, três ovos e calda de caramelo.",
+    "Bata o leite condensado, o leite e os ovos.",
+    "Despeje numa forma pequena já com o caramelo.",
+    "Cubra bem com papel alumínio.",
+    "Cento e sessenta graus por quarenta e cinco minutos. Depois, quatro horas na geladeira.",
+    "Desenforma e olha esse brilho! Manda pra quem ama pudim e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "lote": "lote02",
+  "legenda": "🍮 Pudim na airfryer? dá certo sim! Receita completa 👇\n\n🛒 Ingredientes:\n• Leite condensado: 1 lata\n• Leite: 1 lata\n• Ovos: 3 unidades\n• Calda de caramelo: meia xícara\n\n👩‍🍳 Modo de preparo:\n1. Bata o leite condensado, o leite e os ovos\n2. Despeje na forma já com o caramelo\n3. Cubra bem com papel alumínio\n4. Airfryer a 160°C por 45 minutos\n\n💡 Gele 4 horas antes de virar!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura",
+  "audio": "audio/lote02/20-pudim.mp3",
+  "duracoes": [
+    130,
+    209,
+    93,
+    105,
+    70,
+    189,
+    266
+  ]
+}

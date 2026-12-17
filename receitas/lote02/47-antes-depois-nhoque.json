@@ -1,0 +1,28 @@
+{
+  "modelo": "antesdepois",
+  "gancho": "NÃO COZINHE O NHOQUE, FAÇA ISSO!",
+  "emoji": "🥔",
+  "antes": "Nhoque pronto, azeite e queijo",
+  "depois": "Crocante e macio dentro!",
+  "temperatura": 200,
+  "minutos": 14,
+  "dica": "Sirva com molho de tomate!",
+  "narracao": [
+    "Não cozinhe o nhoque! Faça isso na airfryer.",
+    "Antes: nhoque pronto de pacote, com azeite e queijo ralado.",
+    "Duzentos graus por catorze minutos, agitando na metade do tempo.",
+    "Depois: crocante por fora e macio por dentro, perfeito pra petiscar!",
+    "Salva essa ideia e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "lote": "lote02",
+  "legenda": "🥔 Não cozinhe o nhoque, faça isso!\n\n⬅️ Antes: Nhoque pronto, azeite e queijo\n🔥 Airfryer a 200°C por 14 minutos\n➡️ Depois: Crocante e macio dentro!\n\n💡 Sirva com molho de tomate!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #antesedepois #crocante #semoleo #receitasaudavel #airfryerbrasil",
+  "audio": "audio/lote02/47-antes-depois-nhoque.mp3",
+  "duracoes": [
+    118,
+    163,
+    167,
+    201,
+    194
+  ]
+}

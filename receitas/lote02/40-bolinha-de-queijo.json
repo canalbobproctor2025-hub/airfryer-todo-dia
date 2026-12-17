@@ -1,0 +1,58 @@
+{
+  "modelo": "receita",
+  "gancho": "BOLINHA DE QUEIJO QUE NÃO VAZA!",
+  "titulo": "Bolinha de Queijo",
+  "emoji": "🧀",
+  "ingredientes": [
+    {
+      "emoji": "🧀",
+      "nome": "Mussarela ralada",
+      "qtd": "300 g"
+    },
+    {
+      "emoji": "🥚",
+      "nome": "Ovos",
+      "qtd": "2 unidades"
+    },
+    {
+      "emoji": "🌾",
+      "nome": "Farinha de trigo",
+      "qtd": "4 colheres"
+    },
+    {
+      "emoji": "🍞",
+      "nome": "Farinha de rosca",
+      "qtd": "1 xícara"
+    }
+  ],
+  "passos": [
+    "Misture o queijo, um ovo e o trigo",
+    "Faça bolinhas e passe no ovo e na farinha",
+    "Deixe 30 minutos no congelador"
+  ],
+  "temperatura": 200,
+  "minutos": 8,
+  "dica": "O congelador evita que vaze!",
+  "narracao": [
+    "Bolinha de queijo sem óleo, e com um truque pra não vazar!",
+    "Trezentos gramas de mussarela ralada, dois ovos, quatro colheres de trigo e farinha de rosca.",
+    "Misture o queijo, um ovo e a farinha de trigo.",
+    "Faça bolinhas e passe no outro ovo e na farinha de rosca.",
+    "Agora o truque: trinta minutos no congelador.",
+    "Duzentos graus por oito minutos, direto do congelador.",
+    "Crocante por fora e derretendo por dentro! Salva pra próxima festa e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "lote": "lote02",
+  "legenda": "🧀 Bolinha de queijo que não vaza! Receita completa 👇\n\n🛒 Ingredientes:\n• Mussarela ralada: 300 g\n• Ovos: 2 unidades\n• Farinha de trigo: 4 colheres\n• Farinha de rosca: 1 xícara\n\n👩‍🍳 Modo de preparo:\n1. Misture o queijo, um ovo e o trigo\n2. Faça bolinhas e passe no ovo e na farinha\n3. Deixe 30 minutos no congelador\n4. Airfryer a 200°C por 8 minutos\n\n💡 O congelador evita que vaze!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura",
+  "audio": "audio/lote02/40-bolinha-de-queijo.mp3",
+  "duracoes": [
+    131,
+    237,
+    113,
+    125,
+    117,
+    122,
+    292
+  ]
+}

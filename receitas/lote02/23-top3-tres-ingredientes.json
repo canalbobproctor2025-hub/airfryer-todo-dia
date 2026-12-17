@@ -1,0 +1,47 @@
+{
+  "modelo": "top3",
+  "gancho": "3 RECEITAS COM SÓ 3 INGREDIENTES",
+  "emoji": "🤩",
+  "pergunta": "QUAL VOCÊ FAZ HOJE?",
+  "itens": [
+    {
+      "emoji": "🍌",
+      "nome": "Biscoito de banana",
+      "detalhe": "Banana, aveia e canela",
+      "temperatura": 170,
+      "minutos": 12
+    },
+    {
+      "emoji": "🍗",
+      "nome": "Croquete de frango",
+      "detalhe": "Frango, requeijão e farinha",
+      "temperatura": 200,
+      "minutos": 12
+    },
+    {
+      "emoji": "🥯",
+      "nome": "Pãozinho de iogurte",
+      "detalhe": "Farinha c/ fermento, iogurte, sal",
+      "temperatura": 180,
+      "minutos": 12
+    }
+  ],
+  "narracao": [
+    "Três receitas com só três ingredientes cada!",
+    "Número três: biscoito de banana, aveia e canela. Cento e setenta graus por doze minutos.",
+    "Número dois: croquete de frango, requeijão e farinha de rosca. Duzentos graus por doze minutos.",
+    "E o número um: pãozinho de iogurte! Farinha com fermento, iogurte e sal, cento e oitenta graus por doze minutos.",
+    "Qual você faz hoje? Comenta aqui embaixo e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "lote": "lote02",
+  "legenda": "🤩 3 receitas com só 3 ingredientes!\n\n#3 🍌 Biscoito de banana: 170°C por 12 min (Banana, aveia e canela)\n#2 🍗 Croquete de frango: 200°C por 12 min (Frango, requeijão e farinha)\n👑 #1 🥯 Pãozinho de iogurte: 180°C por 12 min (Farinha c/ fermento, iogurte, sal)\n\n💬 Qual você faz hoje? Conta aqui nos comentários!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasdecozinha #receitasrapidas #cozinhafacil #ideiasdereceitas #airfryerbrasil",
+  "audio": "audio/lote02/23-top3-tres-ingredientes.mp3",
+  "duracoes": [
+    94,
+    250,
+    250,
+    288,
+    213
+  ]
+}

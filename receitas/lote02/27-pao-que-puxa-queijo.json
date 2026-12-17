@@ -1,0 +1,63 @@
+{
+  "modelo": "receita",
+  "gancho": "O PÃO QUE PUXA QUEIJO!",
+  "titulo": "Pão Recheado",
+  "emoji": "🥖",
+  "ingredientes": [
+    {
+      "emoji": "🥖",
+      "nome": "Pão italiano",
+      "qtd": "1 pequeno"
+    },
+    {
+      "emoji": "🧀",
+      "nome": "Mussarela",
+      "qtd": "200 g"
+    },
+    {
+      "emoji": "🧈",
+      "nome": "Manteiga",
+      "qtd": "2 colheres"
+    },
+    {
+      "emoji": "🥓",
+      "nome": "Bacon frito",
+      "qtd": "meia xícara"
+    },
+    {
+      "emoji": "🌿",
+      "nome": "Salsinha",
+      "qtd": "a gosto"
+    }
+  ],
+  "passos": [
+    "Corte o pão em xadrez sem ir até o fundo",
+    "Encaixe o queijo e o bacon nos cortes",
+    "Pincele a manteiga com a salsinha"
+  ],
+  "temperatura": 170,
+  "minutos": 10,
+  "dica": "Sirva na hora, bem quentinho!",
+  "narracao": [
+    "Esse pão que puxa queijo some da mesa em dois minutos!",
+    "Um pão italiano pequeno, duzentos gramas de mussarela, manteiga, bacon já frito e salsinha.",
+    "Corte o pão em xadrez, sem ir até o fundo.",
+    "Encaixe o queijo e o bacon nos cortes.",
+    "Pincele a manteiga com a salsinha.",
+    "Cento e setenta graus por dez minutos, até o queijo derreter todo.",
+    "Puxa um pedaço e vem queijo junto! Marca quem vai dividir com você e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "lote": "lote02",
+  "legenda": "🥖 O pão que puxa queijo! Receita completa 👇\n\n🛒 Ingredientes:\n• Pão italiano: 1 pequeno\n• Mussarela: 200 g\n• Manteiga: 2 colheres\n• Bacon frito: meia xícara\n• Salsinha: a gosto\n\n👩‍🍳 Modo de preparo:\n1. Corte o pão em xadrez sem ir até o fundo\n2. Encaixe o queijo e o bacon nos cortes\n3. Pincele a manteiga com a salsinha\n4. Airfryer a 170°C por 10 minutos\n\n💡 Sirva na hora, bem quentinho!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura",
+  "audio": "audio/lote02/27-pao-que-puxa-queijo.mp3",
+  "duracoes": [
+    124,
+    256,
+    96,
+    80,
+    81,
+    166,
+    289
+  ]
+}

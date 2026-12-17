@@ -1,0 +1,40 @@
+{
+  "modelo": "dica",
+  "gancho": "CUIDADO COM O PAPEL NA AIRFRYER!",
+  "emoji": "📄",
+  "erros": [
+    {
+      "emoji": "💨",
+      "errado": "Papel solto no cesto vazio",
+      "certo": "Só com comida em cima"
+    },
+    {
+      "emoji": "🧺",
+      "errado": "Tampar todos os furos",
+      "certo": "Deixe o ar passar dos lados"
+    },
+    {
+      "emoji": "📰",
+      "errado": "Usar qualquer papel",
+      "certo": "Papel manteiga pra forno"
+    }
+  ],
+  "narracao": [
+    "Cuidado com o papel na airfryer! Veja esses três erros.",
+    "Erro número um: colocar o papel solto no cesto vazio. O certo é só usar com comida em cima, porque ele voa.",
+    "Erro número dois: tampar todos os furos do cesto. O certo é deixar o ar passar dos lados.",
+    "Erro número três: usar qualquer papel. O certo é papel manteiga próprio pra forno.",
+    "Manda pra alguém que usa papel na airfryer! E segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "lote": "lote02",
+  "legenda": "📄 Cuidado com o papel na airfryer!\n\n❌ Erro 1: Papel solto no cesto vazio\n✅ Certo: Só com comida em cima\n\n❌ Erro 2: Tampar todos os furos\n✅ Certo: Deixe o ar passar dos lados\n\n❌ Erro 3: Usar qualquer papel\n✅ Certo: Papel manteiga pra forno\n\n📲 Manda pra alguém que tem airfryer!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #dicasairfryer #dicasdecozinha #cozinhainteligente #truquesdecozinha #airfryerbrasil",
+  "audio": "audio/lote02/07-erros-papel.mp3",
+  "duracoes": [
+    118,
+    283,
+    232,
+    222,
+    219
+  ]
+}

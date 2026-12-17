@@ -1,0 +1,58 @@
+{
+  "modelo": "receita",
+  "gancho": "NUNCA MAIS COMPRE NUGGETS!",
+  "titulo": "Nuggets Caseiros",
+  "emoji": "🍗",
+  "ingredientes": [
+    {
+      "emoji": "🍗",
+      "nome": "Peito de frango",
+      "qtd": "500 g"
+    },
+    {
+      "emoji": "🥚",
+      "nome": "Ovo",
+      "qtd": "1 unidade"
+    },
+    {
+      "emoji": "🍞",
+      "nome": "Farinha de rosca",
+      "qtd": "1 xícara"
+    },
+    {
+      "emoji": "🧂",
+      "nome": "Sal e alho",
+      "qtd": "a gosto"
+    }
+  ],
+  "passos": [
+    "Triture o frango com o sal e o alho",
+    "Modele os nuggets com a mão molhada",
+    "Passe no ovo e na farinha de rosca"
+  ],
+  "temperatura": 200,
+  "minutos": 15,
+  "dica": "Vire na metade do tempo!",
+  "narracao": [
+    "Depois dessa receita, você nunca mais compra nuggets!",
+    "Só quatro coisas: meio quilo de peito de frango, um ovo, farinha de rosca e temperos.",
+    "Triture o frango com o sal e o alho.",
+    "Modele os nuggets com a mão molhada, que não gruda.",
+    "Passe no ovo e na farinha de rosca.",
+    "Duzentos graus por quinze minutos, virando na metade do tempo.",
+    "Crocante, e você sabe tudo que tem dentro! Salva pro lanche das crianças e segue o Airfryer Todo Dia!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "lote": "lote02",
+  "legenda": "🍗 Nunca mais compre nuggets! Receita completa 👇\n\n🛒 Ingredientes:\n• Peito de frango: 500 g\n• Ovo: 1 unidade\n• Farinha de rosca: 1 xícara\n• Sal e alho: a gosto\n\n👩‍🍳 Modo de preparo:\n1. Triture o frango com o sal e o alho\n2. Modele os nuggets com a mão molhada\n3. Passe no ovo e na farinha de rosca\n4. Airfryer a 200°C por 15 minutos\n\n💡 Vire na metade do tempo!\n\n🔖 Salva pra fazer depois e segue @airfryertododia_ pra ter receita de airfryer todo dia!\n\n#airfryer #receitasairfryer #airfryertododia #fritadeiraeletrica #receitasfaceis #receitarapida #comidacaseira #receitasdodia #cozinhapratica #semfritura",
+  "audio": "audio/lote02/31-nuggets-caseiros.mp3",
+  "duracoes": [
+    138,
+    226,
+    81,
+    129,
+    102,
+    149,
+    286
+  ]
+}
