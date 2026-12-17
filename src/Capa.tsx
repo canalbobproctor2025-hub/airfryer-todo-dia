@@ -5,7 +5,7 @@ import { C, fonteTexto, fonteTitulo, sombraPop } from "./tema";
 import { Video } from "./tipos";
 
 // Capa dos Reels (1080x1920). O grid do perfil mostra só o miolo 3:4 (y 240–1680): tudo importante fica nele.
-export type CapaProps = Video & { numero?: number };
+export type CapaProps = Video & { numero?: number; minutosCapa?: number };
 
 const ROTULO: Record<string, string> = {
   receita: "RECEITA FÁCIL",
@@ -26,7 +26,12 @@ const PALETAS: Record<string, [string, string, string, string][]> = {
   dica: [[C.vermelho, C.amarelo, C.escuro, C.amarelo]],
 };
 
-const tamanhoTitulo = (t: string) => (t.length <= 24 ? 140 : t.length <= 34 ? 124 : t.length <= 44 ? 110 : 100);
+// a palavra mais longa também limita o tamanho, para não encostar nas bordas
+const tamanhoTitulo = (t: string) =>
+  Math.min(
+    t.length <= 24 ? 140 : t.length <= 34 ? 124 : t.length <= 44 ? 110 : 100,
+    1270 / Math.max(...t.split(/\s+/).map((p) => p.length)),
+  );
 
 export const Capa: React.FC<CapaProps> = (v) => {
   const modelo = v.modelo ?? "receita";
@@ -35,7 +40,7 @@ export const Capa: React.FC<CapaProps> = (v) => {
   const titulo = v.gancho.replace(/[!.]+$/, "");
   const temQuente = (modelo === "receita" || modelo === "antesdepois") && "temperatura" in v && v.temperatura;
   const pilula = temQuente
-    ? `🔥 ${(v as { temperatura: number }).temperatura}°C  •  ${(v as { minutos: number }).minutos} MIN`
+    ? `🔥 ${(v as { temperatura: number }).temperatura}°C  •  ${v.minutosCapa ?? (v as { minutos: number }).minutos} MIN`
     : "🔥 NA AIRFRYER";
 
   return (
