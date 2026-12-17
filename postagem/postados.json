@@ -237,5 +237,10 @@
   "media_id": "18116634544973638",
   "link": "https://www.instagram.com/reel/DhDsVHczxzF/",
   "publicado_em": "2026-12-17T14:16:19"
+ },
+ "lote01/30-hamburguer-caseiro": {
+  "status": "falhou",
+  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
+  "tentativas": 1
  }
 }
