@@ -68,7 +68,10 @@ def main():
             alvo = min(alvo, datetime.now() + timedelta(minutes=15))
         espera = (alvo - datetime.now()).total_seconds()
         if time.time() + espera > INICIO + LIMITE_S:
-            log(f"Próximo horário ({alvo:%d/%m %H:%M}) passa do limite desta execução: passando o bastão.")
+            # dorme até o limite ANTES de religar (religar na hora criava execuções em cascata à noite)
+            resto = max(0, INICIO + LIMITE_S - time.time())
+            log(f"Próximo horário ({alvo:%d/%m %H:%M}) passa do limite: durmo {resto / 60:.0f} min e passo o bastão.")
+            time.sleep(resto)
             sh("gh", "workflow", "run", "relogio.yml")
             return
         log(f"Esperando até {alvo:%d/%m %H:%M} ({espera / 60:.0f} min).")
