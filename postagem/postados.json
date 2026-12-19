@@ -312,8 +312,12 @@
   "publicado_em": "2026-12-19T11:30:40"
  },
  "lote01/39-bolo-de-caneca": {
-  "status": "falhou",
-  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
-  "tentativas": 1
+  "status": "publicado",
+  "tentativas": 1,
+  "container": "18134052658658244",
+  "container_em": 1797700573.3471217,
+  "media_id": "18606331033065600",
+  "link": "https://www.instagram.com/reel/DhI16fwhaEu/",
+  "publicado_em": "2026-12-19T14:16:24"
  }
 }
