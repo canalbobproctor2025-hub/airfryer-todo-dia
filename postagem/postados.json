@@ -343,5 +343,10 @@
   "media_id": "17929151343451294",
   "link": "https://www.instagram.com/reel/DhKvum1hTlk/",
   "publicado_em": "2026-12-20T08:00:43"
+ },
+ "lote01/43-top3-snacks-saudaveis": {
+  "status": "falhou",
+  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
+  "tentativas": 1
  }
 }
