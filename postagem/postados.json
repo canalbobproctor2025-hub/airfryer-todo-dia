@@ -352,5 +352,10 @@
   "media_id": "17948043429392788",
   "link": "https://www.instagram.com/reel/DhLJio5uJrq/",
   "publicado_em": "2026-12-20T11:46:13"
+ },
+ "lote01/44-calabresa-acebolada": {
+  "status": "falhou",
+  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
+  "tentativas": 1
  }
 }
