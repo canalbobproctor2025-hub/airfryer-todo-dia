@@ -356,6 +356,6 @@
  "lote01/44-calabresa-acebolada": {
   "status": "falhou",
   "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
-  "tentativas": 1
+  "tentativas": 2
  }
 }
