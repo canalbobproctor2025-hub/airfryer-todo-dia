@@ -377,5 +377,10 @@
   "media_id": "18179712343492705",
   "link": "https://www.instagram.com/reel/DhMI_h9gc7k/",
   "publicado_em": "2026-12-20T21:00:40"
+ },
+ "lote01/47-erros-ovos": {
+  "status": "falhou",
+  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
+  "tentativas": 1
  }
 }
