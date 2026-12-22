@@ -438,8 +438,12 @@
   "publicado_em": "2026-12-22T12:17:29"
  },
  "lote02/04-antes-depois-frango-inteiro": {
-  "status": "falhou",
-  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
-  "tentativas": 1
+  "status": "publicado",
+  "tentativas": 1,
+  "container": "18134701105658244",
+  "container_em": 1797959768.5850897,
+  "media_id": "18084447215562699",
+  "link": "https://www.instagram.com/reel/DhQkTkiR3kr/",
+  "publicado_em": "2026-12-22T14:16:19"
  }
 }
