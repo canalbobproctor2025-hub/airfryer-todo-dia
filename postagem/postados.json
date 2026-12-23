@@ -455,8 +455,12 @@
   "publicado_em": "2026-12-22T18:00:50"
  },
  "lote02/06-top3-doces-natal": {
-  "status": "falhou",
-  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
-  "tentativas": 1
+  "status": "publicado",
+  "tentativas": 1,
+  "container": "18134749342658244",
+  "container_em": 1797984963.683459,
+  "media_id": "17949480606088196",
+  "link": "https://www.instagram.com/reel/DhRUXG6BZeG/",
+  "publicado_em": "2026-12-22T21:16:11"
  }
 }
