@@ -474,6 +474,6 @@
  "lote02/08-pao-com-ovo": {
   "status": "falhou",
   "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
-  "tentativas": 3
+  "tentativas": 4
  }
 }
