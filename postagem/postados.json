@@ -505,8 +505,12 @@
   "publicado_em": "2026-12-23T21:00:39"
  },
  "lote02/12-top3-pao-velho": {
-  "status": "falhou",
-  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
-  "tentativas": 3
+  "status": "publicado",
+  "tentativas": 3,
+  "container": "18135063559658244",
+  "container_em": 1798112677.260644,
+  "media_id": "18654621022019430",
+  "link": "https://www.instagram.com/reel/DhVH9NshH8e/",
+  "publicado_em": "2026-12-24T08:44:46"
  }
 }
