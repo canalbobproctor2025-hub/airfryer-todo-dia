@@ -520,5 +520,10 @@
   "media_id": "17928052509226130",
   "link": "https://www.instagram.com/reel/DhVa8HXByDC/",
   "publicado_em": "2026-12-24T11:30:38"
+ },
+ "lote02/14-erros-temperatura": {
+  "status": "falhou",
+  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
+  "tentativas": 1
  }
 }
