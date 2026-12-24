@@ -529,5 +529,10 @@
   "media_id": "18118929371125962",
   "link": "https://www.instagram.com/reel/DhVxdGAAlYe/",
   "publicado_em": "2026-12-24T14:47:20"
+ },
+ "lote02/15-batata-recheada": {
+  "status": "falhou",
+  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
+  "tentativas": 1
  }
 }
