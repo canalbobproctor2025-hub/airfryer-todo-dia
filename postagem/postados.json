@@ -563,5 +563,10 @@
   "media_id": "18115031984108610",
   "link": "https://www.instagram.com/reel/DhYBhF3OUfG/",
   "publicado_em": "2026-12-25T11:46:13"
+ },
+ "lote02/19-top3-proteina": {
+  "status": "falhou",
+  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
+  "tentativas": 1
  }
 }
