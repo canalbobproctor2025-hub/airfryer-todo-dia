@@ -567,6 +567,6 @@
  "lote02/19-top3-proteina": {
   "status": "falhou",
   "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
-  "tentativas": 1
+  "tentativas": 2
  }
 }
