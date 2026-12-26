@@ -598,8 +598,12 @@
   "publicado_em": "2026-12-26T08:00:46"
  },
  "lote02/23-top3-tres-ingredientes": {
-  "status": "falhou",
-  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
-  "tentativas": 1
+  "status": "publicado",
+  "tentativas": 1,
+  "container": "18135581551658244",
+  "container_em": 1798296365.4960334,
+  "media_id": "18124423397469725",
+  "link": "https://www.instagram.com/reel/DhamUJ4Mtqa/",
+  "publicado_em": "2026-12-26T11:46:13"
  }
 }
