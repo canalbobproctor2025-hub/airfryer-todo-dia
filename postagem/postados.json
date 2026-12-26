@@ -596,5 +596,10 @@
   "media_id": "18133427158892869",
   "link": "https://www.instagram.com/reel/DhaMgLwKlQr/",
   "publicado_em": "2026-12-26T08:00:46"
+ },
+ "lote02/23-top3-tres-ingredientes": {
+  "status": "falhou",
+  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
+  "tentativas": 1
  }
 }
