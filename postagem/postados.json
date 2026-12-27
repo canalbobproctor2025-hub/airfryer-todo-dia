@@ -645,5 +645,10 @@
   "media_id": "18150987226597080",
   "link": "https://www.instagram.com/reel/DhdJUwXOxpk/",
   "publicado_em": "2026-12-27T11:30:46"
+ },
+ "lote02/29-erros-peixe": {
+  "status": "falhou",
+  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
+  "tentativas": 1
  }
 }
