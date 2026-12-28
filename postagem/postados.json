@@ -662,5 +662,10 @@
   "media_id": "18351911230260369",
   "link": "https://www.instagram.com/reel/Dhd19a4ibVo/",
   "publicado_em": "2026-12-27T18:00:44"
+ },
+ "lote02/31-nuggets-caseiros": {
+  "status": "falhou",
+  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
+  "tentativas": 1
  }
 }
