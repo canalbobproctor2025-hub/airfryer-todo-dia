@@ -688,5 +688,10 @@
   "media_id": "18130010834284718",
   "link": "https://www.instagram.com/reel/DhfwZe5OcdI/",
   "publicado_em": "2026-12-28T11:50:34"
+ },
+ "lote02/34-brownie": {
+  "status": "falhou",
+  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
+  "tentativas": 1
  }
 }
