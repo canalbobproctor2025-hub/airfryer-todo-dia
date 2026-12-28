@@ -690,8 +690,12 @@
   "publicado_em": "2026-12-28T11:50:34"
  },
  "lote02/34-brownie": {
-  "status": "falhou",
-  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
-  "tentativas": 2
+  "status": "publicado",
+  "tentativas": 2,
+  "container": "18136102306658244",
+  "container_em": 1798479100.0271673,
+  "media_id": "18024949655741025",
+  "link": "https://www.instagram.com/reel/DhgC2iYOjRX/",
+  "publicado_em": "2026-12-28T14:31:49"
  }
 }
