@@ -729,5 +729,10 @@
   "media_id": "18164397850452673",
   "link": "https://www.instagram.com/reel/DhiS6_EugYx/",
   "publicado_em": "2026-12-29T11:30:59"
+ },
+ "lote02/39-top3-baratas": {
+  "status": "falhou",
+  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
+  "tentativas": 1
  }
 }
