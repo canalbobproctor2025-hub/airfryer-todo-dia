@@ -771,5 +771,10 @@
   "media_id": "18020270477977150",
   "link": "https://www.instagram.com/reel/DhlIKgaB2h2/",
   "publicado_em": "2026-12-30T13:54:27"
+ },
+ "lote02/44-erros-comprar": {
+  "status": "falhou",
+  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
+  "tentativas": 1
  }
 }
