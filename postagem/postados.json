@@ -773,8 +773,12 @@
   "publicado_em": "2026-12-30T13:54:27"
  },
  "lote02/44-erros-comprar": {
-  "status": "falhou",
-  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
-  "tentativas": 3
+  "status": "publicado",
+  "tentativas": 3,
+  "container": "18136609768658244",
+  "container_em": 1798655536.4547265,
+  "media_id": "18135696727881953",
+  "link": "https://www.instagram.com/reel/DhlTYM8hlvi/",
+  "publicado_em": "2026-12-30T15:32:25"
  }
 }
