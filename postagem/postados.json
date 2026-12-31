@@ -806,8 +806,12 @@
   "publicado_em": "2026-12-31T08:00:48"
  },
  "lote02/48-erros-vida-util": {
-  "status": "falhou",
-  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
-  "tentativas": 17
+  "status": "publicado",
+  "tentativas": 17,
+  "container": "18136896394658244",
+  "container_em": 1798742989.931659,
+  "media_id": "18460435105192590",
+  "link": "https://www.instagram.com/reel/Dhn6Kq2Bl3N/",
+  "publicado_em": "2026-12-31T15:50:13"
  }
 }
