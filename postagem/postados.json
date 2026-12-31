@@ -808,6 +808,6 @@
  "lote02/48-erros-vida-util": {
   "status": "falhou",
   "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
-  "tentativas": 13
+  "tentativas": 14
  }
 }
