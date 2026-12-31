@@ -813,5 +813,10 @@
   "media_id": "18460435105192590",
   "link": "https://www.instagram.com/reel/Dhn6Kq2Bl3N/",
   "publicado_em": "2026-12-31T15:50:13"
+ },
+ "lote02/49-top3-ano-leve": {
+  "status": "falhou",
+  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
+  "tentativas": 1
  }
 }
