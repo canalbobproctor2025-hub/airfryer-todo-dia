@@ -815,8 +815,12 @@
   "publicado_em": "2026-12-31T15:50:13"
  },
  "lote02/49-top3-ano-leve": {
-  "status": "falhou",
-  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
-  "tentativas": 4
+  "status": "publicado",
+  "tentativas": 4,
+  "container": "18136923034658244",
+  "container_em": 1798750607.6949644,
+  "media_id": "18154322845604714",
+  "link": "https://www.instagram.com/reel/DhoItgPBOX0/",
+  "publicado_em": "2026-12-31T17:56:56"
  }
 }
