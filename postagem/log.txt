@@ -357,3 +357,4 @@
 [2026-12-31 19:00:41] lote02/50-cookie: PUBLICADO https://www.instagram.com/reel/DhoQAgMB9MZ/
 [2026-12-31 21:00:05] Fila vazia: nada para postar. Gere um novo lote.
 [2026-12-31 21:15:07] Fila vazia: nada para postar. Gere um novo lote.
+[2026-12-31 21:30:08] Fila vazia: nada para postar. Gere um novo lote.
