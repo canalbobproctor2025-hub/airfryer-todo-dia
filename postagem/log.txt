@@ -362,3 +362,4 @@
 [2026-12-31 22:00:12] Fila vazia: nada para postar. Gere um novo lote.
 [2026-12-31 22:09:08] Fila vazia: nada para postar. Gere um novo lote.
 [2026-12-31 22:24:10] Fila vazia: nada para postar. Gere um novo lote.
+[2026-12-31 22:39:12] Fila vazia: nada para postar. Gere um novo lote.
